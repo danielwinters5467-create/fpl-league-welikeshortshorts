@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-01T20:33:23Z",
+  "last_updated": "2026-12-01T21:09:20Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-01T21:02:17Z"
+  "last_checked": "2026-12-01T21:09:20Z"
  },
  "status": {
   "ok": true,
@@ -60,12 +60,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 5068,
+    "A": 5070,
     "B": 5073
    },
    "leader": "B",
    "loser": "A",
-   "margin": 5,
+   "margin": 3,
    "through_gw": 13,
    "includes_live_gw": 13,
    "total_gws": 38,
@@ -330,14 +330,14 @@
    "gw": 13,
    "status": "live",
    "scores": {
-    "A": 2,
+    "A": 4,
     "B": 1
    },
    "cumulative": {
-    "A": 5068,
+    "A": 5070,
     "B": 5073
    },
-   "margin": 1,
+   "margin": 3,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -945,8 +945,8 @@
    "entry_name": "Hard Hat-trick",
    "team": "A",
    "rank": 10,
-   "gw_net": 1,
-   "season_net": 709,
+   "gw_net": 3,
+   "season_net": 711,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -1050,9 +1050,9 @@
     },
     {
      "gw": 13,
-     "points": 1,
+     "points": 3,
      "hits": 0,
-     "net": 1
+     "net": 3
     }
    ]
   },
@@ -2056,10 +2056,10 @@
     "a": 1682680,
     "b": 4891707,
     "totals": {
-     "a": 709,
+     "a": 711,
      "b": 676
     },
-    "margin": 33,
+    "margin": 35,
     "leader": "a",
     "drinks": [
      "b"
@@ -2070,7 +2070,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 1,
+     "a": 3,
      "b": 0
     }
    },
