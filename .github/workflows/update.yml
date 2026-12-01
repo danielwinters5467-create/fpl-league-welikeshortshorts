@@ -78,9 +78,9 @@ jobs:
           mkdir _site
           cp index.html data.json og-image.png icon.png _site/
 
-      - uses: actions/configure-pages@v6
+      - uses: actions/configure-pages@v5
 
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
