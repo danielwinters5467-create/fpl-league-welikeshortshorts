@@ -35,6 +35,8 @@ jobs:
       notify_problem: ${{ steps.build.outputs.notify_problem }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main # start from the latest data, even if this run was queued
 
       - name: Anything due?
         id: due

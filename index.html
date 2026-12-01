@@ -1105,10 +1105,10 @@
           </tr>${detail}`;
       }).join('') + none.map(r => `<tr><td class="col-name"><span class="nm"><span class="tag ${tclass(r.team)}">${esc(team(r.team).short || r.team)}</span>${esc(r.name)}</span><span class="en">No completed seasons yet</span></td>${AT_COLS.map(() => '<td class="num muted">–</td>').join('')}</tr>`).join('');
       const first = A.seasons[0], last = A.seasons[A.seasons.length - 1];
-      el.innerHTML = `<h2>All-time <span class="sub">${esc(first === last ? first : `${first}–${last}`)}</span></h2>
-        <p class="hint">Completed seasons since the league started · tap a manager for season by season</p>
+      el.innerHTML = `<h2>All-time <span class="sub">since ${esc(A.since || first)}</span></h2>
+        <p class="hint">Completed seasons ${esc(first === last ? first : `${first}–${last}`)} · tap a manager for season by season</p>
         <div class="table-wrap"><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>
-        <p class="tbl-foot">Avg pos = average finishing position; Avg pts = average season total. Each season, the members who played FPL that season are ranked by total points. Averages only count the seasons each person played, so joining later doesn’t count against anyone. FPL doesn’t keep old league tables or former members, so positions are among the current ${D.managers.length}. ${A.since ? `Seasons from ${esc(A.since)}, when the league was created. ` : ''}This season is added once it finishes.</p>`;
+        <p class="tbl-foot">Avg pos = average finishing position; Avg pts = average season total. Each season, the members who played FPL that season are ranked by total points. Averages only count the seasons each person played, so joining later doesn’t count against anyone. FPL doesn’t keep old league tables or former members, so positions are among the current ${D.managers.length}. ${A.since ? `All-time stats count seasons since ${esc(A.since)}; some of you played FPL before then. ` : ''}This season is added once it finishes.</p>`;
     }
 
     /* ---------- Manager sheet ---------- */
