@@ -277,7 +277,8 @@ def template_write(f):
     names = list(teams)
     ms = f["managers_best_to_worst"]
     top, bottom = ms[0], ms[-1]
-    score = f"{teams[names[0]]['score']}–{teams[names[1]]['score']}"
+    hi_lo = sorted((teams[n]["score"] for n in names), reverse=True)
+    score = f"{hi_lo[0]}–{hi_lo[1]}"
     if res["winner"] == "tie":
         headline = f"GW{gw}: all square at {score}, the fine rolls over"
         result = f"Honours even at {score}, so nobody pays this week and the fine rolls over."

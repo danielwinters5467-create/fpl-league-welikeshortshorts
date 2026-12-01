@@ -482,7 +482,7 @@ def season_of(iso: str) -> str:
     return f"{y}/{(y + 1) % 100:02d}"
 
 
-def build_alltime(league_info, past, managers):
+def build_alltime(league_info, past, managers, alltime_from=None):
     """All-time table from completed seasons since the league was created.
 
     Each season, the members who played FPL that season are ranked by total
@@ -490,7 +490,7 @@ def build_alltime(league_info, past, managers):
     actually played, so joining later doesn't count against anyone.
     """
     created = league_info.get("created")
-    since = season_of(created) if created else None
+    since = alltime_from or (season_of(created) if created else None)
     start = int(since[:4]) if since else 0
     seasons = sorted({s for p in past.values() for s in p if int(s[:4]) >= start},
                      key=lambda s: int(s[:4]))
@@ -715,7 +715,8 @@ def main() -> int:
 
     data = build_data(config, teams_cfg, league_name, members, bootstrap,
                       histories, provisional, live_gw, issues)
-    data["alltime"] = build_alltime(league_info, past, data["managers"])
+    data["alltime"] = build_alltime(league_info, past, data["managers"],
+                                    config.get("alltime_from_season") or None)
     finals = gw_cache.load_all_final()
     site = site_url(config, INDEX_FILE.read_text(encoding="utf-8") if INDEX_FILE.exists() else "")
 

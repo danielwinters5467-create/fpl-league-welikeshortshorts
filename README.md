@@ -7,18 +7,22 @@ Site: https://danielwinters5467-create.github.io/fpl-league-welikeshortshorts/
 
 ## What's on the site
 
-The bar along the bottom has four sections:
+The bar along the bottom has five sections:
 
 - **Battle**: the current gameweek (Live/Provisional, Finished or Confirmed), the latest
   gameweek report, the season-total race, the weekly head-to-head record, and every
   gameweek newest first. Tap a gameweek for each manager's points or that week's report.
 - **Tables**: the **Live table** (all 14 managers with this GW's points, season total, hits,
-  rank and fines) and **History** (every manager's points for every gameweek, weekly or as a
-  running total). Tap a column to sort, or a manager for their gameweek-by-gameweek points.
+  rank and fines), **History** (every manager's points for every gameweek, weekly or as a
+  running total) and **All-time** (average finish and average points over past seasons).
+  Tap a column to sort, or a manager for more detail.
 - **H2H**: the seven season-long individual match-ups. Whoever is behind at the end of the
   season does a shot of tequila.
 - **Stats**: **Risk** (players one team is much more exposed to), **Captains**, **Hits**
   and **Mavericks**.
+- **Fines**: the fines tracker (who's paid, who owes). Under construction.
+
+Every page shows when the data was last refreshed.
 
 ## Rules the site applies
 
@@ -46,13 +50,24 @@ The bar along the bottom has four sections:
   flagged when one team's exposure is 3 or more higher. Before the deadline it uses everyone's
   most recent teams; once the deadline passes, the real teams.
 
+### All-time
+
+Each completed season, the members who played FPL that season are ranked by total points.
+Average finish and average points only use the seasons each person played, so joining later
+doesn't count against anyone. FPL doesn't keep old league tables or former members, so positions
+are among the current members. Seasons count from `alltime_from_season` in `config.json` (for
+example `"2019/20"`), or from when FPL says this league was created if that's blank.
+
 ## Gameweek reports
 
 At **09:15 UK time the day after a gameweek's last match** (or as soon as FPL locks the points,
 if that's later; FPL normally locks them at 09:00), the workflow writes a report with Claude:
 the result and fines, star and flop, captaincy, transfer verdicts, the tequila match-ups and
-the season race. It's published at `reports/gwN.html` and a notification is sent to the ntfy
-app with a one-tap "Send to WhatsApp" link. There's no share button on the site itself.
+the season race. It's published at `reports/gwN.html`. Once the site has updated, the workflow posts the report in
+the repo's **"Gameweek reports"** issue and tags the repo owner, which sends a notification
+through the GitHub app and/or email. The post has a one-tap **Send to WhatsApp** link and a link
+to the report. There's no share button on the site itself. Any past gameweeks without a report
+are written too (once, without notifications).
 
 - One report per gameweek, one Claude call each, with a capped length. To rewrite the latest
   one: **Actions → Update FPL data → Run workflow**, tick *Rewrite the latest gameweek report*.
@@ -64,7 +79,7 @@ app with a one-tap "Send to WhatsApp" link. There's no share button on the site 
 | Name | What |
 |---|---|
 | `ANTHROPIC_API_KEY` | An API key from platform.claude.com. Use prepaid credit with auto-reload off to cap the spend. |
-| `NTFY_TOPIC` | The private ntfy topic your phone subscribes to. Treat it like a password. |
+| `NTFY_TOPIC` | Optional. If set, the report notification is also pushed to this ntfy topic. |
 
 ## Refresh schedule
 
@@ -83,7 +98,7 @@ deadline), the run keeps the existing data and ends with a warning instead of an
 | File | What it's for |
 |---|---|
 | `teams.json` | Team names (`name`, and `short` for the tags), who's in each team, optional `display_name`s, and the `h2h` pairings with the `tie_rule`. Managers are matched by name (case-insensitive), falling back to `entry_id`. Anyone in the league who isn't listed goes into Team B. |
-| `config.json` | `settled_up_to_gw` (fines up to that gameweek count as paid), `fine_per_player` (5), `season_fine_per_player` (50), `reports_from_gw` (first gameweek to write reports for) and `site_url` (leave blank). |
+| `config.json` | `settled_up_to_gw` (fines up to that gameweek count as paid), `fine_per_player` (5), `season_fine_per_player` (50), `reports_from_gw` (first gameweek to write reports for), `alltime_from_season` (first season for the All-time tab) and `site_url` (leave blank). |
 
 Edit them on GitHub (pencil icon → Commit). The workflow runs on every push, so the site
 updates within a couple of minutes.
@@ -94,7 +109,7 @@ updates within a couple of minutes.
 - `scripts/gw_cache.py` saves each locked gameweek's details once in `cache/gwN.json`
   (teams, captains, transfers, player points and ownership), so they're never fetched again.
 - `scripts/stats.py` builds `stats.json` for the Stats tab from the cache.
-- `scripts/report.py` writes the gameweek reports and sends the notification.
+- `scripts/report.py` writes the gameweek reports; `scripts/notify.py` sends the notification.
 - `scripts/schedule_check.py` decides whether a scheduled run has anything to do.
 - `scripts/fpl.py` talks to the public FPL API.
 

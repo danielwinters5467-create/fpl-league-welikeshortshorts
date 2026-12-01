@@ -3,25 +3,30 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-01T16:39:24Z",
+  "last_updated": "2026-12-01T19:10:34Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
-  "team_size": 7
+  "team_size": 7,
+  "last_checked": "2026-12-01T19:10:34Z"
  },
  "status": {
   "ok": true,
   "messages": []
  },
  "gameweek": {
-  "hero_gw": 12,
-  "hero_status": "confirmed",
-  "live_gw": null,
+  "hero_gw": 13,
+  "hero_status": "live",
+  "live_gw": 13,
   "last_finished_gw": 12,
-  "next_gw": 13,
-  "next_deadline": "2026-12-01T18:30:00Z",
+  "next_gw": 14,
+  "next_deadline": "2026-12-05T11:00:00Z",
   "next_stake": 5,
-  "rollover_from": []
+  "rollover_from": [],
+  "report_due": {
+   "gw": 12,
+   "due_at": "2026-11-30T09:15:00Z"
+  }
  },
  "teams": {
   "A": {
@@ -64,8 +69,8 @@
    "leader": "B",
    "loser": "A",
    "margin": 6,
-   "through_gw": 12,
-   "includes_live_gw": null,
+   "through_gw": 13,
+   "includes_live_gw": 13,
    "total_gws": 38,
    "final": false,
    "fine_per_player": 50
@@ -323,6 +328,26 @@
    "rollover_from": [],
    "note": "",
    "settled": false
+  },
+  {
+   "gw": 13,
+   "status": "live",
+   "scores": {
+    "A": 0,
+    "B": 0
+   },
+   "cumulative": {
+    "A": 5066,
+    "B": 5072
+   },
+   "margin": 0,
+   "winner": "tie",
+   "loser": null,
+   "stake": 5,
+   "fine": 0,
+   "rollover_from": [],
+   "note": "Level so far – £5 would roll over",
+   "settled": false
   }
  ],
  "managers": [
@@ -333,7 +358,7 @@
    "entry_name": "Winters FC",
    "team": "A",
    "rank": 11,
-   "gw_net": 49,
+   "gw_net": 0,
    "season_net": 689,
    "hits": 0,
    "fines_total": 30,
@@ -344,73 +369,103 @@
      "gw": 1,
      "points": 48,
      "hits": 0,
-     "net": 48
+     "net": 48,
+     "transfers": 0,
+     "bench": 23
     },
     {
      "gw": 2,
      "points": 101,
      "hits": 0,
-     "net": 101
+     "net": 101,
+     "transfers": 0,
+     "bench": 16
     },
     {
      "gw": 3,
      "points": 39,
      "hits": 0,
-     "net": 39
+     "net": 39,
+     "transfers": 1,
+     "bench": 16
     },
     {
      "gw": 4,
      "points": 60,
      "hits": 0,
-     "net": 60
+     "net": 60,
+     "transfers": 2,
+     "bench": 11
     },
     {
      "gw": 5,
      "points": 43,
      "hits": 0,
-     "net": 43
+     "net": 43,
+     "transfers": 1,
+     "bench": 14
     },
     {
      "gw": 6,
      "points": 67,
      "hits": 0,
-     "net": 67
+     "net": 67,
+     "transfers": 0,
+     "bench": 12
     },
     {
      "gw": 7,
      "points": 74,
      "hits": 0,
-     "net": 74
+     "net": 74,
+     "transfers": 0,
+     "bench": 6
     },
     {
      "gw": 8,
      "points": 48,
      "hits": 0,
-     "net": 48
+     "net": 48,
+     "transfers": 2,
+     "bench": 2
     },
     {
      "gw": 9,
      "points": 54,
      "hits": 0,
-     "net": 54
+     "net": 54,
+     "transfers": 1,
+     "bench": 10
     },
     {
      "gw": 10,
      "points": 61,
      "hits": 0,
-     "net": 61
+     "net": 61,
+     "transfers": 1,
+     "bench": 4
     },
     {
      "gw": 11,
      "points": 45,
      "hits": 0,
-     "net": 45
+     "net": 45,
+     "transfers": 1,
+     "bench": 5
     },
     {
      "gw": 12,
      "points": 49,
      "hits": 0,
-     "net": 49
+     "net": 49,
+     "transfers": 1,
+     "bench": 19
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   },
@@ -421,7 +476,7 @@
    "entry_name": "Smiths Superstars",
    "team": "A",
    "rank": 14,
-   "gw_net": 46,
+   "gw_net": 0,
    "season_net": 633,
    "hits": 12,
    "fines_total": 30,
@@ -432,73 +487,103 @@
      "gw": 1,
      "points": 43,
      "hits": 0,
-     "net": 43
+     "net": 43,
+     "transfers": 0,
+     "bench": 7
     },
     {
      "gw": 2,
      "points": 91,
      "hits": 0,
-     "net": 91
+     "net": 91,
+     "transfers": 0,
+     "bench": 3
     },
     {
      "gw": 3,
      "points": 54,
      "hits": 0,
-     "net": 54
+     "net": 54,
+     "transfers": 2,
+     "bench": 16
     },
     {
      "gw": 4,
      "points": 60,
      "hits": 0,
-     "net": 60
+     "net": 60,
+     "transfers": 1,
+     "bench": 6
     },
     {
      "gw": 5,
      "points": 53,
      "hits": 0,
-     "net": 53
+     "net": 53,
+     "transfers": 1,
+     "bench": 0
     },
     {
      "gw": 6,
      "points": 39,
      "hits": 0,
-     "net": 39
+     "net": 39,
+     "transfers": 0,
+     "bench": 7
     },
     {
      "gw": 7,
      "points": 89,
      "hits": 8,
-     "net": 81
+     "net": 81,
+     "transfers": 3,
+     "bench": 0
     },
     {
      "gw": 8,
      "points": 69,
      "hits": 0,
-     "net": 69
+     "net": 69,
+     "transfers": 1,
+     "bench": 16
     },
     {
      "gw": 9,
      "points": 44,
      "hits": 0,
-     "net": 44
+     "net": 44,
+     "transfers": 1,
+     "bench": 12
     },
     {
      "gw": 10,
      "points": 35,
      "hits": 0,
-     "net": 35
+     "net": 35,
+     "transfers": 1,
+     "bench": 9
     },
     {
      "gw": 11,
      "points": 18,
      "hits": 0,
-     "net": 18
+     "net": 18,
+     "transfers": 1,
+     "bench": 6
     },
     {
      "gw": 12,
      "points": 50,
      "hits": 4,
-     "net": 46
+     "net": 46,
+     "transfers": 2,
+     "bench": 21
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   },
@@ -509,7 +594,7 @@
    "entry_name": "We Got Taty",
    "team": "A",
    "rank": 2,
-   "gw_net": 37,
+   "gw_net": 0,
    "season_net": 766,
    "hits": 0,
    "fines_total": 30,
@@ -520,73 +605,103 @@
      "gw": 1,
      "points": 67,
      "hits": 0,
-     "net": 67
+     "net": 67,
+     "transfers": 0,
+     "bench": 0
     },
     {
      "gw": 2,
      "points": 97,
      "hits": 0,
-     "net": 97
+     "net": 97,
+     "transfers": 0,
+     "bench": 21
     },
     {
      "gw": 3,
      "points": 48,
      "hits": 0,
-     "net": 48
+     "net": 48,
+     "transfers": 0,
+     "bench": 10
     },
     {
      "gw": 4,
      "points": 91,
      "hits": 0,
-     "net": 91
+     "net": 91,
+     "transfers": 0,
+     "bench": 23
     },
     {
      "gw": 5,
      "points": 51,
      "hits": 0,
-     "net": 51
+     "net": 51,
+     "transfers": 0,
+     "bench": 6
     },
     {
      "gw": 6,
      "points": 84,
      "hits": 0,
-     "net": 84
+     "net": 84,
+     "transfers": 1,
+     "bench": 6
     },
     {
      "gw": 7,
      "points": 81,
      "hits": 0,
-     "net": 81
+     "net": 81,
+     "transfers": 0,
+     "bench": 7
     },
     {
      "gw": 8,
      "points": 56,
      "hits": 0,
-     "net": 56
+     "net": 56,
+     "transfers": 2,
+     "bench": 10
     },
     {
      "gw": 9,
      "points": 67,
      "hits": 0,
-     "net": 67
+     "net": 67,
+     "transfers": 1,
+     "bench": 13
     },
     {
      "gw": 10,
      "points": 58,
      "hits": 0,
-     "net": 58
+     "net": 58,
+     "transfers": 0,
+     "bench": 6
     },
     {
      "gw": 11,
      "points": 29,
      "hits": 0,
-     "net": 29
+     "net": 29,
+     "transfers": 2,
+     "bench": 16
     },
     {
      "gw": 12,
      "points": 37,
      "hits": 0,
-     "net": 37
+     "net": 37,
+     "transfers": 1,
+     "bench": 16
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   },
@@ -597,7 +712,7 @@
    "entry_name": "Fornaldinho",
    "team": "A",
    "rank": 1,
-   "gw_net": 51,
+   "gw_net": 0,
    "season_net": 779,
    "hits": 0,
    "fines_total": 30,
@@ -608,73 +723,103 @@
      "gw": 1,
      "points": 70,
      "hits": 0,
-     "net": 70
+     "net": 70,
+     "transfers": 0,
+     "bench": 0
     },
     {
      "gw": 2,
      "points": 104,
      "hits": 0,
-     "net": 104
+     "net": 104,
+     "transfers": 0,
+     "bench": 23
     },
     {
      "gw": 3,
      "points": 42,
      "hits": 0,
-     "net": 42
+     "net": 42,
+     "transfers": 0,
+     "bench": 10
     },
     {
      "gw": 4,
      "points": 97,
      "hits": 0,
-     "net": 97
+     "net": 97,
+     "transfers": 3,
+     "bench": 8
     },
     {
      "gw": 5,
      "points": 51,
      "hits": 0,
-     "net": 51
+     "net": 51,
+     "transfers": 1,
+     "bench": 7
     },
     {
      "gw": 6,
      "points": 66,
      "hits": 0,
-     "net": 66
+     "net": 66,
+     "transfers": 1,
+     "bench": 6
     },
     {
      "gw": 7,
      "points": 84,
      "hits": 0,
-     "net": 84
+     "net": 84,
+     "transfers": 1,
+     "bench": 15
     },
     {
      "gw": 8,
      "points": 47,
      "hits": 0,
-     "net": 47
+     "net": 47,
+     "transfers": 1,
+     "bench": 14
     },
     {
      "gw": 9,
      "points": 66,
      "hits": 0,
-     "net": 66
+     "net": 66,
+     "transfers": 0,
+     "bench": 26
     },
     {
      "gw": 10,
      "points": 56,
      "hits": 0,
-     "net": 56
+     "net": 56,
+     "transfers": 0,
+     "bench": 15
     },
     {
      "gw": 11,
      "points": 45,
      "hits": 0,
-     "net": 45
+     "net": 45,
+     "transfers": 0,
+     "bench": 3
     },
     {
      "gw": 12,
      "points": 51,
      "hits": 0,
-     "net": 51
+     "net": 51,
+     "transfers": 2,
+     "bench": 16
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   },
@@ -685,7 +830,7 @@
    "entry_name": "Not Too Xabi",
    "team": "A",
    "rank": 4,
-   "gw_net": 54,
+   "gw_net": 0,
    "season_net": 756,
    "hits": 8,
    "fines_total": 30,
@@ -696,73 +841,103 @@
      "gw": 1,
      "points": 71,
      "hits": 0,
-     "net": 71
+     "net": 71,
+     "transfers": 0,
+     "bench": 0
     },
     {
      "gw": 2,
      "points": 102,
      "hits": 0,
-     "net": 102
+     "net": 102,
+     "transfers": 0,
+     "bench": 14
     },
     {
      "gw": 3,
      "points": 49,
      "hits": 4,
-     "net": 45
+     "net": 45,
+     "transfers": 3,
+     "bench": 15
     },
     {
      "gw": 4,
      "points": 84,
      "hits": 0,
-     "net": 84
+     "net": 84,
+     "transfers": 1,
+     "bench": 10
     },
     {
      "gw": 5,
      "points": 58,
      "hits": 0,
-     "net": 58
+     "net": 58,
+     "transfers": 1,
+     "bench": 8
     },
     {
      "gw": 6,
      "points": 62,
      "hits": 0,
-     "net": 62
+     "net": 62,
+     "transfers": 0,
+     "bench": 15
     },
     {
      "gw": 7,
      "points": 68,
      "hits": 0,
-     "net": 68
+     "net": 68,
+     "transfers": 0,
+     "bench": 4
     },
     {
      "gw": 8,
      "points": 61,
      "hits": 0,
-     "net": 61
+     "net": 61,
+     "transfers": 1,
+     "bench": 3
     },
     {
      "gw": 9,
      "points": 45,
      "hits": 0,
-     "net": 45
+     "net": 45,
+     "transfers": 1,
+     "bench": 12
     },
     {
      "gw": 10,
      "points": 71,
      "hits": 0,
-     "net": 71
+     "net": 71,
+     "transfers": 1,
+     "bench": 5
     },
     {
      "gw": 11,
      "points": 39,
      "hits": 4,
-     "net": 35
+     "net": 35,
+     "transfers": 3,
+     "bench": 13
     },
     {
      "gw": 12,
      "points": 54,
      "hits": 0,
-     "net": 54
+     "net": 54,
+     "transfers": 1,
+     "bench": 13
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   },
@@ -773,7 +948,7 @@
    "entry_name": "Hard Hat-trick",
    "team": "A",
    "rank": 10,
-   "gw_net": 49,
+   "gw_net": 0,
    "season_net": 708,
    "hits": 0,
    "fines_total": 30,
@@ -784,73 +959,103 @@
      "gw": 1,
      "points": 39,
      "hits": 0,
-     "net": 39
+     "net": 39,
+     "transfers": 0,
+     "bench": 10
     },
     {
      "gw": 2,
      "points": 102,
      "hits": 0,
-     "net": 102
+     "net": 102,
+     "transfers": 0,
+     "bench": 6
     },
     {
      "gw": 3,
      "points": 58,
      "hits": 0,
-     "net": 58
+     "net": 58,
+     "transfers": 2,
+     "bench": 10
     },
     {
      "gw": 4,
      "points": 75,
      "hits": 0,
-     "net": 75
+     "net": 75,
+     "transfers": 1,
+     "bench": 2
     },
     {
      "gw": 5,
      "points": 42,
      "hits": 0,
-     "net": 42
+     "net": 42,
+     "transfers": 0,
+     "bench": 5
     },
     {
      "gw": 6,
      "points": 67,
      "hits": 0,
-     "net": 67
+     "net": 67,
+     "transfers": 0,
+     "bench": 6
     },
     {
      "gw": 7,
      "points": 67,
      "hits": 0,
-     "net": 67
+     "net": 67,
+     "transfers": 0,
+     "bench": 2
     },
     {
      "gw": 8,
      "points": 61,
      "hits": 0,
-     "net": 61
+     "net": 61,
+     "transfers": 3,
+     "bench": 0
     },
     {
      "gw": 9,
      "points": 49,
      "hits": 0,
-     "net": 49
+     "net": 49,
+     "transfers": 1,
+     "bench": 15
     },
     {
      "gw": 10,
      "points": 61,
      "hits": 0,
-     "net": 61
+     "net": 61,
+     "transfers": 1,
+     "bench": 11
     },
     {
      "gw": 11,
      "points": 38,
      "hits": 0,
-     "net": 38
+     "net": 38,
+     "transfers": 1,
+     "bench": 20
     },
     {
      "gw": 12,
      "points": 49,
      "hits": 0,
-     "net": 49
+     "net": 49,
+     "transfers": 0,
+     "bench": 19
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   },
@@ -861,7 +1066,7 @@
    "entry_name": "When's the deadline?",
    "team": "A",
    "rank": 7,
-   "gw_net": 51,
+   "gw_net": 0,
    "season_net": 735,
    "hits": 4,
    "fines_total": 30,
@@ -872,73 +1077,103 @@
      "gw": 1,
      "points": 58,
      "hits": 0,
-     "net": 58
+     "net": 58,
+     "transfers": 0,
+     "bench": 0
     },
     {
      "gw": 2,
      "points": 97,
      "hits": 0,
-     "net": 97
+     "net": 97,
+     "transfers": 0,
+     "bench": 3
     },
     {
      "gw": 3,
      "points": 54,
      "hits": 0,
-     "net": 54
+     "net": 54,
+     "transfers": 2,
+     "bench": 11
     },
     {
      "gw": 4,
      "points": 80,
      "hits": 0,
-     "net": 80
+     "net": 80,
+     "transfers": 1,
+     "bench": 14
     },
     {
      "gw": 5,
      "points": 46,
      "hits": 0,
-     "net": 46
+     "net": 46,
+     "transfers": 0,
+     "bench": 10
     },
     {
      "gw": 6,
      "points": 67,
      "hits": 0,
-     "net": 67
+     "net": 67,
+     "transfers": 2,
+     "bench": 26
     },
     {
      "gw": 7,
      "points": 74,
      "hits": 4,
-     "net": 70
+     "net": 70,
+     "transfers": 2,
+     "bench": 10
     },
     {
      "gw": 8,
      "points": 48,
      "hits": 0,
-     "net": 48
+     "net": 48,
+     "transfers": 1,
+     "bench": 5
     },
     {
      "gw": 9,
      "points": 50,
      "hits": 0,
-     "net": 50
+     "net": 50,
+     "transfers": 1,
+     "bench": 22
     },
     {
      "gw": 10,
      "points": 71,
      "hits": 0,
-     "net": 71
+     "net": 71,
+     "transfers": 1,
+     "bench": 9
     },
     {
      "gw": 11,
      "points": 43,
      "hits": 0,
-     "net": 43
+     "net": 43,
+     "transfers": 1,
+     "bench": 24
     },
     {
      "gw": 12,
      "points": 51,
      "hits": 0,
-     "net": 51
+     "net": 51,
+     "transfers": 0,
+     "bench": 6
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   },
@@ -949,7 +1184,7 @@
    "entry_name": "The Differential",
    "team": "B",
    "rank": 3,
-   "gw_net": 66,
+   "gw_net": 0,
    "season_net": 762,
    "hits": 0,
    "fines_total": 30,
@@ -960,73 +1195,103 @@
      "gw": 1,
      "points": 48,
      "hits": 0,
-     "net": 48
+     "net": 48,
+     "transfers": 0,
+     "bench": 5
     },
     {
      "gw": 2,
      "points": 107,
      "hits": 0,
-     "net": 107
+     "net": 107,
+     "transfers": 0,
+     "bench": 25
     },
     {
      "gw": 3,
      "points": 50,
      "hits": 0,
-     "net": 50
+     "net": 50,
+     "transfers": 0,
+     "bench": 12
     },
     {
      "gw": 4,
      "points": 94,
      "hits": 0,
-     "net": 94
+     "net": 94,
+     "transfers": 2,
+     "bench": 17
     },
     {
      "gw": 5,
      "points": 43,
      "hits": 0,
-     "net": 43
+     "net": 43,
+     "transfers": 1,
+     "bench": 1
     },
     {
      "gw": 6,
      "points": 60,
      "hits": 0,
-     "net": 60
+     "net": 60,
+     "transfers": 0,
+     "bench": 18
     },
     {
      "gw": 7,
      "points": 79,
      "hits": 0,
-     "net": 79
+     "net": 79,
+     "transfers": 0,
+     "bench": 17
     },
     {
      "gw": 8,
      "points": 58,
      "hits": 0,
-     "net": 58
+     "net": 58,
+     "transfers": 1,
+     "bench": 0
     },
     {
      "gw": 9,
      "points": 65,
      "hits": 0,
-     "net": 65
+     "net": 65,
+     "transfers": 2,
+     "bench": 7
     },
     {
      "gw": 10,
      "points": 55,
      "hits": 0,
-     "net": 55
+     "net": 55,
+     "transfers": 0,
+     "bench": 10
     },
     {
      "gw": 11,
      "points": 37,
      "hits": 0,
-     "net": 37
+     "net": 37,
+     "transfers": 0,
+     "bench": 11
     },
     {
      "gw": 12,
      "points": 66,
      "hits": 0,
-     "net": 66
+     "net": 66,
+     "transfers": 3,
+     "bench": 12
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   },
@@ -1037,7 +1302,7 @@
    "entry_name": "Ha! Guéhi!",
    "team": "B",
    "rank": 5,
-   "gw_net": 50,
+   "gw_net": 0,
    "season_net": 755,
    "hits": 0,
    "fines_total": 30,
@@ -1048,73 +1313,103 @@
      "gw": 1,
      "points": 53,
      "hits": 0,
-     "net": 53
+     "net": 53,
+     "transfers": 0,
+     "bench": 14
     },
     {
      "gw": 2,
      "points": 84,
      "hits": 0,
-     "net": 84
+     "net": 84,
+     "transfers": 0,
+     "bench": 10
     },
     {
      "gw": 3,
      "points": 75,
      "hits": 0,
-     "net": 75
+     "net": 75,
+     "transfers": 0,
+     "bench": 9
     },
     {
      "gw": 4,
      "points": 76,
      "hits": 0,
-     "net": 76
+     "net": 76,
+     "transfers": 3,
+     "bench": 2
     },
     {
      "gw": 5,
      "points": 30,
      "hits": 0,
-     "net": 30
+     "net": 30,
+     "transfers": 1,
+     "bench": 2
     },
     {
      "gw": 6,
      "points": 89,
      "hits": 0,
-     "net": 89
+     "net": 89,
+     "transfers": 1,
+     "bench": 8
     },
     {
      "gw": 7,
      "points": 83,
      "hits": 0,
-     "net": 83
+     "net": 83,
+     "transfers": 1,
+     "bench": 4
     },
     {
      "gw": 8,
      "points": 61,
      "hits": 0,
-     "net": 61
+     "net": 61,
+     "transfers": 0,
+     "bench": 4
     },
     {
      "gw": 9,
      "points": 52,
      "hits": 0,
-     "net": 52
+     "net": 52,
+     "transfers": 1,
+     "bench": 17
     },
     {
      "gw": 10,
      "points": 57,
      "hits": 0,
-     "net": 57
+     "net": 57,
+     "transfers": 1,
+     "bench": 4
     },
     {
      "gw": 11,
      "points": 45,
      "hits": 0,
-     "net": 45
+     "net": 45,
+     "transfers": 0,
+     "bench": 5
     },
     {
      "gw": 12,
      "points": 50,
      "hits": 0,
-     "net": 50
+     "net": 50,
+     "transfers": 1,
+     "bench": 5
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   },
@@ -1125,7 +1420,7 @@
    "entry_name": "Red Djed Redemption",
    "team": "B",
    "rank": 6,
-   "gw_net": 60,
+   "gw_net": 0,
    "season_net": 752,
    "hits": 4,
    "fines_total": 30,
@@ -1136,73 +1431,103 @@
      "gw": 1,
      "points": 52,
      "hits": 0,
-     "net": 52
+     "net": 52,
+     "transfers": 0,
+     "bench": 9
     },
     {
      "gw": 2,
      "points": 108,
      "hits": 0,
-     "net": 108
+     "net": 108,
+     "transfers": 0,
+     "bench": 14
     },
     {
      "gw": 3,
      "points": 57,
      "hits": 0,
-     "net": 57
+     "net": 57,
+     "transfers": 1,
+     "bench": 7
     },
     {
      "gw": 4,
      "points": 66,
      "hits": 0,
-     "net": 66
+     "net": 66,
+     "transfers": 2,
+     "bench": 17
     },
     {
      "gw": 5,
      "points": 34,
      "hits": 0,
-     "net": 34
+     "net": 34,
+     "transfers": 1,
+     "bench": 4
     },
     {
      "gw": 6,
      "points": 75,
      "hits": 0,
-     "net": 75
+     "net": 75,
+     "transfers": 1,
+     "bench": 3
     },
     {
      "gw": 7,
      "points": 89,
      "hits": 4,
-     "net": 85
+     "net": 85,
+     "transfers": 2,
+     "bench": 3
     },
     {
      "gw": 8,
      "points": 49,
      "hits": 0,
-     "net": 49
+     "net": 49,
+     "transfers": 0,
+     "bench": 10
     },
     {
      "gw": 9,
      "points": 70,
      "hits": 0,
-     "net": 70
+     "net": 70,
+     "transfers": 2,
+     "bench": 13
     },
     {
      "gw": 10,
      "points": 60,
      "hits": 0,
-     "net": 60
+     "net": 60,
+     "transfers": 1,
+     "bench": 5
     },
     {
      "gw": 11,
      "points": 36,
      "hits": 0,
-     "net": 36
+     "net": 36,
+     "transfers": 0,
+     "bench": 11
     },
     {
      "gw": 12,
      "points": 60,
      "hits": 0,
-     "net": 60
+     "net": 60,
+     "transfers": 1,
+     "bench": 11
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   },
@@ -1213,7 +1538,7 @@
    "entry_name": "TwitterGameNow",
    "team": "B",
    "rank": 8,
-   "gw_net": 66,
+   "gw_net": 0,
    "season_net": 732,
    "hits": 0,
    "fines_total": 30,
@@ -1224,73 +1549,103 @@
      "gw": 1,
      "points": 51,
      "hits": 0,
-     "net": 51
+     "net": 51,
+     "transfers": 0,
+     "bench": 6
     },
     {
      "gw": 2,
      "points": 107,
      "hits": 0,
-     "net": 107
+     "net": 107,
+     "transfers": 0,
+     "bench": 16
     },
     {
      "gw": 3,
      "points": 50,
      "hits": 0,
-     "net": 50
+     "net": 50,
+     "transfers": 2,
+     "bench": 12
     },
     {
      "gw": 4,
      "points": 77,
      "hits": 0,
-     "net": 77
+     "net": 77,
+     "transfers": 0,
+     "bench": 5
     },
     {
      "gw": 5,
      "points": 42,
      "hits": 0,
-     "net": 42
+     "net": 42,
+     "transfers": 1,
+     "bench": 0
     },
     {
      "gw": 6,
      "points": 64,
      "hits": 0,
-     "net": 64
+     "net": 64,
+     "transfers": 1,
+     "bench": 6
     },
     {
      "gw": 7,
      "points": 67,
      "hits": 0,
-     "net": 67
+     "net": 67,
+     "transfers": 1,
+     "bench": 0
     },
     {
      "gw": 8,
      "points": 42,
      "hits": 0,
-     "net": 42
+     "net": 42,
+     "transfers": 1,
+     "bench": 0
     },
     {
      "gw": 9,
      "points": 62,
      "hits": 0,
-     "net": 62
+     "net": 62,
+     "transfers": 0,
+     "bench": 1
     },
     {
      "gw": 10,
      "points": 69,
      "hits": 0,
-     "net": 69
+     "net": 69,
+     "transfers": 0,
+     "bench": 10
     },
     {
      "gw": 11,
      "points": 35,
      "hits": 0,
-     "net": 35
+     "net": 35,
+     "transfers": 0,
+     "bench": 17
     },
     {
      "gw": 12,
      "points": 66,
      "hits": 0,
-     "net": 66
+     "net": 66,
+     "transfers": 3,
+     "bench": 0
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   },
@@ -1301,7 +1656,7 @@
    "entry_name": "John's Team",
    "team": "B",
    "rank": 9,
-   "gw_net": 49,
+   "gw_net": 0,
    "season_net": 724,
    "hits": 0,
    "fines_total": 30,
@@ -1312,73 +1667,103 @@
      "gw": 1,
      "points": 55,
      "hits": 0,
-     "net": 55
+     "net": 55,
+     "transfers": 0,
+     "bench": 11
     },
     {
      "gw": 2,
      "points": 98,
      "hits": 0,
-     "net": 98
+     "net": 98,
+     "transfers": 0,
+     "bench": 3
     },
     {
      "gw": 3,
      "points": 62,
      "hits": 0,
-     "net": 62
+     "net": 62,
+     "transfers": 0,
+     "bench": 12
     },
     {
      "gw": 4,
      "points": 62,
      "hits": 0,
-     "net": 62
+     "net": 62,
+     "transfers": 2,
+     "bench": 2
     },
     {
      "gw": 5,
      "points": 56,
      "hits": 0,
-     "net": 56
+     "net": 56,
+     "transfers": 1,
+     "bench": 7
     },
     {
      "gw": 6,
      "points": 67,
      "hits": 0,
-     "net": 67
+     "net": 67,
+     "transfers": 0,
+     "bench": 8
     },
     {
      "gw": 7,
      "points": 75,
      "hits": 0,
-     "net": 75
+     "net": 75,
+     "transfers": 0,
+     "bench": 9
     },
     {
      "gw": 8,
      "points": 62,
      "hits": 0,
-     "net": 62
+     "net": 62,
+     "transfers": 2,
+     "bench": 0
     },
     {
      "gw": 9,
      "points": 54,
      "hits": 0,
-     "net": 54
+     "net": 54,
+     "transfers": 1,
+     "bench": 7
     },
     {
      "gw": 10,
      "points": 55,
      "hits": 0,
-     "net": 55
+     "net": 55,
+     "transfers": 1,
+     "bench": 7
     },
     {
      "gw": 11,
      "points": 29,
      "hits": 0,
-     "net": 29
+     "net": 29,
+     "transfers": 0,
+     "bench": 10
     },
     {
      "gw": 12,
      "points": 49,
      "hits": 0,
-     "net": 49
+     "net": 49,
+     "transfers": 2,
+     "bench": 10
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   },
@@ -1389,7 +1774,7 @@
    "entry_name": "Quantum of Tzolis",
    "team": "B",
    "rank": 12,
-   "gw_net": 43,
+   "gw_net": 0,
    "season_net": 676,
    "hits": 0,
    "fines_total": 30,
@@ -1400,84 +1785,114 @@
      "gw": 1,
      "points": 61,
      "hits": 0,
-     "net": 61
+     "net": 61,
+     "transfers": 0,
+     "bench": 6
     },
     {
      "gw": 2,
      "points": 80,
      "hits": 0,
-     "net": 80
+     "net": 80,
+     "transfers": 0,
+     "bench": 5
     },
     {
      "gw": 3,
      "points": 48,
      "hits": 0,
-     "net": 48
+     "net": 48,
+     "transfers": 0,
+     "bench": 0
     },
     {
      "gw": 4,
      "points": 67,
      "hits": 0,
-     "net": 67
+     "net": 67,
+     "transfers": 2,
+     "bench": 18
     },
     {
      "gw": 5,
      "points": 39,
      "hits": 0,
-     "net": 39
+     "net": 39,
+     "transfers": 1,
+     "bench": 0
     },
     {
      "gw": 6,
      "points": 62,
      "hits": 0,
-     "net": 62
+     "net": 62,
+     "transfers": 0,
+     "bench": 19
     },
     {
      "gw": 7,
      "points": 84,
      "hits": 0,
-     "net": 84
+     "net": 84,
+     "transfers": 0,
+     "bench": 3
     },
     {
      "gw": 8,
      "points": 40,
      "hits": 0,
-     "net": 40
+     "net": 40,
+     "transfers": 2,
+     "bench": 4
     },
     {
      "gw": 9,
      "points": 61,
      "hits": 0,
-     "net": 61
+     "net": 61,
+     "transfers": 1,
+     "bench": 2
     },
     {
      "gw": 10,
      "points": 57,
      "hits": 0,
-     "net": 57
+     "net": 57,
+     "transfers": 1,
+     "bench": 1
     },
     {
      "gw": 11,
      "points": 34,
      "hits": 0,
-     "net": 34
+     "net": 34,
+     "transfers": 0,
+     "bench": 2
     },
     {
      "gw": 12,
      "points": 43,
      "hits": 0,
-     "net": 43
+     "net": 43,
+     "transfers": 0,
+     "bench": 8
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   },
   {
    "id": 734772,
-   "name": "Mr J Emerton",
+   "name": "James Emerton",
    "fpl_name": "Mr J Emerton",
    "entry_name": "Levels Redux",
    "team": "B",
    "rank": 13,
-   "gw_net": 56,
+   "gw_net": 0,
    "season_net": 671,
    "hits": 0,
    "fines_total": 30,
@@ -1488,75 +1903,384 @@
      "gw": 1,
      "points": 50,
      "hits": 0,
-     "net": 50
+     "net": 50,
+     "transfers": 0,
+     "bench": 15
     },
     {
      "gw": 2,
      "points": 78,
      "hits": 0,
-     "net": 78
+     "net": 78,
+     "transfers": 0,
+     "bench": 7
     },
     {
      "gw": 3,
      "points": 76,
      "hits": 0,
-     "net": 76
+     "net": 76,
+     "transfers": 1,
+     "bench": 18
     },
     {
      "gw": 4,
      "points": 67,
      "hits": 0,
-     "net": 67
+     "net": 67,
+     "transfers": 0,
+     "bench": 3
     },
     {
      "gw": 5,
      "points": 45,
      "hits": 0,
-     "net": 45
+     "net": 45,
+     "transfers": 1,
+     "bench": 6
     },
     {
      "gw": 6,
      "points": 55,
      "hits": 0,
-     "net": 55
+     "net": 55,
+     "transfers": 2,
+     "bench": 8
     },
     {
      "gw": 7,
      "points": 58,
      "hits": 0,
-     "net": 58
+     "net": 58,
+     "transfers": 2,
+     "bench": 4
     },
     {
      "gw": 8,
      "points": 53,
      "hits": 0,
-     "net": 53
+     "net": 53,
+     "transfers": 1,
+     "bench": 3
     },
     {
      "gw": 9,
      "points": 52,
      "hits": 0,
-     "net": 52
+     "net": 52,
+     "transfers": 1,
+     "bench": 3
     },
     {
      "gw": 10,
      "points": 41,
      "hits": 0,
-     "net": 41
+     "net": 41,
+     "transfers": 1,
+     "bench": 2
     },
     {
      "gw": 11,
      "points": 40,
      "hits": 0,
-     "net": 40
+     "net": 40,
+     "transfers": 1,
+     "bench": 4
     },
     {
      "gw": 12,
      "points": 56,
      "hits": 0,
-     "net": 56
+     "net": 56,
+     "transfers": 0,
+     "bench": 8
+    },
+    {
+     "gw": 13,
+     "points": 0,
+     "hits": 0,
+     "net": 0
     }
    ]
   }
- ]
+ ],
+ "h2h": {
+  "tie_rule": "both",
+  "final": false,
+  "pairs": [
+   {
+    "n": 1,
+    "a": 4633756,
+    "b": 1927158,
+    "totals": {
+     "a": 766,
+     "b": 762
+    },
+    "margin": 4,
+    "leader": "a",
+    "drinks": [
+     "b"
+    ],
+    "wins": {
+     "a": 6,
+     "b": 6,
+     "draws": 0
+    },
+    "gw": {
+     "a": 0,
+     "b": 0
+    }
+   },
+   {
+    "n": 2,
+    "a": 6025190,
+    "b": 5623761,
+    "totals": {
+     "a": 735,
+     "b": 755
+    },
+    "margin": 20,
+    "leader": "b",
+    "drinks": [
+     "a"
+    ],
+    "wins": {
+     "a": 6,
+     "b": 6,
+     "draws": 0
+    },
+    "gw": {
+     "a": 0,
+     "b": 0
+    }
+   },
+   {
+    "n": 3,
+    "a": 1682680,
+    "b": 4891707,
+    "totals": {
+     "a": 708,
+     "b": 676
+    },
+    "margin": 32,
+    "leader": "a",
+    "drinks": [
+     "b"
+    ],
+    "wins": {
+     "a": 9,
+     "b": 3,
+     "draws": 0
+    },
+    "gw": {
+     "a": 0,
+     "b": 0
+    }
+   },
+   {
+    "n": 4,
+    "a": 6415688,
+    "b": 2401215,
+    "totals": {
+     "a": 633,
+     "b": 732
+    },
+    "margin": 99,
+    "leader": "b",
+    "drinks": [
+     "a"
+    ],
+    "wins": {
+     "a": 4,
+     "b": 8,
+     "draws": 0
+    },
+    "gw": {
+     "a": 0,
+     "b": 0
+    }
+   },
+   {
+    "n": 5,
+    "a": 4826712,
+    "b": 6587060,
+    "totals": {
+     "a": 689,
+     "b": 724
+    },
+    "margin": 35,
+    "leader": "b",
+    "drinks": [
+     "a"
+    ],
+    "wins": {
+     "a": 3,
+     "b": 6,
+     "draws": 3
+    },
+    "gw": {
+     "a": 0,
+     "b": 0
+    }
+   },
+   {
+    "n": 6,
+    "a": 5824053,
+    "b": 734772,
+    "totals": {
+     "a": 779,
+     "b": 671
+    },
+    "margin": 108,
+    "leader": "a",
+    "drinks": [
+     "b"
+    ],
+    "wins": {
+     "a": 9,
+     "b": 3,
+     "draws": 0
+    },
+    "gw": {
+     "a": 0,
+     "b": 0
+    }
+   },
+   {
+    "n": 7,
+    "a": 408318,
+    "b": 2746708,
+    "totals": {
+     "a": 756,
+     "b": 752
+    },
+    "margin": 4,
+    "leader": "a",
+    "drinks": [
+     "b"
+    ],
+    "wins": {
+     "a": 5,
+     "b": 7,
+     "draws": 0
+    },
+    "gw": {
+     "a": 0,
+     "b": 0
+    }
+   }
+  ],
+  "summary": {
+   "A": 4,
+   "B": 3,
+   "level": 0
+  }
+ },
+ "alltime": {
+  "since": "2026/27",
+  "created": "2026-08-03T17:27:27.494885Z",
+  "seasons": [],
+  "fields": {},
+  "rows": [
+   {
+    "id": 4826712,
+    "name": "Daniel Winters",
+    "team": "A",
+    "seasons": 0,
+    "history": []
+   },
+   {
+    "id": 6415688,
+    "name": "Mark Smith",
+    "team": "A",
+    "seasons": 0,
+    "history": []
+   },
+   {
+    "id": 4633756,
+    "name": "Billy James",
+    "team": "A",
+    "seasons": 0,
+    "history": []
+   },
+   {
+    "id": 5824053,
+    "name": "Harry James",
+    "team": "A",
+    "seasons": 0,
+    "history": []
+   },
+   {
+    "id": 408318,
+    "name": "Ryan Skingle",
+    "team": "A",
+    "seasons": 0,
+    "history": []
+   },
+   {
+    "id": 1682680,
+    "name": "Adam Knauer",
+    "team": "A",
+    "seasons": 0,
+    "history": []
+   },
+   {
+    "id": 6025190,
+    "name": "James Ward",
+    "team": "A",
+    "seasons": 0,
+    "history": []
+   },
+   {
+    "id": 1927158,
+    "name": "Sam Ovens",
+    "team": "B",
+    "seasons": 0,
+    "history": []
+   },
+   {
+    "id": 5623761,
+    "name": "James Harvey",
+    "team": "B",
+    "seasons": 0,
+    "history": []
+   },
+   {
+    "id": 2746708,
+    "name": "Bradley Padget",
+    "team": "B",
+    "seasons": 0,
+    "history": []
+   },
+   {
+    "id": 2401215,
+    "name": "Jack Sutton",
+    "team": "B",
+    "seasons": 0,
+    "history": []
+   },
+   {
+    "id": 6587060,
+    "name": "John Brassel",
+    "team": "B",
+    "seasons": 0,
+    "history": []
+   },
+   {
+    "id": 4891707,
+    "name": "Harry Davies",
+    "team": "B",
+    "seasons": 0,
+    "history": []
+   },
+   {
+    "id": 734772,
+    "name": "James Emerton",
+    "team": "B",
+    "seasons": 0,
+    "history": []
+   }
+  ]
+ },
+ "reports": []
 }
