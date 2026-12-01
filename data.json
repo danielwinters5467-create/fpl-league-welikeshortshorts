@@ -3,8 +3,9 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-01T16:07:17Z",
+  "last_updated": "2026-12-01T16:39:24Z",
   "fine_per_player": 5,
+  "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7
  },
@@ -55,6 +56,20 @@
   "first_gw": 1,
   "last_gw": 12,
   "ties": 0,
+  "season": {
+   "totals": {
+    "A": 5066,
+    "B": 5072
+   },
+   "leader": "B",
+   "loser": "A",
+   "margin": 6,
+   "through_gw": 12,
+   "includes_live_gw": null,
+   "total_gws": 38,
+   "final": false,
+   "fine_per_player": 50
+  },
   "A": {
    "won": 6,
    "lost": 6,
@@ -76,6 +91,10 @@
     "A": 396,
     "B": 370
    },
+   "cumulative": {
+    "A": 396,
+    "B": 370
+   },
    "margin": 26,
    "winner": "A",
    "loser": "B",
@@ -91,6 +110,10 @@
    "scores": {
     "A": 694,
     "B": 662
+   },
+   "cumulative": {
+    "A": 1090,
+    "B": 1032
    },
    "margin": 32,
    "winner": "A",
@@ -108,6 +131,10 @@
     "A": 340,
     "B": 418
    },
+   "cumulative": {
+    "A": 1430,
+    "B": 1450
+   },
    "margin": 78,
    "winner": "B",
    "loser": "A",
@@ -123,6 +150,10 @@
    "scores": {
     "A": 547,
     "B": 509
+   },
+   "cumulative": {
+    "A": 1977,
+    "B": 1959
    },
    "margin": 38,
    "winner": "A",
@@ -140,6 +171,10 @@
     "A": 344,
     "B": 289
    },
+   "cumulative": {
+    "A": 2321,
+    "B": 2248
+   },
    "margin": 55,
    "winner": "A",
    "loser": "B",
@@ -155,6 +190,10 @@
    "scores": {
     "A": 452,
     "B": 472
+   },
+   "cumulative": {
+    "A": 2773,
+    "B": 2720
    },
    "margin": 20,
    "winner": "B",
@@ -172,6 +211,10 @@
     "A": 525,
     "B": 531
    },
+   "cumulative": {
+    "A": 3298,
+    "B": 3251
+   },
    "margin": 6,
    "winner": "B",
    "loser": "A",
@@ -187,6 +230,10 @@
    "scores": {
     "A": 390,
     "B": 365
+   },
+   "cumulative": {
+    "A": 3688,
+    "B": 3616
    },
    "margin": 25,
    "winner": "A",
@@ -204,6 +251,10 @@
     "A": 375,
     "B": 416
    },
+   "cumulative": {
+    "A": 4063,
+    "B": 4032
+   },
    "margin": 41,
    "winner": "B",
    "loser": "A",
@@ -219,6 +270,10 @@
    "scores": {
     "A": 413,
     "B": 394
+   },
+   "cumulative": {
+    "A": 4476,
+    "B": 4426
    },
    "margin": 19,
    "winner": "A",
@@ -236,6 +291,10 @@
     "A": 253,
     "B": 256
    },
+   "cumulative": {
+    "A": 4729,
+    "B": 4682
+   },
    "margin": 3,
    "winner": "B",
    "loser": "A",
@@ -251,6 +310,10 @@
    "scores": {
     "A": 337,
     "B": 390
+   },
+   "cumulative": {
+    "A": 5066,
+    "B": 5072
    },
    "margin": 53,
    "winner": "B",

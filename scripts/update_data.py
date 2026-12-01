@@ -50,6 +50,7 @@ TEAM_SIZE = 7
 DEFAULT_CONFIG = {
     "league_id": 549694,
     "fine_per_player": 5,
+    "season_fine_per_player": 50,
     "settled_up_to_gw": 0,
     "site_url": "",
 }
@@ -348,9 +349,12 @@ def build_data(config, teams_cfg, league_name, members, bootstrap,
     # Results, fines and rollovers.
     results = []
     ties_run: list[int] = []
+    cumulative = {"A": 0, "B": 0}
     for g in gw_list:
         status = status_of(g)
         scores = {k: sum(net[eid][g] for eid in teams[k]["manager_ids"]) for k in ("A", "B")}
+        for k in ("A", "B"):
+            cumulative[k] += scores[k]
         stake = fine * (1 + len(ties_run))
         if scores["A"] > scores["B"]:
             winner, loser = "A", "B"
@@ -371,6 +375,7 @@ def build_data(config, teams_cfg, league_name, members, bootstrap,
             "gw": g,
             "status": status,
             "scores": scores,
+            "cumulative": dict(cumulative),  # season totals after this GW
             "margin": abs(scores["A"] - scores["B"]),
             "winner": winner,
             "loser": loser,
@@ -396,11 +401,41 @@ def build_data(config, teams_cfg, league_name, members, bootstrap,
             if r["gw"] > settled:
                 fines_out[eid] += r["fine"]
 
+    # Season total: the team with the lower cumulative score (net of hits)
+    # pays the season fine per player. It only becomes a real fine once
+    # every gameweek of the season has finished.
+    season_fine = config["season_fine_per_player"]
+    season_over = bool(events) and all(e.get("finished") for e in events)
+    totals = dict(results[-1]["cumulative"]) if results else {"A": 0, "B": 0}
+    if totals["A"] == totals["B"]:
+        leader, trailer = "tie", None
+    else:
+        leader = "A" if totals["A"] > totals["B"] else "B"
+        trailer = "B" if leader == "A" else "A"
+    season = {
+        "totals": totals,
+        "leader": leader,
+        "loser": trailer,
+        "margin": abs(totals["A"] - totals["B"]),
+        "through_gw": gw_list[-1] if gw_list else None,
+        "includes_live_gw": live_gw,
+        "total_gws": len(events),
+        "final": season_over,
+        "fine_per_player": season_fine,
+    }
+    if season_over and trailer:
+        last_gw = events[-1]["id"]
+        for eid in teams[trailer]["manager_ids"]:
+            fines_total[eid] += season_fine
+            if last_gw > settled:
+                fines_out[eid] += season_fine
+
     standings = {
         "played": len(final),
         "first_gw": final[0]["gw"] if final else None,
         "last_gw": final[-1]["gw"] if final else None,
         "ties": sum(1 for r in final if r["winner"] == "tie"),
+        "season": season,
     }
     for key in ("A", "B"):
         ids = teams[key]["manager_ids"]
@@ -460,6 +495,7 @@ def build_data(config, teams_cfg, league_name, members, bootstrap,
             "league_name": league_name,
             "last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "fine_per_player": fine,
+            "season_fine_per_player": season_fine,
             "settled_up_to_gw": settled,
             "team_size": TEAM_SIZE,
         },
@@ -508,6 +544,14 @@ def og_description(data) -> str:
             desc += f" GW{last['gw']}: {t[last['winner']]['name']} won {hi}–{lo}."
     if data["gameweek"]["rollover_from"] and not live:
         desc += f" {money(data['gameweek']['next_stake'])} rollover in play."
+    season = s.get("season")
+    if season and s["played"]:
+        if season["leader"] == "tie":
+            desc += " Season totals level."
+        else:
+            verb = "won" if season["final"] else "lead"
+            desc += (f" Season total: {t[season['leader']]['name']} {verb} by "
+                     f"{season['margin']} pts.")
     return desc
 
 
@@ -569,6 +613,11 @@ def summarise(data) -> str:
             f"Fines: {t['A']['name']} {money(s['A']['fines_total'])}, "
             f"{t['B']['name']} {money(s['B']['fines_total'])}."
         )
+        se = s["season"]
+        lines.append(
+            f"**Season total (to GW{se['through_gw']})**: {t['A']['name']} "
+            f"{se['totals']['A']} – {se['totals']['B']} {t['B']['name']}"
+        )
     hero = next((r for r in data["results"] if r["gw"] == g["hero_gw"]), None)
     if hero:
         lines.append(
@@ -592,9 +641,10 @@ def main() -> int:
     config = {**DEFAULT_CONFIG, **(load_json(CONFIG_FILE, {}) or {})}
     config["league_id"] = int(config["league_id"])
     config["settled_up_to_gw"] = max(0, int(config.get("settled_up_to_gw") or 0))
-    config["fine_per_player"] = float(config["fine_per_player"])
-    if config["fine_per_player"].is_integer():
-        config["fine_per_player"] = int(config["fine_per_player"])
+    for key in ("fine_per_player", "season_fine_per_player"):
+        config[key] = float(config[key])
+        if config[key].is_integer():
+            config[key] = int(config[key])
 
     issues: list[tuple[str, str]] = []
     try:
