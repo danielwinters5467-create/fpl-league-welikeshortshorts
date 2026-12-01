@@ -426,21 +426,78 @@ p{{margin:0 0 10px}}
 """
 
 
-def notify(report, site, problem=None):
+THREAD_TITLE = "Gameweek reports"
+
+
+def _links(report, site):
+    page = f"{site}reports/gw{report['gw']}.html" if site else ""
+    wa_text = report["whatsapp"] + (f"\n\nFull report: {page}" if page else "")
+    return "https://wa.me/?text=" + urllib.parse.quote(wa_text), page
+
+
+def _github(method, api_path, body=None):
+    req = urllib.request.Request(
+        f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}{api_path}",
+        data=json.dumps(body).encode("utf-8") if body is not None else None,
+        method=method,
+        headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
+                 "Accept": "application/vnd.github+json",
+                 "X-GitHub-Api-Version": "2022-11-28",
+                 "User-Agent": "fpl-team-battle"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.loads(resp.read() or b"null")
+
+
+def notify_github(report, site, problem=None) -> bool:
+    """Post the report in the repo's "Gameweek reports" issue, tagging the owner.
+
+    The tag sends a notification through the GitHub app and/or email.
+    """
+    if not os.environ.get("GITHUB_TOKEN") or not os.environ.get("GITHUB_REPOSITORY"):
+        print("Not running in GitHub Actions; no GitHub notification.")
+        return False
+    owner = os.environ["GITHUB_REPOSITORY"].split("/")[0]
+    wa_link, page = _links(report, site)
+    lines = [f"@{owner} **GW{report['gw']} report is ready** "
+             + ("(written by Claude)" if report.get("source") == "ai" else "(basic version)"),
+             "", f"> {report['headline']}", "",
+             f"📲 **[Send to WhatsApp]({wa_link})**"]
+    if page:
+        lines.append(f"📰 [Read the report]({page})")
+    if problem:
+        lines += ["", f"⚠️ The AI write-up failed because {problem}, so this is the automatic "
+                      "summary. Once that's fixed: Actions → Update FPL data → Run workflow, with "
+                      "*Rewrite the latest gameweek report* ticked."]
+    body = "\n".join(lines)
+    try:
+        issues = _github("GET", "/issues?state=all&per_page=100")
+        thread = next((i for i in issues or [] if i.get("title") == THREAD_TITLE
+                       and "pull_request" not in i), None)
+        if thread:
+            _github("POST", f"/issues/{thread['number']}/comments", {"body": body})
+        else:
+            intro = ("The FPL Team Battle workflow posts each gameweek report here and tags you, "
+                     "so you get a notification. Leave this issue open.")
+            _github("POST", "/issues", {"title": THREAD_TITLE, "body": intro + "\n\n---\n\n" + body})
+        print("GitHub notification posted.")
+        return True
+    except (OSError, ValueError) as exc:
+        print(f"::warning::Couldn't post the GitHub notification: {exc}")
+        return False
+
+
+def notify_ntfy(report, site, problem=None) -> bool:
+    """Optional extra: a push through the ntfy app, if the NTFY_TOPIC secret is set."""
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not topic:
-        print("::warning::No NTFY_TOPIC secret set, so no notification was sent.")
-        return
-    gw = report["gw"]
-    page = f"{site}reports/gw{gw}.html" if site else ""
-    wa_text = report["whatsapp"] + (f"\n\nFull report: {page}" if page else "")
-    wa_link = "https://wa.me/?text=" + urllib.parse.quote(wa_text)
+        return False
+    wa_link, page = _links(report, site)
     message = report["headline"]
     if problem:
         message += f"\n(Basic version: the AI write-up failed because {problem}.)"
     payload = {
         "topic": topic,
-        "title": f"GW{gw} report is ready",
+        "title": f"GW{report['gw']} report is ready",
         "message": message,
         "click": wa_link,
         "tags": ["soccer"],
@@ -451,9 +508,18 @@ def notify(report, site, problem=None):
                                  headers={"Content-Type": "application/json"}, method="POST")
     try:
         with urllib.request.urlopen(req, timeout=20) as resp:
-            print(f"Notification sent (HTTP {resp.status}).")
+            print(f"ntfy notification sent (HTTP {resp.status}).")
+            return True
     except OSError as exc:
-        print(f"::warning::Couldn't send the notification: {exc}")
+        print(f"::warning::Couldn't send the ntfy notification: {exc}")
+        return False
+
+
+def notify(report, site, problem=None):
+    sent_github = notify_github(report, site, problem)
+    sent_ntfy = notify_ntfy(report, site, problem)
+    if not (sent_github or sent_ntfy):
+        print("::warning::No notification was sent for this report.")
 
 
 def write(gw, content, source, data, site):

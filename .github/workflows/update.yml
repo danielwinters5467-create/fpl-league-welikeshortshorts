@@ -98,6 +98,7 @@ jobs:
       contents: read
       pages: write
       id-token: write
+      issues: write # to post the report notification
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -126,7 +127,8 @@ jobs:
       - name: Send the report notification
         if: needs.update.outputs.notify_gw != ''
         env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GITHUB_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }} # optional extra
           NOTIFY_GW: ${{ needs.update.outputs.notify_gw }}
           NOTIFY_PROBLEM: ${{ needs.update.outputs.notify_problem }}
         run: python3 scripts/notify.py "$NOTIFY_GW"
