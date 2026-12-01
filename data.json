@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-01T21:38:26Z",
+  "last_updated": "2026-12-01T22:07:19Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-01T21:38:26Z"
+  "last_checked": "2026-12-01T22:07:19Z"
  },
  "status": {
   "ok": true,
@@ -60,8 +60,8 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 5077,
-    "B": 5075
+    "A": 5083,
+    "B": 5081
    },
    "leader": "A",
    "loser": "B",
@@ -330,12 +330,12 @@
    "gw": 13,
    "status": "live",
    "scores": {
-    "A": 11,
-    "B": 3
+    "A": 17,
+    "B": 9
    },
    "cumulative": {
-    "A": 5077,
-    "B": 5075
+    "A": 5083,
+    "B": 5081
    },
    "margin": 8,
    "winner": "A",
@@ -826,9 +826,9 @@
    "fpl_name": "Ryan Skingle",
    "entry_name": "Not Too Xabi",
    "team": "A",
-   "rank": 4,
-   "gw_net": 3,
-   "season_net": 759,
+   "rank": 3,
+   "gw_net": 9,
+   "season_net": 765,
    "hits": 8,
    "fines_total": 30,
    "fines_paid": 0,
@@ -932,9 +932,9 @@
     },
     {
      "gw": 13,
-     "points": 3,
+     "points": 9,
      "hits": 0,
-     "net": 3
+     "net": 9
     }
    ]
   },
@@ -1062,7 +1062,7 @@
    "fpl_name": "James Ward",
    "entry_name": "When's the deadline?",
    "team": "A",
-   "rank": 7,
+   "rank": 8,
    "gw_net": 0,
    "season_net": 735,
    "hits": 4,
@@ -1180,7 +1180,7 @@
    "fpl_name": "Sam Ovens",
    "entry_name": "The Differential",
    "team": "B",
-   "rank": 3,
+   "rank": 4,
    "gw_net": 0,
    "season_net": 762,
    "hits": 0,
@@ -1535,8 +1535,8 @@
    "entry_name": "TwitterGameNow",
    "team": "B",
    "rank": 7,
-   "gw_net": 3,
-   "season_net": 735,
+   "gw_net": 9,
+   "season_net": 741,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -1640,9 +1640,9 @@
     },
     {
      "gw": 13,
-     "points": 3,
+     "points": 9,
      "hits": 0,
-     "net": 3
+     "net": 9
     }
    ]
   },
@@ -2080,9 +2080,9 @@
     "b": 2401215,
     "totals": {
      "a": 633,
-     "b": 735
+     "b": 741
     },
-    "margin": 102,
+    "margin": 108,
     "leader": "b",
     "drinks": [
      "a"
@@ -2094,7 +2094,7 @@
     },
     "gw": {
      "a": 0,
-     "b": 3
+     "b": 9
     }
    },
    {
@@ -2148,10 +2148,10 @@
     "a": 408318,
     "b": 2746708,
     "totals": {
-     "a": 759,
+     "a": 765,
      "b": 752
     },
-    "margin": 7,
+    "margin": 13,
     "leader": "a",
     "drinks": [
      "b"
@@ -2162,7 +2162,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 3,
+     "a": 9,
      "b": 0
     }
    }
