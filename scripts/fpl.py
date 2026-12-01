@@ -51,13 +51,19 @@ def get_json(path: str, retries: int = 3):
 
 
 def fetch_league(league_id: int):
-    """Return (league name, {entry_id: {player_name, entry_name}}), all pages."""
+    """Return (league info, {entry_id: {player_name, entry_name}}), all pages.
+
+    League info is {"name", "created"} (created is an ISO timestamp).
+    """
     members: dict[int, dict] = {}
-    name = ""
+    info = {}
     page = 1
     while True:
         d = get_json(f"/leagues-classic/{league_id}/standings/?page_standings={page}")
-        name = d.get("league", {}).get("name", "")
+        if not isinstance(d, dict):  # e.g. "The game is being updated."
+            raise FetchError(f"league standings: unexpected response {str(d)[:60]!r}")
+        league = d.get("league", {})
+        info = {"name": league.get("name", ""), "created": league.get("created")}
         for row in d["standings"]["results"]:
             members[int(row["entry"])] = {
                 "player_name": " ".join(str(row["player_name"]).split()),
@@ -70,14 +76,23 @@ def fetch_league(league_id: int):
             raise FetchError("league standings: too many pages")
     if not members:
         raise FetchError("league standings returned no managers")
-    return name, members
+    return info, members
 
 
 def fetch_histories(entry_ids):
-    """{entry_id: {gw: (points, transfer_cost, transfers_made, bench_points)}}."""
-    out = {}
+    """Each manager's season so far and their previous seasons.
+
+    Returns (current, past):
+      current = {entry_id: {gw: (points, transfer_cost, transfers_made, bench_points)}}
+      past    = {entry_id: {season_name: (total_points, overall_rank)}}
+    """
+    out, past = {}, {}
     for eid in entry_ids:
         hist = get_json(f"/entry/{eid}/history/")
+        if not isinstance(hist, dict):
+            raise FetchError(f"history for {eid}: unexpected response {str(hist)[:60]!r}")
+        past[eid] = {str(p["season_name"]): (int(p["total_points"]), int(p.get("rank") or 0))
+                     for p in hist.get("past", [])}
         out[eid] = {
             int(row["event"]): (
                 int(row["points"]),
@@ -88,7 +103,7 @@ def fetch_histories(entry_ids):
             for row in hist.get("current", [])
         }
         time.sleep(PAUSE)
-    return out
+    return out, past
 
 
 def fetch_live_points(gw: int) -> dict[int, int]:

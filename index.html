@@ -117,7 +117,7 @@
       padding-bottom: env(safe-area-inset-bottom);
     }
     @supports not (background: color-mix(in srgb, red 50%, blue)) { .bnav { background: var(--card); } }
-    .bnav .in { max-width: 640px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); }
+    .bnav .in { max-width: 640px; margin: 0 auto; display: grid; grid-template-columns: repeat(5, 1fr); }
     .bnav button {
       border: 0; background: none; padding: 8px 0 7px; cursor: pointer;
       display: flex; flex-direction: column; align-items: center; gap: 3px;
@@ -412,6 +412,23 @@
     .risk-owners b { color: var(--text); font-weight: 600; }
     .stat-tbl td.col-name .nm .tag { margin-right: 5px; }
 
+    /* All-time */
+    .at-detail td { background: var(--sunk); padding: 8px 12px 12px !important; white-space: normal; cursor: default; }
+    .at-seasons { display: flex; flex-wrap: wrap; gap: 6px; }
+    .at-seasons span {
+      font-size: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+      padding: 3px 7px; font-variant-numeric: tabular-nums; white-space: nowrap;
+    }
+    .at-seasons b { font-weight: 700; }
+
+    /* Fines (under construction) */
+    .soon { text-align: center; padding: 28px 8px 22px; }
+    .soon .big-ico { font-size: 40px; line-height: 1; }
+    .soon h2 { font-size: 19px; margin: 10px 0 6px; }
+    .soon p { margin: 0 auto 8px; max-width: 34ch; color: var(--muted); }
+    .soon ul { text-align: left; display: inline-block; margin: 6px 0 12px; padding-left: 20px; color: var(--muted); }
+    .foot-refresh { color: var(--muted); }
+
     /* Manager sheet */
     dialog.sheet {
       border: 0; padding: 0; color: var(--text); background: var(--card);
@@ -500,6 +517,7 @@
       <div class="subtabs" role="tablist" aria-label="Tables" data-group="tables">
         <button type="button" role="tab" data-sub="live" aria-selected="true">Live table</button>
         <button type="button" role="tab" data-sub="history" aria-selected="false">History</button>
+        <button type="button" role="tab" data-sub="alltime" aria-selected="false">All-time</button>
       </div>
       <article class="card tbl-card" id="panel-live">
         <h2>Managers</h2>
@@ -517,6 +535,7 @@
         <div class="table-wrap hist"><table id="htable"></table></div>
         <p class="tbl-foot" id="hfoot"></p>
       </article>
+      <article class="card tbl-card" id="panel-alltime" hidden></article>
     </section>
 
     <section id="view-h2h" role="tabpanel" aria-labelledby="nav-h2h" hidden>
@@ -532,9 +551,24 @@
       </div>
       <article class="card tbl-card" id="stats-body"></article>
     </section>
+
+    <section id="view-fines" role="tabpanel" aria-labelledby="nav-fines" hidden>
+      <article class="card soon">
+        <div class="big-ico" aria-hidden="true">🚧</div>
+        <h2>Fines tracker</h2>
+        <p><b>Under construction.</b> Coming soon:</p>
+        <ul>
+          <li>Who’s paid and who still owes</li>
+          <li>Each person’s fines, payments and balance</li>
+          <li>Team totals and the £50 season fine</li>
+          <li>One-tap Monzo pay buttons</li>
+        </ul>
+        <p>Until then, everyone’s fines and what they owe are in <a href="#table">Tables → Live table</a>.</p>
+      </article>
+    </section>
   </main>
 
-  <footer class="wrap">Data from the official FPL API</footer>
+  <footer class="wrap" id="foot"><span class="foot-refresh" id="foot-refresh"></span>Data from the official FPL API</footer>
 
   <nav class="bnav" aria-label="Sections">
     <div class="in" role="tablist">
@@ -546,6 +580,8 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.5a5 5 0 0 1 5 5"/></svg>H2H</button>
       <button type="button" role="tab" id="nav-stats" aria-controls="view-stats" aria-selected="false" data-view="stats">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>Stats</button>
+      <button type="button" role="tab" id="nav-fines" aria-controls="view-fines" aria-selected="false" data-view="fines">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h15a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V7z"/><path d="M3 7V6a2 2 0 0 1 2-2h11"/><circle cx="16.5" cy="13.5" r="1.2"/></svg>Fines</button>
     </div>
   </nav>
 
@@ -593,10 +629,12 @@
     function renderStatus() {
       const { meta, status, teams } = D;
       const nA = teams.A.manager_ids.length, nB = teams.B.manager_ids.length;
-      const ago = Math.round((Date.now() - new Date(meta.last_updated)) / 60000);
+      const checked = meta.last_checked || meta.last_updated;
+      const ago = Math.round((Date.now() - new Date(checked)) / 60000);
       const agoTxt = ago < 1 ? 'just now' : ago < 60 ? `${ago} min ago` : ago < 1440 ? `${Math.round(ago / 60)} h ago` : `${Math.round(ago / 1440)} d ago`;
       const warn = status.messages.filter(m => m.level === 'warning');
-      const head = `<div>Last updated <b>${esc(uk(meta.last_updated))}</b> UK time · ${agoTxt}</div>` +
+      $('#foot-refresh').textContent = `Last refreshed ${uk(checked)} UK time · `;
+      const head = `<div>Last refreshed <b>${esc(uk(checked))}</b> UK time · ${agoTxt}</div>` +
         (warn.length ? '' : `<div class="ok">✓ All ${nA + nB} managers matched · ${nA} v ${nB}</div>`);
       const list = status.messages.length
         ? `<ul class="issues">${status.messages.map(m => `<li class="${m.level === 'info' ? 'info' : ''}">${esc(m.text)}</li>`).join('')}</ul>`
@@ -1034,6 +1072,45 @@
         <p class="note-sm">Exposure counts each starter as 1, captain 2, triple captain 3. A player is flagged when one team has ${r.threshold} or more than the other. If he hauls, the more exposed team gains; if he blanks, the other team does.</p>`;
     }
 
+    /* ---------- All-time ---------- */
+    let at = { key: 'avg_finish', dir: 1 };
+    const atOpen = new Set();
+    const ordinal = n => n + (['th', 'st', 'nd', 'rd'][(n % 100 > 10 && n % 100 < 14) ? 0 : (n % 10 < 4 ? n % 10 : 0)] || 'th');
+    const AT_COLS = [
+      { key: 'seasons', label: 'Seasons', dir: -1, fmt: x => x },
+      { key: 'avg_finish', label: 'Avg pos', dir: 1, fmt: x => x.toFixed(1) },
+      { key: 'avg_points', label: 'Avg pts', dir: -1, fmt: fmt },
+      { key: 'best_finish', label: 'Best', dir: 1, fmt: ordinal },
+      { key: 'titles', label: 'Titles', dir: -1, fmt: x => x },
+    ];
+    function renderAlltime() {
+      const el = $('#panel-alltime'), A = D.alltime;
+      if (!A || !A.seasons.length) {
+        el.innerHTML = `<h2>All-time</h2><p class="empty">No completed seasons since the league started${A && A.since ? ` (${esc(A.since)})` : ''}.</p>`;
+        return;
+      }
+      const played = A.rows.filter(r => r.seasons), none = A.rows.filter(r => !r.seasons);
+      played.sort((a, b) => (at.key === 'name' ? a.name.localeCompare(b.name) : (a[at.key] - b[at.key])) * at.dir
+        || a.avg_finish - b.avg_finish || b.avg_points - a.avg_points);
+      const aria = k => (at.key === k ? (at.dir === 1 ? 'ascending' : 'descending') : 'none');
+      const head = `<th scope="col" class="col-name" aria-sort="${aria('name')}"><button type="button" data-atsort="name">Manager<span class="arrow" aria-hidden="true"></span></button></th>` +
+        AT_COLS.map(c => `<th scope="col" class="num" aria-sort="${aria(c.key)}"><button type="button" data-atsort="${c.key}">${c.label}<span class="arrow" aria-hidden="true"></span></button></th>`).join('');
+      const body = played.map(r => {
+        const open = atOpen.has(r.id);
+        const detail = open ? `<tr class="at-detail"><td colspan="${AT_COLS.length + 1}"><div class="at-seasons">${[...r.history].reverse().map(h =>
+          `<span>${esc(h.season)}: <b>${h.pos === 1 ? '🏆 ' : ''}${ordinal(h.pos)}</b> of ${h.of} · ${fmt(h.pts)}</span>`).join('')}</div></td></tr>` : '';
+        return `<tr data-at="${r.id}" tabindex="0" aria-expanded="${open}" aria-label="${esc(r.name)}: show season by season">
+            <td class="col-name"><span class="nm"><span class="tag ${tclass(r.team)}">${esc(team(r.team).short || r.team)}</span>${esc(r.name)}</span><span class="en">Best season: ${fmt(r.best_season.pts)} (${esc(r.best_season.season)})</span></td>
+            ${AT_COLS.map(c => `<td class="num${c.key === at.key ? ' strong' : ''}">${c.fmt(r[c.key])}</td>`).join('')}
+          </tr>${detail}`;
+      }).join('') + none.map(r => `<tr><td class="col-name"><span class="nm"><span class="tag ${tclass(r.team)}">${esc(team(r.team).short || r.team)}</span>${esc(r.name)}</span><span class="en">No completed seasons yet</span></td>${AT_COLS.map(() => '<td class="num muted">–</td>').join('')}</tr>`).join('');
+      const first = A.seasons[0], last = A.seasons[A.seasons.length - 1];
+      el.innerHTML = `<h2>All-time <span class="sub">${esc(first === last ? first : `${first}–${last}`)}</span></h2>
+        <p class="hint">Completed seasons since the league started · tap a manager for season by season</p>
+        <div class="table-wrap"><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>
+        <p class="tbl-foot">Avg pos = average finishing position; Avg pts = average season total. Each season, the members who played FPL that season are ranked by total points. Averages only count the seasons each person played, so joining later doesn’t count against anyone. FPL doesn’t keep old league tables or former members, so positions are among the current ${D.managers.length}. ${A.since ? `Seasons from ${esc(A.since)}, when the league was created. ` : ''}This season is added once it finishes.</p>`;
+    }
+
     /* ---------- Manager sheet ---------- */
     function openManager(id) {
       const m = D.managers.find(x => x.id === id);
@@ -1076,15 +1153,18 @@
     }
 
     /* ---------- Views & events ---------- */
-    const SECTIONS = ['battle', 'tables', 'h2h', 'stats'];
+    const SECTIONS = ['battle', 'tables', 'h2h', 'stats', 'fines'];
+    const TABLE_SUBS = ['live', 'history', 'alltime'];
     const STATS_SUBS = ['risk', 'captains', 'hits', 'mavericks'];
     let tablesSub = 'live';
     function route() {
       const [a, b] = location.hash.slice(1).split('/');
       if (a === 'players' || a === 'table') return ['tables', 'live'];
       if (a === 'history') return ['tables', 'history'];
-      if (a === 'tables') return ['tables', b === 'history' ? 'history' : 'live'];
+      if (a === 'alltime') return ['tables', 'alltime'];
+      if (a === 'tables') return ['tables', TABLE_SUBS.includes(b) ? b : 'live'];
       if (a === 'h2h') return ['h2h'];
+      if (a === 'fines') return ['fines'];
       if (a === 'stats') return ['stats', STATS_SUBS.includes(b) ? b : statsSub];
       return ['battle'];
     }
@@ -1096,10 +1176,9 @@
       let hash = section === 'battle' ? '' : section;
       if (section === 'tables') {
         tablesSub = sub || tablesSub;
-        $('#panel-live').hidden = tablesSub !== 'live';
-        $('#panel-history').hidden = tablesSub !== 'history';
+        for (const t of TABLE_SUBS) $(`#panel-${t}`).hidden = tablesSub !== t;
         document.querySelectorAll('[data-group="tables"] button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.sub === tablesSub)));
-        hash = tablesSub === 'history' ? 'history' : 'table';
+        hash = tablesSub === 'live' ? 'table' : tablesSub;
       }
       if (section === 'stats') {
         statsSub = sub || statsSub;
@@ -1177,6 +1256,21 @@
       const b = e.target.closest('#race button[data-gw]');
       if (b && e.pointerType === 'mouse') b.click();
     });
+    $('#panel-alltime').addEventListener('click', e => {
+      const sb = e.target.closest('button[data-atsort]');
+      if (sb) {
+        const k = sb.dataset.atsort, col = AT_COLS.find(c => c.key === k);
+        at = at.key === k ? { key: k, dir: -at.dir } : { key: k, dir: col ? col.dir : 1 };
+        renderAlltime();
+        return;
+      }
+      const tr = e.target.closest('tbody tr[data-at]');
+      if (tr) { const id = +tr.dataset.at; atOpen.has(id) ? atOpen.delete(id) : atOpen.add(id); renderAlltime(); }
+    });
+    $('#panel-alltime').addEventListener('keydown', e => {
+      const tr = e.target.closest('tbody tr[data-at]');
+      if (tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); tr.click(); }
+    });
     $('#panel-history').addEventListener('click', e => {
       const mode = e.target.closest('button[data-hmode]');
       if (mode) { hist.mode = mode.dataset.hmode; renderHistory(); return; }
@@ -1204,6 +1298,7 @@
       renderGws();
       renderPlayers();
       renderHistory();
+      renderAlltime();
       renderH2H();
       if (!$('#view-stats').hidden) renderStats();
     }

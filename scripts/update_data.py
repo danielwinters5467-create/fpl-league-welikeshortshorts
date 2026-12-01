@@ -471,7 +471,53 @@ def build_h2h(teams_cfg, members, managers, results, season_over, issues):
 def without_timestamp(d):
     d = copy.deepcopy(d)
     d.get("meta", {}).pop("last_updated", None)
+    d.get("meta", {}).pop("last_checked", None)
     return d
+
+
+def season_of(iso: str) -> str:
+    """'2021-08-03T10:00:00Z' -> '2021/22' (seasons run August to May)."""
+    d = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    y = d.year if d.month >= 7 else d.year - 1
+    return f"{y}/{(y + 1) % 100:02d}"
+
+
+def build_alltime(league_info, past, managers):
+    """All-time table from completed seasons since the league was created.
+
+    Each season, the members who played FPL that season are ranked by total
+    points (ties share a position). Averages only use the seasons each person
+    actually played, so joining later doesn't count against anyone.
+    """
+    created = league_info.get("created")
+    since = season_of(created) if created else None
+    start = int(since[:4]) if since else 0
+    seasons = sorted({s for p in past.values() for s in p if int(s[:4]) >= start},
+                     key=lambda s: int(s[:4]))
+    per = {m["id"]: [] for m in managers}
+    fields = {}
+    for season in seasons:
+        entries = [(m["id"], past.get(m["id"], {}).get(season)) for m in managers]
+        entries = [(eid, v[0]) for eid, v in entries if v]
+        fields[season] = len(entries)
+        for eid, pts in entries:
+            pos = 1 + sum(1 for _, other in entries if other > pts)
+            per[eid].append({"season": season, "pos": pos, "of": len(entries), "pts": pts})
+    rows = []
+    for m in managers:
+        r = per[m["id"]]
+        row = {"id": m["id"], "name": m["name"], "team": m["team"], "seasons": len(r), "history": r}
+        if r:
+            best = max(r, key=lambda x: x["pts"])
+            row.update({
+                "avg_finish": round(sum(x["pos"] for x in r) / len(r), 2),
+                "avg_points": round(sum(x["pts"] for x in r) / len(r)),
+                "best_finish": min(x["pos"] for x in r),
+                "titles": sum(1 for x in r if x["pos"] == 1),
+                "best_season": {"season": best["season"], "pts": best["pts"]},
+            })
+        rows.append(row)
+    return {"since": since, "created": created, "seasons": seasons, "fields": fields, "rows": rows}
 
 
 def og_description(data) -> str:
@@ -637,11 +683,12 @@ def main() -> int:
     issues: list[tuple[str, str]] = []
     try:
         bootstrap = get_json("/bootstrap-static/")
-        league_name, members = fetch_league(config["league_id"])
+        league_info, members = fetch_league(config["league_id"])
+        league_name = league_info["name"]
         events = bootstrap["events"]
         current = next((e for e in events if e.get("is_current")), None)
         live_gw = int(current["id"]) if current and not current.get("finished") else None
-        histories = fetch_histories(list(members))
+        histories, past = fetch_histories(list(members))
         fixtures = fetch_fixtures()
         new_finals = gw_cache.ensure_final(events, list(members), fixtures)
         live_teams = gw_cache.live_teams(live_gw, list(members)) if live_gw else {}
@@ -668,6 +715,7 @@ def main() -> int:
 
     data = build_data(config, teams_cfg, league_name, members, bootstrap,
                       histories, provisional, live_gw, issues)
+    data["alltime"] = build_alltime(league_info, past, data["managers"])
     finals = gw_cache.load_all_final()
     site = site_url(config, INDEX_FILE.read_text(encoding="utf-8") if INDEX_FILE.exists() else "")
 
@@ -683,14 +731,14 @@ def main() -> int:
     data["gameweek"]["report_due"] = report_due
     data["reports"] = report.index()
 
+    # last_updated = when the scores last changed; last_checked = this refresh.
+    data["meta"]["last_checked"] = data["meta"]["last_updated"]
     old = load_json(DATA_FILE)
     if old is not None and without_timestamp(old) == without_timestamp(data):
-        print("No change in the data; data.json left as it was.")
-        data = old
-    else:
-        DATA_FILE.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n",
-                             encoding="utf-8")
-        print("Wrote data.json")
+        data["meta"]["last_updated"] = old["meta"].get("last_updated", data["meta"]["last_updated"])
+        print("No change in the scores; saving the refresh time.")
+    DATA_FILE.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print("Wrote data.json")
 
     if update_og_tags(data, config):
         print("Updated Open Graph tags in index.html")
