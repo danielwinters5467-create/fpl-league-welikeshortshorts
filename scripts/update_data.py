@@ -1,24 +1,25 @@
 #!/usr/bin/env python3
 """
-Build data.json for the FPL Team Battle site.
+Build data.json (and stats.json, reports/) for the FPL Team Battle site.
 
 Fetches the public FPL API (no login needed), works out each gameweek's team
-scores, winners, fines and rollovers, and writes data.json. It also refreshes
-the Open Graph tags in index.html so WhatsApp link previews show the current
-overall score.
+scores, winners, fines, rollovers, season totals and head-to-heads, and writes
+data.json. Finished gameweeks are cached in cache/ (fetched once), the Stats
+tab is built from them into stats.json, and the gameweek report is written
+when it's due. It also refreshes the Open Graph tags in index.html so WhatsApp
+link previews show the current overall score.
 
 Safety: everything is fetched into memory first. If any request fails, the
 script stops before writing anything, so the previous data.json is kept.
-data.json is only rewritten when the data has actually changed.
+Files are only rewritten when their content has actually changed.
 
 Usage:
     python3 scripts/update_data.py            # normal run
     python3 scripts/update_data.py --strict   # exit 1 if a fetch fails
+    FORCE_REPORT=true python3 scripts/update_data.py   # rewrite the latest report
 
 By default a failed fetch prints a warning and exits 0, so a temporary FPL
 outage ("the game is being updated") doesn't turn the scheduled run red.
-
-Standard library only: no pip install needed.
 """
 
 from __future__ import annotations
@@ -29,29 +30,29 @@ import json
 import os
 import re
 import sys
-import time
-import urllib.error
-import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+import gw_cache
+import report
+import stats as stats_mod
+from fpl import (FetchError, fetch_fixtures, fetch_histories, fetch_league,
+                 fetch_live_points, get_json, provisional_points)
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data.json"
+STATS_FILE = ROOT / "stats.json"
 TEAMS_FILE = ROOT / "teams.json"
 CONFIG_FILE = ROOT / "config.json"
 INDEX_FILE = ROOT / "index.html"
 
-API = "https://fantasy.premierleague.com/api"
-USER_AGENT = (
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-)
 TEAM_SIZE = 7
 DEFAULT_CONFIG = {
     "league_id": 549694,
     "fine_per_player": 5,
     "season_fine_per_player": 50,
     "settled_up_to_gw": 0,
+    "reports_from_gw": 12,
     "site_url": "",
 }
 # Only used the very first time, when teams.json doesn't exist yet.
@@ -59,116 +60,6 @@ DEFAULT_TEAM_A = [
     "Daniel Winters", "Mark Smith", "Billy James", "Harry James",
     "Ryan Skingle", "Adam Knauer", "James Ward",
 ]
-# Chips whose effect on multipliers we compute ourselves. Anything else falls
-# back to the multiplier FPL reports on each pick.
-KNOWN_CHIPS = {None, "bboost", "3xc", "wildcard", "freehit"}
-
-
-# --------------------------------------------------------------------------
-# Fetching
-# --------------------------------------------------------------------------
-
-class FetchError(Exception):
-    """A request to the FPL API failed. Nothing will be written."""
-
-
-class NotFound(FetchError):
-    """The API returned 404 for this resource."""
-
-
-def get_json(path: str, retries: int = 3):
-    url = f"{API}{path}"
-    last = "unknown error"
-    for attempt in range(1, retries + 1):
-        req = urllib.request.Request(url, headers={
-            "User-Agent": USER_AGENT,
-            "Accept": "application/json, text/plain, */*",
-            "Accept-Language": "en-GB,en;q=0.9",
-            "Referer": "https://fantasy.premierleague.com/",
-        })
-        try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                return json.loads(resp.read().decode("utf-8"))
-        except urllib.error.HTTPError as exc:
-            if exc.code == 404:
-                raise NotFound(f"{url} returned 404") from exc
-            last = f"HTTP {exc.code}"
-        except (OSError, ValueError) as exc:  # network errors, bad JSON
-            last = f"{type(exc).__name__}: {exc}"
-        if attempt < retries:
-            time.sleep(3 * attempt)
-    raise FetchError(f"{url} failed after {retries} attempts ({last})")
-
-
-def fetch_league(league_id: int):
-    """Return (league name, {entry_id: {player_name, entry_name}}), all pages."""
-    members: dict[int, dict] = {}
-    name = ""
-    page = 1
-    while True:
-        d = get_json(f"/leagues-classic/{league_id}/standings/?page_standings={page}")
-        name = d.get("league", {}).get("name", "")
-        for row in d["standings"]["results"]:
-            members[int(row["entry"])] = {
-                "player_name": " ".join(str(row["player_name"]).split()),
-                "entry_name": str(row["entry_name"]).strip(),
-            }
-        if not d["standings"].get("has_next"):
-            break
-        page += 1
-        if page > 100:
-            raise FetchError("league standings: too many pages")
-    if not members:
-        raise FetchError("league standings returned no managers")
-    return name, members
-
-
-def fetch_histories(entry_ids):
-    """{entry_id: {gw: (points, transfer_cost)}} from each manager's history."""
-    out = {}
-    for eid in entry_ids:
-        hist = get_json(f"/entry/{eid}/history/")
-        out[eid] = {
-            int(row["event"]): (int(row["points"]), int(row["event_transfers_cost"]))
-            for row in hist.get("current", [])
-        }
-        time.sleep(0.15)
-    return out
-
-
-def fetch_provisional(gw: int, entry_ids):
-    """Live points for an unfinished gameweek, from picks + live player scores.
-
-    Applies captain / triple-captain multipliers and bench boost, ignores
-    automatic substitutions. Returns {entry_id: (points, cost, chip) or None}.
-    """
-    live = get_json(f"/event/{gw}/live/")
-    elements = live["elements"]
-    if isinstance(elements, dict):  # very old API shape
-        elements = [{"id": int(k), **v} for k, v in elements.items()]
-    player_pts = {int(el["id"]): int(el["stats"]["total_points"]) for el in elements}
-
-    out = {}
-    for eid in entry_ids:
-        try:
-            picks = get_json(f"/entry/{eid}/event/{gw}/picks/")
-        except NotFound:
-            out[eid] = None  # no team picked for this gameweek
-            continue
-        chip = picks.get("active_chip")
-        total = 0
-        for p in picks["picks"]:
-            if chip in KNOWN_CHIPS:
-                mult = 1 if (p["position"] <= 11 or chip == "bboost") else 0
-                if p.get("is_captain"):
-                    mult = 3 if chip == "3xc" else 2
-            else:
-                mult = int(p.get("multiplier", 0))
-            total += player_pts.get(int(p["element"]), 0) * mult
-        cost = int(picks.get("entry_history", {}).get("event_transfers_cost", 0))
-        out[eid] = (total, cost, chip)
-        time.sleep(0.15)
-    return out
 
 
 # --------------------------------------------------------------------------
@@ -260,7 +151,8 @@ def resolve_teams(teams_cfg, members):
                     f"kept in {labels[assignment[match]]}."))
                 continue
             assignment[match] = key
-            display[match] = name or members[match]["player_name"]
+            display[match] = (" ".join(str(listed.get("display_name") or "").split())
+                              or name or members[match]["player_name"])
 
     # Team B is everyone else in the league.
     for eid, m in members.items():
@@ -330,6 +222,7 @@ def build_data(config, teams_cfg, league_name, members, bootstrap,
         net[eid], rows[eid] = {}, []
         missing = []
         for g in gw_list:
+            extra = {}
             if g == live_gw:
                 pr = provisional.get(eid)
                 pts, hits = (pr[0], pr[1]) if pr else (0, 0)
@@ -338,9 +231,12 @@ def build_data(config, teams_cfg, league_name, members, bootstrap,
             else:
                 if g not in histories[eid]:
                     missing.append(g)
-                pts, hits = histories[eid].get(g, (0, 0))
+                h = histories[eid].get(g, (0, 0))
+                pts, hits = h[0], h[1]
+                if len(h) >= 4:
+                    extra = {"transfers": h[2], "bench": h[3]}
             net[eid][g] = pts - hits
-            rows[eid].append({"gw": g, "points": pts, "hits": hits, "net": pts - hits})
+            rows[eid].append({"gw": g, "points": pts, "hits": hits, "net": pts - hits, **extra})
         if missing:
             issues.append(("info",
                 f"{display[eid]} has no FPL score for "
@@ -487,6 +383,8 @@ def build_data(config, teams_cfg, league_name, members, bootstrap,
                 "history": rows[eid],
             })
 
+    h2h = build_h2h(teams_cfg, members, managers, results, season_over, issues)
+
     warnings = [t for lvl, t in issues if lvl == "warning"]
     return {
         "meta": {
@@ -508,6 +406,61 @@ def build_data(config, teams_cfg, league_name, members, bootstrap,
         "standings": standings,
         "results": results,
         "managers": managers,
+        "h2h": h2h,
+    }
+
+
+def build_h2h(teams_cfg, members, managers, results, season_over, issues):
+    """The season-long individual match-ups (loser does a tequila)."""
+    cfg = teams_cfg.get("h2h") or {}
+    pairs_cfg = cfg.get("pairs") or []
+    if not pairs_cfg:
+        return None
+    tie_rule = cfg.get("tie_rule", "both")
+    by_id = {m["id"]: m for m in managers}
+    by_name = {}
+    for m in managers:
+        for n in (m["name"], m["fpl_name"]):
+            by_name.setdefault(norm(n), m["id"])
+
+    def resolve(side):
+        eid = side.get("entry_id")
+        if eid in by_id:
+            return eid
+        return by_name.get(norm(side.get("name", "")))
+
+    final_gws = [r["gw"] for r in results if r["status"] != "live"]
+    pairs = []
+    for i, pc in enumerate(pairs_cfg, 1):
+        a, b = resolve(pc.get("a", {})), resolve(pc.get("b", {}))
+        if not a or not b:
+            issues.append(("warning", f"Head-to-head {i}: couldn't find "
+                           f"{pc.get('a', {}).get('name') if not a else pc.get('b', {}).get('name')} "
+                           f"in the league."))
+            continue
+        ma, mb = by_id[a], by_id[b]
+        ha = {r["gw"]: r["net"] for r in ma["history"]}
+        hb = {r["gw"]: r["net"] for r in mb["history"]}
+        wins = {"a": 0, "b": 0, "draws": 0}
+        for g in final_gws:
+            x, y = ha.get(g, 0), hb.get(g, 0)
+            wins["a" if x > y else "b" if y > x else "draws"] += 1
+        ta, tb = ma["season_net"], mb["season_net"]
+        leader = "a" if ta > tb else "b" if tb > ta else "tie"
+        drinks = (["b"] if leader == "a" else ["a"] if leader == "b"
+                  else (["a", "b"] if tie_rule == "both" else []))
+        pairs.append({"n": i, "a": a, "b": b, "totals": {"a": ta, "b": tb},
+                      "margin": abs(ta - tb), "leader": leader, "drinks": drinks,
+                      "wins": wins, "gw": {"a": ma["gw_net"], "b": mb["gw_net"]}})
+    return {
+        "tie_rule": tie_rule,
+        "final": season_over,
+        "pairs": pairs,
+        "summary": {
+            "A": sum(1 for p in pairs if p["leader"] == "a"),
+            "B": sum(1 for p in pairs if p["leader"] == "b"),
+            "level": sum(1 for p in pairs if p["leader"] == "tie"),
+        },
     }
 
 
@@ -518,7 +471,53 @@ def build_data(config, teams_cfg, league_name, members, bootstrap,
 def without_timestamp(d):
     d = copy.deepcopy(d)
     d.get("meta", {}).pop("last_updated", None)
+    d.get("meta", {}).pop("last_checked", None)
     return d
+
+
+def season_of(iso: str) -> str:
+    """'2021-08-03T10:00:00Z' -> '2021/22' (seasons run August to May)."""
+    d = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    y = d.year if d.month >= 7 else d.year - 1
+    return f"{y}/{(y + 1) % 100:02d}"
+
+
+def build_alltime(league_info, past, managers, alltime_from=None):
+    """All-time table from completed seasons since the league was created.
+
+    Each season, the members who played FPL that season are ranked by total
+    points (ties share a position). Averages only use the seasons each person
+    actually played, so joining later doesn't count against anyone.
+    """
+    created = league_info.get("created")
+    since = alltime_from or (season_of(created) if created else None)
+    start = int(since[:4]) if since else 0
+    seasons = sorted({s for p in past.values() for s in p if int(s[:4]) >= start},
+                     key=lambda s: int(s[:4]))
+    per = {m["id"]: [] for m in managers}
+    fields = {}
+    for season in seasons:
+        entries = [(m["id"], past.get(m["id"], {}).get(season)) for m in managers]
+        entries = [(eid, v[0]) for eid, v in entries if v]
+        fields[season] = len(entries)
+        for eid, pts in entries:
+            pos = 1 + sum(1 for _, other in entries if other > pts)
+            per[eid].append({"season": season, "pos": pos, "of": len(entries), "pts": pts})
+    rows = []
+    for m in managers:
+        r = per[m["id"]]
+        row = {"id": m["id"], "name": m["name"], "team": m["team"], "seasons": len(r), "history": r}
+        if r:
+            best = max(r, key=lambda x: x["pts"])
+            row.update({
+                "avg_finish": round(sum(x["pos"] for x in r) / len(r), 2),
+                "avg_points": round(sum(x["pts"] for x in r) / len(r)),
+                "best_finish": min(x["pos"] for x in r),
+                "titles": sum(1 for x in r if x["pos"] == 1),
+                "best_season": {"season": best["season"], "pts": best["pts"]},
+            })
+        rows.append(row)
+    return {"since": since, "created": created, "seasons": seasons, "fields": fields, "rows": rows}
 
 
 def og_description(data) -> str:
@@ -636,8 +635,43 @@ def summarise(data) -> str:
     return "\n".join(lines)
 
 
+def write_if_changed(path: Path, obj, ignore=("generated",)) -> bool:
+    """Write JSON only when the content (ignoring timestamps) has changed."""
+    old = load_json(path)
+    strip = lambda d: {k: v for k, v in (d or {}).items() if k not in ignore}
+    if old is not None and strip(old) == strip(obj):
+        return False
+    path.write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return True
+
+
+def risk_context(events, live_gw, live_teams, finals, entry_ids):
+    """Which teams to measure exposure on: the real teams once the deadline has
+    passed, otherwise each manager's most recent team (projected)."""
+    if live_gw:
+        deadline = next((e["deadline_time"] for e in events if int(e["id"]) == live_gw), None)
+        return {"gw": live_gw, "basis": "confirmed", "deadline": deadline, "teams": live_teams}
+    nxt = next((e for e in events if e.get("is_next")), None)
+    if not nxt or not finals:
+        return None
+    gws = sorted(finals, reverse=True)
+    teams = {}
+    for eid in entry_ids:
+        for i, g in enumerate(gws):
+            t = finals[g]["managers"].get(str(eid))
+            if not t:
+                continue
+            if t.get("chip") == "freehit" and i + 1 < len(gws):
+                continue  # a Free Hit team reverts, so use the week before
+            teams[str(eid)] = t
+            break
+    return {"gw": int(nxt["id"]), "basis": "projected", "deadline": nxt.get("deadline_time"),
+            "teams": teams}
+
+
 def main() -> int:
     strict = "--strict" in sys.argv
+    force_report = os.environ.get("FORCE_REPORT", "").lower() in ("1", "true", "yes")
     config = {**DEFAULT_CONFIG, **(load_json(CONFIG_FILE, {}) or {})}
     config["league_id"] = int(config["league_id"])
     config["settled_up_to_gw"] = max(0, int(config.get("settled_up_to_gw") or 0))
@@ -649,16 +683,28 @@ def main() -> int:
     issues: list[tuple[str, str]] = []
     try:
         bootstrap = get_json("/bootstrap-static/")
-        league_name, members = fetch_league(config["league_id"])
+        league_info, members = fetch_league(config["league_id"])
+        league_name = league_info["name"]
         events = bootstrap["events"]
         current = next((e for e in events if e.get("is_current")), None)
         live_gw = int(current["id"]) if current and not current.get("finished") else None
-        histories = fetch_histories(list(members))
-        provisional = fetch_provisional(live_gw, list(members)) if live_gw else {}
+        histories, past = fetch_histories(list(members))
+        fixtures = fetch_fixtures()
+        new_finals = gw_cache.ensure_final(events, list(members), fixtures)
+        live_teams = gw_cache.live_teams(live_gw, list(members)) if live_gw else {}
+        live_pts = fetch_live_points(live_gw) if live_gw else {}
     except FetchError as exc:
         msg = f"FPL fetch failed, keeping the previous data.json. {exc}"
         print(f"::warning::{msg}")
         return 1 if strict else 0
+    if new_finals:
+        print(f"Cached gameweek details: {', '.join('GW' + str(g) for g in new_finals)}")
+
+    provisional = {}
+    for eid in members:
+        team = live_teams.get(str(eid))
+        provisional[eid] = ((provisional_points(team, live_pts), team["hits"], team["chip"])
+                            if team else None)
 
     teams_cfg = load_json(TEAMS_FILE)
     if teams_cfg is None:
@@ -669,15 +715,31 @@ def main() -> int:
 
     data = build_data(config, teams_cfg, league_name, members, bootstrap,
                       histories, provisional, live_gw, issues)
+    data["alltime"] = build_alltime(league_info, past, data["managers"],
+                                    config.get("alltime_from_season") or None)
+    finals = gw_cache.load_all_final()
+    site = site_url(config, INDEX_FILE.read_text(encoding="utf-8") if INDEX_FILE.exists() else "")
 
+    # Stats tab
+    stats = stats_mod.build_stats(data, finals, bootstrap, fixtures,
+                                  risk_context(events, live_gw, live_teams, finals, list(members)))
+    stats["generated"] = data["meta"]["last_updated"]
+    if write_if_changed(STATS_FILE, stats):
+        print("Wrote stats.json")
+
+    # Gameweek report (when due)
+    report_due, to_notify = report.run(data, finals, bootstrap, config, site, force=force_report)
+    data["gameweek"]["report_due"] = report_due
+    data["reports"] = report.index()
+
+    # last_updated = when the scores last changed; last_checked = this refresh.
+    data["meta"]["last_checked"] = data["meta"]["last_updated"]
     old = load_json(DATA_FILE)
     if old is not None and without_timestamp(old) == without_timestamp(data):
-        print("No change in the data; data.json left as it was.")
-        data = old
-    else:
-        DATA_FILE.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n",
-                             encoding="utf-8")
-        print("Wrote data.json")
+        data["meta"]["last_updated"] = old["meta"].get("last_updated", data["meta"]["last_updated"])
+        print("No change in the scores; saving the refresh time.")
+    DATA_FILE.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print("Wrote data.json")
 
     if update_og_tags(data, config):
         print("Updated Open Graph tags in index.html")
@@ -690,6 +752,17 @@ def main() -> int:
     for m in data["status"]["messages"]:
         if m["level"] == "warning":
             print(f"::warning::{m['text']}")
+
+    # The phone notification goes out after the site is published (a later
+    # workflow step), so its "Read report" link works straight away.
+    if to_notify:
+        gw, problem = to_notify
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+                f.write(f"notify_gw={gw}\n")
+                f.write("notify_problem=" + " ".join(str(problem or "").split()) + "\n")
+        else:
+            report.notify(report.load(gw), site, problem)
     return 0
 
 

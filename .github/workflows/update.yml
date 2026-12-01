@@ -2,10 +2,20 @@ name: Update FPL data
 
 on:
   schedule:
-    # Every 30 minutes. Minutes 7 and 37 dodge the busy top/half of the hour,
-    # when GitHub often delays scheduled runs.
-    - cron: "7,37 * * * *"
+    # Wakes every 30 minutes (at :17 and :47). A quick check then decides
+    # whether anything is actually due, without contacting FPL:
+    #   - during a gameweek: from the deadline until FPL locks the points
+    #   - the nightly refresh just after midnight UK time
+    #   - the gameweek report: 09:15 UK the day after the last match
+    #     (or as soon as FPL locks the points, if that's later)
+    # Otherwise the run stops within seconds.
+    - cron: "17,47 * * * *"
   workflow_dispatch: # the "Run workflow" button
+    inputs:
+      force_report:
+        description: "Rewrite the latest gameweek report (uses one Claude call)"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -21,25 +31,48 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
+      notify_gw: ${{ steps.build.outputs.notify_gw }}
+      notify_problem: ${{ steps.build.outputs.notify_problem }}
     steps:
       - uses: actions/checkout@v7
 
-      - name: Fetch FPL data and rebuild data.json
-        # Standard-library Python only. If any FPL request fails the script
-        # leaves data.json untouched (and prints a warning).
+      - name: Anything due?
+        id: due
+        run: python3 scripts/schedule_check.py
+
+      - uses: actions/setup-python@v7
+        if: steps.due.outputs.due == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Install the Anthropic SDK (for the gameweek report)
+        if: steps.due.outputs.due == 'true'
+        run: pip install --quiet "anthropic==2.16.0"
+
+      - name: Fetch FPL data and rebuild the site data
+        id: build
+        if: steps.due.outputs.due == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FORCE_REPORT: ${{ inputs.force_report }}
+        # Standard-library Python plus the Anthropic SDK. If any FPL request
+        # fails the script leaves every file untouched (and prints a warning).
         run: python3 scripts/update_data.py
 
-      - name: Commit data.json if it changed
+      - name: Commit changes
         id: commit
+        if: steps.due.outputs.due == 'true'
         run: |
-          if git diff --quiet -- data.json index.html teams.json; then
-            echo "Data unchanged, nothing to commit."
+          for p in data.json stats.json index.html teams.json cache reports; do
+            [ -e "$p" ] && git add -A -- "$p"
+          done
+          if git diff --cached --quiet; then
+            echo "Nothing changed, nothing to commit."
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json index.html teams.json
           git commit -m "Update FPL data ($(date -u '+%Y-%m-%d %H:%M') UTC)"
           pushed=false
           for attempt in 1 2 3; do
@@ -50,7 +83,7 @@ jobs:
             sleep 5
           done
           if [ "$pushed" != true ]; then
-            echo "::error::Could not push the updated data.json"
+            echo "::error::Could not push the updated data"
             exit 1
           fi
           echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -65,6 +98,7 @@ jobs:
       contents: read
       pages: write
       id-token: write
+      issues: write # to post the report notification
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -77,6 +111,8 @@ jobs:
         run: |
           mkdir _site
           cp index.html data.json og-image.png icon.png _site/
+          if [ -f stats.json ]; then cp stats.json _site/; fi
+          if [ -d reports ]; then cp -r reports _site/; fi
 
       - uses: actions/configure-pages@v5
 
@@ -87,3 +123,12 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      - name: Send the report notification
+        if: needs.update.outputs.notify_gw != ''
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }} # optional extra
+          NOTIFY_GW: ${{ needs.update.outputs.notify_gw }}
+          NOTIFY_PROBLEM: ${{ needs.update.outputs.notify_problem }}
+        run: python3 scripts/notify.py "$NOTIFY_GW"

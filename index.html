@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>FPL Team Battle</title>
   <!-- og:start -->
-  <meta name="description" content="Overall: Team A 6–6 Team B in gameweeks won (GW1–12). GW12: Team B won 390–337. Season total: Team B lead by 6 pts.">
+  <meta name="description" content="Overall: Team A 6–6 Team B in gameweeks won (GW1–12). GW13 live: Team A 0–0 Team B. Season total: Team B lead by 6 pts.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FPL Team Battle">
   <meta property="og:title" content="FPL Team Battle">
-  <meta property="og:description" content="Overall: Team A 6–6 Team B in gameweeks won (GW1–12). GW12: Team B won 390–337. Season total: Team B lead by 6 pts.">
+  <meta property="og:description" content="Overall: Team A 6–6 Team B in gameweeks won (GW1–12). GW13 live: Team A 0–0 Team B. Season total: Team B lead by 6 pts.">
   <meta property="og:url" content="https://danielwinters5467-create.github.io/fpl-league-welikeshortshorts/">
   <meta property="og:image" content="https://danielwinters5467-create.github.io/fpl-league-welikeshortshorts/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -17,7 +17,7 @@
   <meta property="og:image:alt" content="FPL Team Battle">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="FPL Team Battle">
-  <meta name="twitter:description" content="Overall: Team A 6–6 Team B in gameweeks won (GW1–12). GW12: Team B won 390–337. Season total: Team B lead by 6 pts.">
+  <meta name="twitter:description" content="Overall: Team A 6–6 Team B in gameweeks won (GW1–12). GW13 live: Team A 0–0 Team B. Season total: Team B lead by 6 pts.">
   <!-- og:end -->
   <meta name="theme-color" content="#f2f3f5" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0d0f13" media="(prefers-color-scheme: dark)">
@@ -79,7 +79,7 @@
       color: var(--text);
       font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       -webkit-font-smoothing: antialiased;
-      padding-bottom: env(safe-area-inset-bottom);
+      padding-bottom: calc(66px + env(safe-area-inset-bottom));
     }
     button { font: inherit; color: inherit; }
     h1, h2, h3 { margin: 0; line-height: 1.2; }
@@ -98,7 +98,7 @@
     @supports not (background: color-mix(in srgb, red 50%, blue)) {
       header.top { background: var(--bg); }
     }
-    .brand { display: flex; align-items: center; gap: 10px; padding: 12px 0 10px; }
+    .brand { display: flex; align-items: center; gap: 10px; padding: 12px 0 11px; }
     .logo { width: 26px; height: 26px; border-radius: 7px; overflow: hidden; display: flex; flex: none; }
     .logo i { flex: 1; }
     .logo i:first-child { background: var(--a); }
@@ -106,16 +106,38 @@
     .brand h1 { font-size: 17px; font-weight: 700; letter-spacing: -.01em; }
     .brand p { margin: 0; font-size: 12.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .brand > div { min-width: 0; }
-    .tabs {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
-      background: var(--track); border-radius: 11px; padding: 3px; margin-bottom: 10px;
+
+    /* Bottom navigation */
+    .bnav {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+      background: color-mix(in srgb, var(--card) 92%, transparent);
+      -webkit-backdrop-filter: saturate(1.4) blur(12px);
+      backdrop-filter: saturate(1.4) blur(12px);
+      border-top: 1px solid var(--line);
+      padding-bottom: env(safe-area-inset-bottom);
     }
-    .tabs button {
-      border: 0; background: transparent; border-radius: 8px; padding: 8px 0;
-      font-weight: 600; font-size: 14px; color: var(--muted); cursor: pointer;
+    @supports not (background: color-mix(in srgb, red 50%, blue)) { .bnav { background: var(--card); } }
+    .bnav .in { max-width: 640px; margin: 0 auto; display: grid; grid-template-columns: repeat(5, 1fr); }
+    .bnav button {
+      border: 0; background: none; padding: 8px 0 7px; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; gap: 3px;
+      font-size: 11px; font-weight: 600; color: var(--faint); -webkit-tap-highlight-color: transparent;
+    }
+    .bnav svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+    .bnav button[aria-selected="true"] { color: var(--text); }
+    .bnav button:focus-visible { outline: 2px solid var(--a); outline-offset: -4px; border-radius: 10px; }
+
+    /* Sub-tabs inside a section */
+    .subtabs {
+      display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 3px;
+      background: var(--track); border-radius: 11px; padding: 3px; margin: 0 0 12px;
+    }
+    .subtabs button {
+      border: 0; background: transparent; border-radius: 8px; padding: 7px 4px; cursor: pointer;
+      font-weight: 600; font-size: 13px; color: var(--muted); white-space: nowrap;
       -webkit-tap-highlight-color: transparent;
     }
-    .tabs button[aria-selected="true"] { background: var(--card); color: var(--text); box-shadow: var(--shadow); }
+    .subtabs button[aria-selected="true"] { background: var(--card); color: var(--text); box-shadow: var(--shadow); }
 
     /* Status line */
     .status { font-size: 12.5px; color: var(--muted); margin: 10px 0 12px; }
@@ -246,7 +268,15 @@
     details[open] .chev { transform: rotate(225deg) translate(-2px, -1px); }
     .c-note { grid-column: 2 / -1; font-size: 12px; color: var(--muted); margin-top: 4px; }
     .c-note.roll { color: var(--text); font-weight: 600; }
-    .gw-body { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding: 4px 16px 16px; background: var(--sunk); }
+    .gw-body { padding: 4px 16px 16px; background: var(--sunk); }
+    .gw-mgrs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .gw-switch { margin: 6px 0 12px; }
+    .gw-switch button[aria-selected="true"] { background: var(--card); }
+    .gw-rep { font-size: 14px; }
+    .gw-rep .rep-h { font-size: 15px; margin: 2px 0 8px; line-height: 1.3; }
+    .gw-rep h5 { font-size: 13.5px; margin: 12px 0 3px; }
+    .gw-rep p { margin: 0 0 7px; }
+    .gw-rep a { color: inherit; font-weight: 600; }
     .gw-body h3 { font-size: 13px; display: flex; align-items: center; gap: 6px; margin-bottom: 6px; min-width: 0; }
     .gw-body h3 span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .gw-body h3 b { margin-left: auto; font-variant-numeric: tabular-nums; }
@@ -342,6 +372,63 @@
     .hist th .lv { display: block; font-size: 9px; font-weight: 800; color: var(--live); letter-spacing: .04em; }
     .hist thead .c-name, .hist thead .c-tot { z-index: 3; }
 
+    /* Report card */
+    .rep-eyebrow { display: flex; justify-content: space-between; gap: 8px; margin: 0 0 6px; font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+    .card > h2.rep-head { display: block; font-size: 18px; line-height: 1.3; margin: 0 0 8px; letter-spacing: -.01em; }
+    .rep-head a { color: inherit; text-decoration: none; }
+    .rep-teaser { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
+    .rep-link { font-weight: 600; font-size: 14px; color: inherit; }
+    .rep-past { margin: 10px 0 0; font-size: 12.5px; color: var(--muted); }
+    .rep-past a { color: inherit; }
+
+    /* Head-to-heads */
+    .h2h-sum { margin: -4px 0 6px; font-size: 13px; color: var(--muted); }
+    .pairs { list-style: none; margin: 0; padding: 0; }
+    .pair { padding: 12px 0 10px; border-top: 1px solid var(--line); }
+    .pair-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 8px; }
+    .pside { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+    .pside.b { align-items: flex-end; text-align: right; }
+    .pname { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; font-weight: 600; font-size: 14px; }
+    .pname > span:not(.tq) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .pname.a > .sw { background: var(--a); }
+    .pname.b > .sw { background: var(--b); }
+    .ptot { font-size: 24px; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+    .pside.lose .ptot { color: var(--muted); font-weight: 700; }
+    .pmid { color: var(--faint); font-size: 12px; font-weight: 600; padding-bottom: 5px; }
+    .pmeta { display: flex; justify-content: space-between; gap: 8px; margin-top: 6px; font-size: 12px; color: var(--muted); }
+    .pstat { margin: 3px 0 0; font-size: 13px; font-weight: 600; }
+    .tq { font-size: 15px; line-height: 1; }
+
+    /* Stats */
+    .tbl-card > .note-sm, .tbl-card > .empty { margin: 0; padding: 10px 16px 16px; }
+    .tbl-card > .lead { margin: 0 16px 10px; font-size: 12.5px; color: var(--muted); }
+    .risk-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+    .risk-item { padding: 12px 16px; border-bottom: 1px solid var(--line); }
+    .risk-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .risk-name { font-weight: 700; }
+    .risk-fx { display: block; font-size: 12.5px; color: var(--muted); }
+    .risk-item .split { margin: 8px 0 6px; height: 6px; }
+    .risk-owners { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+    .risk-owners b { color: var(--text); font-weight: 600; }
+    .stat-tbl td.col-name .nm .tag { margin-right: 5px; }
+
+    /* All-time */
+    .at-detail td { background: var(--sunk); padding: 8px 12px 12px !important; white-space: normal; cursor: default; }
+    .at-seasons { display: flex; flex-wrap: wrap; gap: 6px; }
+    .at-seasons span {
+      font-size: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+      padding: 3px 7px; font-variant-numeric: tabular-nums; white-space: nowrap;
+    }
+    .at-seasons b { font-weight: 700; }
+
+    /* Fines (under construction) */
+    .soon { text-align: center; padding: 28px 8px 22px; }
+    .soon .big-ico { font-size: 40px; line-height: 1; }
+    .soon h2 { font-size: 19px; margin: 10px 0 6px; }
+    .soon p { margin: 0 auto 8px; max-width: 34ch; color: var(--muted); }
+    .soon ul { text-align: left; display: inline-block; margin: 6px 0 12px; padding-left: 20px; color: var(--muted); }
+    .foot-refresh { color: var(--muted); }
+
     /* Manager sheet */
     dialog.sheet {
       border: 0; padding: 0; color: var(--text); background: var(--card);
@@ -397,6 +484,7 @@
       th, td { padding-left: 2px; padding-right: 2px; }
       .stats b { font-size: 16px; }
       .hist .c-name { width: 114px; min-width: 114px; max-width: 114px; }
+      .subtabs button { font-size: 12.5px; }
       .hist .c-tot { left: 114px; }
     }
   </style>
@@ -411,35 +499,33 @@
           <p id="league">&nbsp;</p>
         </div>
       </div>
-      <nav class="tabs" role="tablist" aria-label="View">
-        <button type="button" role="tab" id="tab-teams" aria-controls="view-teams" aria-selected="true" data-view="teams">Teams</button>
-        <button type="button" role="tab" id="tab-players" aria-controls="view-players" aria-selected="false" data-view="players">Players</button>
-        <button type="button" role="tab" id="tab-history" aria-controls="view-history" aria-selected="false" data-view="history">History</button>
-      </nav>
     </div>
   </header>
 
   <main class="wrap">
     <div class="status" id="status" role="status">Loading…</div>
 
-    <section id="view-teams" role="tabpanel" aria-labelledby="tab-teams">
+    <section id="view-battle" role="tabpanel" aria-labelledby="nav-battle">
       <article class="card" id="hero"></article>
+      <article class="card" id="report-card" hidden></article>
       <article class="card" id="season"></article>
       <article class="card" id="overall"></article>
       <article class="card gw-card" id="gws"></article>
     </section>
 
-    <section id="view-players" role="tabpanel" aria-labelledby="tab-players" hidden>
-      <article class="card tbl-card">
+    <section id="view-tables" role="tabpanel" aria-labelledby="nav-tables" hidden>
+      <div class="subtabs" role="tablist" aria-label="Tables" data-group="tables">
+        <button type="button" role="tab" data-sub="live" aria-selected="true">Live table</button>
+        <button type="button" role="tab" data-sub="history" aria-selected="false">History</button>
+        <button type="button" role="tab" data-sub="alltime" aria-selected="false">All-time</button>
+      </div>
+      <article class="card tbl-card" id="panel-live">
         <h2>Managers</h2>
         <p class="hint">Tap a column to sort · tap a manager for their gameweeks</p>
         <div class="table-wrap"><table id="ptable"></table></div>
         <p class="tbl-foot" id="pfoot"></p>
       </article>
-    </section>
-
-    <section id="view-history" role="tabpanel" aria-labelledby="tab-history" hidden>
-      <article class="card tbl-card">
+      <article class="card tbl-card" id="panel-history" hidden>
         <h2>Gameweek history</h2>
         <p class="hint">Every manager, every gameweek · scroll sideways for older weeks</p>
         <div class="seg" role="group" aria-label="Show">
@@ -449,10 +535,55 @@
         <div class="table-wrap hist"><table id="htable"></table></div>
         <p class="tbl-foot" id="hfoot"></p>
       </article>
+      <article class="card tbl-card" id="panel-alltime" hidden></article>
+    </section>
+
+    <section id="view-h2h" role="tabpanel" aria-labelledby="nav-h2h" hidden>
+      <article class="card" id="h2h"></article>
+    </section>
+
+    <section id="view-stats" role="tabpanel" aria-labelledby="nav-stats" hidden>
+      <div class="subtabs" role="tablist" aria-label="Stats" data-group="stats">
+        <button type="button" role="tab" data-sub="risk" aria-selected="true">Risk</button>
+        <button type="button" role="tab" data-sub="captains" aria-selected="false">Captains</button>
+        <button type="button" role="tab" data-sub="hits" aria-selected="false">Hits</button>
+        <button type="button" role="tab" data-sub="mavericks" aria-selected="false">Mavericks</button>
+      </div>
+      <article class="card tbl-card" id="stats-body"></article>
+    </section>
+
+    <section id="view-fines" role="tabpanel" aria-labelledby="nav-fines" hidden>
+      <article class="card soon">
+        <div class="big-ico" aria-hidden="true">🚧</div>
+        <h2>Fines tracker</h2>
+        <p><b>Under construction.</b> Coming soon:</p>
+        <ul>
+          <li>Who’s paid and who still owes</li>
+          <li>Each person’s fines, payments and balance</li>
+          <li>Team totals and the £50 season fine</li>
+          <li>One-tap Monzo pay buttons</li>
+        </ul>
+        <p>Until then, everyone’s fines and what they owe are in <a href="#table">Tables → Live table</a>.</p>
+      </article>
     </section>
   </main>
 
-  <footer class="wrap">Data from the official FPL API · updates every 30 minutes</footer>
+  <footer class="wrap" id="foot"><span class="foot-refresh" id="foot-refresh"></span>Data from the official FPL API</footer>
+
+  <nav class="bnav" aria-label="Sections">
+    <div class="in" role="tablist">
+      <button type="button" role="tab" id="nav-battle" aria-controls="view-battle" aria-selected="true" data-view="battle">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>Battle</button>
+      <button type="button" role="tab" id="nav-tables" aria-controls="view-tables" aria-selected="false" data-view="tables">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Tables</button>
+      <button type="button" role="tab" id="nav-h2h" aria-controls="view-h2h" aria-selected="false" data-view="h2h">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.5a5 5 0 0 1 5 5"/></svg>H2H</button>
+      <button type="button" role="tab" id="nav-stats" aria-controls="view-stats" aria-selected="false" data-view="stats">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>Stats</button>
+      <button type="button" role="tab" id="nav-fines" aria-controls="view-fines" aria-selected="false" data-view="fines">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h15a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V7z"/><path d="M3 7V6a2 2 0 0 1 2-2h11"/><circle cx="16.5" cy="13.5" r="1.2"/></svg>Fines</button>
+    </div>
+  </nav>
 
   <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
     <div class="sheet-in" id="sheet-body"></div>
@@ -498,10 +629,12 @@
     function renderStatus() {
       const { meta, status, teams } = D;
       const nA = teams.A.manager_ids.length, nB = teams.B.manager_ids.length;
-      const ago = Math.round((Date.now() - new Date(meta.last_updated)) / 60000);
+      const checked = meta.last_checked || meta.last_updated;
+      const ago = Math.round((Date.now() - new Date(checked)) / 60000);
       const agoTxt = ago < 1 ? 'just now' : ago < 60 ? `${ago} min ago` : ago < 1440 ? `${Math.round(ago / 60)} h ago` : `${Math.round(ago / 1440)} d ago`;
       const warn = status.messages.filter(m => m.level === 'warning');
-      const head = `<div>Last updated <b>${esc(uk(meta.last_updated))}</b> UK time · ${agoTxt}</div>` +
+      $('#foot-refresh').textContent = `Last refreshed ${uk(checked)} UK time · `;
+      const head = `<div>Last refreshed <b>${esc(uk(checked))}</b> UK time · ${agoTxt}</div>` +
         (warn.length ? '' : `<div class="ok">✓ All ${nA + nB} managers matched · ${nA} v ${nB}</div>`);
       const list = status.messages.length
         ? `<ul class="issues">${status.messages.map(m => `<li class="${m.level === 'info' ? 'info' : ''}">${esc(m.text)}</li>`).join('')}</ul>`
@@ -656,6 +789,7 @@
         const fineTxt = r.fine ? money(r.fine) + (r.settled ? '✓' : '') : '–';
         const fineLabel = r.fine ? `${money(r.fine)} per player${r.settled ? ', paid' : ''}${live ? ', provisional' : ''}` : 'No fine';
         const note = r.note ? `<span class="c-note${r.rollover_from.length || r.winner === 'tie' ? ' roll' : ''}">${esc(r.note)}${live ? ' · provisional' : ''}</span>` : (live ? '<span class="c-note">Provisional</span>' : '');
+        const hasRep = (D.reports || []).some(x => x.gw === r.gw);
         // Top scorer of the gameweek across both teams
         const nets = D.managers.map(m => (m.history.find(h => h.gw === r.gw) || { net: 0 }).net);
         const top = Math.max(...nets);
@@ -679,7 +813,7 @@
             <span class="chev" aria-hidden="true"></span>
             ${note}
           </summary>
-          <div class="gw-body">${col('A')}${col('B')}<p class="cum">Season totals after GW${r.gw}: ${esc(team('A').name)} <b>${fmt(r.cumulative.A)}</b> · ${esc(team('B').name)} <b>${fmt(r.cumulative.B)}</b>${r.cumulative.A === r.cumulative.B ? ' (level)' : ` (${esc(team(r.cumulative.A > r.cumulative.B ? 'A' : 'B').short || '')} +${fmt(Math.abs(r.cumulative.A - r.cumulative.B))})`}</p></div>
+          <div class="gw-body">${hasRep ? `<div class="subtabs gw-switch" role="tablist" aria-label="Gameweek ${r.gw} detail"><button type="button" role="tab" data-gwtab="mgrs" aria-selected="true">Managers</button><button type="button" role="tab" data-gwtab="rep" aria-selected="false">Report</button></div>` : ''}<div class="gw-mgrs">${col('A')}${col('B')}<p class="cum">Season totals after GW${r.gw}: ${esc(team('A').name)} <b>${fmt(r.cumulative.A)}</b> · ${esc(team('B').name)} <b>${fmt(r.cumulative.B)}</b>${r.cumulative.A === r.cumulative.B ? ' (level)' : ` (${esc(team(r.cumulative.A > r.cumulative.B ? 'A' : 'B').short || '')} +${fmt(Math.abs(r.cumulative.A - r.cumulative.B))})`}</p></div>${hasRep ? '<div class="gw-rep" hidden></div>' : ''}</div>
         </details>`;
       }).join('');
       el.innerHTML = `
@@ -793,6 +927,190 @@
         (live ? ` GW${live} is provisional.` : '') + ' Tap a column to sort; tap a manager for details.';
     }
 
+    /* ---------- Gameweek report ---------- */
+    const reportCache = new Map();
+    function getReport(gw) {
+      if (!reportCache.has(gw)) {
+        reportCache.set(gw, fetch(`reports/gw${gw}.json`, { cache: 'no-cache' })
+          .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+          .catch(err => { reportCache.delete(gw); throw err; }));
+      }
+      return reportCache.get(gw);
+    }
+    const reportHtml = j => `<h4 class="rep-h">${esc(j.headline)}</h4>` +
+      j.sections.map(sec => `<h5>${esc(sec.title)}</h5>` + sec.text.split(/\n\s*\n/).map(t => `<p>${esc(t.trim())}</p>`).join('')).join('') +
+      `<p><a href="reports/gw${j.gw}.html">Open the report page →</a></p>`;
+
+    function renderReportCard() {
+      const el = $('#report-card'), reps = D.reports || [], due = D.gameweek.report_due;
+      const latest = reps[0];
+      const dueTxt = due && (!latest || due.gw > latest.gw)
+        ? `<p class="rep-past">GW${due.gw} report due ${esc(uk(due.due_at))} UK time.</p>` : '';
+      if (!latest && !dueTxt) { el.hidden = true; return; }
+      el.hidden = false;
+      if (!latest) { el.innerHTML = `<p class="rep-eyebrow"><span>Gameweek report</span></p>${dueTxt}`; return; }
+      const past = reps.slice(1, 9).map(r => `<a href="reports/gw${r.gw}.html">GW${r.gw}</a>`).join(' · ');
+      el.innerHTML = `
+        <p class="rep-eyebrow"><span>GW${latest.gw} report</span>${latest.source === 'ai' ? '' : '<span>Automatic summary</span>'}</p>
+        <h2 class="rep-head"><a href="reports/gw${latest.gw}.html">${esc(latest.headline)}</a></h2>
+        ${latest.teaser ? `<p class="rep-teaser">${esc(latest.teaser)}</p>` : ''}
+        <a class="rep-link" href="reports/gw${latest.gw}.html">Read the full report →</a>
+        ${past ? `<p class="rep-past">Earlier reports: ${past}</p>` : ''}
+        ${dueTxt}`;
+    }
+
+    /* ---------- Head-to-heads ---------- */
+    function renderH2H() {
+      const el = $('#h2h'), h = D.h2h;
+      if (!h || !h.pairs.length) { el.innerHTML = '<h2>Head-to-heads</h2><p class="empty">No pairings set up yet.</p>'; return; }
+      const byId = new Map(D.managers.map(m => [m.id, m]));
+      const g = D.gameweek.hero_gw, live = D.gameweek.live_gw;
+      const rows = h.pairs.map(p => {
+        const a = byId.get(p.a), b = byId.get(p.b);
+        const side = (m, k) => `
+          <div class="pside ${k}${p.leader !== 'tie' && p.leader !== k ? ' lose' : ''}">
+            <span class="pname ${tclass(m.team)}"><i class="sw"></i><span>${esc(m.name)}</span>${p.drinks.includes(k) ? '<span class="tq" role="img" aria-label="on the tequila" title="On the tequila">🥃</span>' : ''}</span>
+            <span class="ptot">${fmt(p.totals[k])}</span>
+          </div>`;
+        const leader = p.leader === 'a' ? a : p.leader === 'b' ? b : null;
+        const stat = leader
+          ? `${esc(leader.name)} ${h.final ? 'won' : 'ahead'} by ${fmt(p.margin)}`
+          : (h.tie_rule === 'both' ? 'Level: both on the tequila' : 'Level');
+        return `<li class="pair">
+          <div class="pair-row">${side(a, 'a')}<span class="pmid">v</span>${side(b, 'b')}</div>
+          <p class="pstat">${stat}</p>
+          <div class="pmeta"><span>Weeks won ${p.wins.a}–${p.wins.b}${p.wins.draws ? `, ${p.wins.draws} drawn` : ''}</span><span>GW${g}${live ? ' (live)' : ''}: ${p.gw.a}–${p.gw.b}</span></div>
+        </li>`;
+      }).join('');
+      const s = h.summary;
+      el.innerHTML = `
+        <h2>Head-to-heads <span class="sub">season totals</span></h2>
+        <p class="h2h-sum">Match-ups led: ${esc(team('A').name)} ${s.A} · ${esc(team('B').name)} ${s.B}${s.level ? ` · ${s.level} level` : ''}</p>
+        <ol class="pairs">${rows}</ol>
+        <p class="note-sm">Season points net of hits${live ? `, including provisional GW${live}` : ''}. Whoever is behind at the end of the season does a shot of tequila 🥃${h.tie_rule === 'both' ? '; if a pair finish level, both do' : ''}.</p>`;
+    }
+
+    /* ---------- Stats ---------- */
+    let S = null, statsSub = 'risk', statsLoading = null;
+    const statSort = { captains: { key: 'total', dir: -1 }, hits: { key: 'hits', dir: -1 }, mavericks: { key: 'points', dir: -1 } };
+    const signed = n => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n);
+    const STAT = {
+      captains: {
+        title: 'Captain points',
+        lead: s => `Points from the armband (captain ×2, triple captain ×3), ${span([s.gws[0], s.gws[s.gws.length - 1]])}. Blanks = captain on ${s.rules.captain_blank} points or fewer. Missed = points lost against the best captain choice in their own team.`,
+        cols: [{ key: 'total', label: 'Pts' }, { key: 'avg', label: 'Avg', fmt: x => Number(x).toFixed(1) }, { key: 'blanks', label: 'Blanks' }, { key: 'missed', label: 'Missed' }],
+        sub: r => r.best ? `Best: ${r.best.player} ${r.best.pts} (GW${r.best.gw})` : '',
+      },
+      hits: {
+        title: 'Transfer hits',
+        lead: () => 'Hits = number of −4s taken. Return = what the players brought in scored minus the players sold, after the hit (hit weeks only). Moves = total transfers made.',
+        cols: [{ key: 'hits', label: 'Hits' }, { key: 'hit_points', label: 'Cost' }, { key: 'hit_return', label: 'Return', fmt: signed }, { key: 'transfers', label: 'Moves' }],
+        sub: r => r.worst ? `Worst: GW${r.worst.gw} ${signed(r.worst.return)}, ${r.worst.moves.join('; ')}` : '',
+      },
+      mavericks: {
+        title: 'Mavericks',
+        lead: s => `Points from starters owned by under ${s.rules.maverick_ownership_pct}% of all FPL managers that gameweek (captain ×2 counts).`,
+        cols: [{ key: 'points', label: 'Pts' }, { key: 'picks', label: 'Picks' }],
+        sub: r => r.best ? `Best: ${r.best.player} ${r.best.pts} (GW${r.best.gw}, ${r.best.own}% owned)` : '',
+      },
+    };
+
+    function loadStats() {
+      if (S || statsLoading) return statsLoading;
+      statsLoading = fetch('stats.json', { cache: 'no-cache' })
+        .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+        .then(j => { S = j; renderStats(); })
+        .catch(err => { $('#stats-body').innerHTML = `<h2>Stats</h2><p class="empty">Couldn’t load the stats (${esc(err.message)}).</p>`; })
+        .finally(() => { statsLoading = null; });
+      return statsLoading;
+    }
+
+    function renderStats() {
+      document.querySelectorAll('[data-group="stats"] button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.sub === statsSub)));
+      const el = $('#stats-body');
+      if (!D) return;
+      if (!S) { el.innerHTML = '<h2>Stats</h2><p class="empty">Loading…</p>'; loadStats(); return; }
+      if (statsSub === 'risk') { renderRisk(el); return; }
+      const def = STAT[statsSub], st = statSort[statsSub];
+      if (!S.gws.length) { el.innerHTML = `<h2>${def.title}</h2><p class="empty">No finished gameweeks yet.</p>`; return; }
+      const rows = [...S[statsSub]].sort((a, b) => (st.key === 'name' ? a.name.localeCompare(b.name) : a[st.key] - b[st.key]) * st.dir || a.name.localeCompare(b.name));
+      const aria = k => (st.key === k ? (st.dir === 1 ? 'ascending' : 'descending') : 'none');
+      const head = `<th scope="col" class="col-name" aria-sort="${aria('name')}"><button type="button" data-ssort="name">Manager<span class="arrow" aria-hidden="true"></span></button></th>` +
+        def.cols.map(c => `<th scope="col" class="num" aria-sort="${aria(c.key)}"><button type="button" data-ssort="${c.key}">${c.label}<span class="arrow" aria-hidden="true"></span></button></th>`).join('');
+      const body = rows.map(r => `<tr data-id="${r.id}" tabindex="0" aria-label="${esc(r.name)}: open gameweek history">
+          <td class="col-name"><span class="nm"><span class="tag ${tclass(r.team)}">${esc(team(r.team).short || r.team)}</span>${esc(r.name)}</span><span class="en">${esc(def.sub(r))}</span></td>
+          ${def.cols.map((c, i) => `<td class="num${i === 0 ? ' strong' : ''}">${(c.fmt || (x => x))(r[c.key])}</td>`).join('')}
+        </tr>`).join('');
+      el.innerHTML = `<h2>${def.title} <span class="sub">${span([S.gws[0], S.gws[S.gws.length - 1]])}</span></h2>
+        <p class="lead">${esc(def.lead(S))}</p>
+        <div class="table-wrap"><table class="stat-tbl"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>
+        <p class="tbl-foot">Tap a column to sort; tap a manager for their gameweeks.</p>`;
+    }
+
+    function renderRisk(el) {
+      const r = S.risk;
+      if (!r) { el.innerHTML = '<h2>Risk &amp; opportunity</h2><p class="empty">Nothing to show until the next gameweek.</p>'; return; }
+      const basis = r.basis === 'confirmed'
+        ? `Based on everyone’s actual GW${r.gw} teams (the deadline has passed).`
+        : `Projected from everyone’s most recent teams. The real GW${r.gw} teams appear after the deadline${r.deadline ? ` (${uk(r.deadline)})` : ''}.`;
+      const owners = (p, k) => p.owners[k].map(([n, m]) => esc(n) + (m === 2 ? ' (C)' : m === 3 ? ' (TC)' : '')).join(', ') || 'nobody';
+      const items = r.players.map(p => {
+        const lead = p.net > 0 ? 'A' : 'B';
+        const fx = p.fixtures.length ? p.fixtures.map(f => `${f.opp} (${f.home ? 'H' : 'A'})`).join(', ') : 'no fixture';
+        return `<li class="risk-item">
+          <div class="risk-top">
+            <span><span class="risk-name">${esc(p.name)}</span><span class="risk-fx">${esc(p.club)} · ${esc(fx)}</span></span>
+            <span class="chip ${tclass(lead)}"><i class="sw"></i><span>${esc(team(lead).name)} +${Math.abs(p.net)}</span></span>
+          </div>
+          <div class="split" aria-hidden="true">${p.A ? `<span class="a" style="flex:${p.A}"></span>` : ''}${p.B ? `<span class="b" style="flex:${p.B}"></span>` : ''}</div>
+          <p class="risk-owners"><b>${esc(team('A').name)} ${p.A}:</b> ${owners(p, 'A')}<br><b>${esc(team('B').name)} ${p.B}:</b> ${owners(p, 'B')}</p>
+        </li>`;
+      }).join('');
+      el.innerHTML = `<h2>Risk &amp; opportunity <span class="sub">GW${r.gw}</span></h2>
+        <p class="lead">${basis}</p>
+        ${items ? `<ul class="risk-list">${items}</ul>` : `<p class="empty">No player has a gap of ${r.threshold} or more between the teams.</p>`}
+        <p class="note-sm">Exposure counts each starter as 1, captain 2, triple captain 3. A player is flagged when one team has ${r.threshold} or more than the other. If he hauls, the more exposed team gains; if he blanks, the other team does.</p>`;
+    }
+
+    /* ---------- All-time ---------- */
+    let at = { key: 'avg_finish', dir: 1 };
+    const atOpen = new Set();
+    const ordinal = n => n + (['th', 'st', 'nd', 'rd'][(n % 100 > 10 && n % 100 < 14) ? 0 : (n % 10 < 4 ? n % 10 : 0)] || 'th');
+    const AT_COLS = [
+      { key: 'seasons', label: 'Seasons', dir: -1, fmt: x => x },
+      { key: 'avg_finish', label: 'Avg pos', dir: 1, fmt: x => x.toFixed(1) },
+      { key: 'avg_points', label: 'Avg pts', dir: -1, fmt: fmt },
+      { key: 'best_finish', label: 'Best', dir: 1, fmt: ordinal },
+      { key: 'titles', label: 'Titles', dir: -1, fmt: x => x },
+    ];
+    function renderAlltime() {
+      const el = $('#panel-alltime'), A = D.alltime;
+      if (!A || !A.seasons.length) {
+        el.innerHTML = `<h2>All-time</h2><p class="empty">No completed seasons since the league started${A && A.since ? ` (${esc(A.since)})` : ''}.</p>`;
+        return;
+      }
+      const played = A.rows.filter(r => r.seasons), none = A.rows.filter(r => !r.seasons);
+      played.sort((a, b) => (at.key === 'name' ? a.name.localeCompare(b.name) : (a[at.key] - b[at.key])) * at.dir
+        || a.avg_finish - b.avg_finish || b.avg_points - a.avg_points);
+      const aria = k => (at.key === k ? (at.dir === 1 ? 'ascending' : 'descending') : 'none');
+      const head = `<th scope="col" class="col-name" aria-sort="${aria('name')}"><button type="button" data-atsort="name">Manager<span class="arrow" aria-hidden="true"></span></button></th>` +
+        AT_COLS.map(c => `<th scope="col" class="num" aria-sort="${aria(c.key)}"><button type="button" data-atsort="${c.key}">${c.label}<span class="arrow" aria-hidden="true"></span></button></th>`).join('');
+      const body = played.map(r => {
+        const open = atOpen.has(r.id);
+        const detail = open ? `<tr class="at-detail"><td colspan="${AT_COLS.length + 1}"><div class="at-seasons">${[...r.history].reverse().map(h =>
+          `<span>${esc(h.season)}: <b>${h.pos === 1 ? '🏆 ' : ''}${ordinal(h.pos)}</b> of ${h.of} · ${fmt(h.pts)}</span>`).join('')}</div></td></tr>` : '';
+        return `<tr data-at="${r.id}" tabindex="0" aria-expanded="${open}" aria-label="${esc(r.name)}: show season by season">
+            <td class="col-name"><span class="nm"><span class="tag ${tclass(r.team)}">${esc(team(r.team).short || r.team)}</span>${esc(r.name)}</span><span class="en">Best season: ${fmt(r.best_season.pts)} (${esc(r.best_season.season)})</span></td>
+            ${AT_COLS.map(c => `<td class="num${c.key === at.key ? ' strong' : ''}">${c.fmt(r[c.key])}</td>`).join('')}
+          </tr>${detail}`;
+      }).join('') + none.map(r => `<tr><td class="col-name"><span class="nm"><span class="tag ${tclass(r.team)}">${esc(team(r.team).short || r.team)}</span>${esc(r.name)}</span><span class="en">No completed seasons yet</span></td>${AT_COLS.map(() => '<td class="num muted">–</td>').join('')}</tr>`).join('');
+      const first = A.seasons[0], last = A.seasons[A.seasons.length - 1];
+      el.innerHTML = `<h2>All-time <span class="sub">${esc(first === last ? first : `${first}–${last}`)}</span></h2>
+        <p class="hint">Completed seasons since the league started · tap a manager for season by season</p>
+        <div class="table-wrap"><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>
+        <p class="tbl-foot">Avg pos = average finishing position; Avg pts = average season total. Each season, the members who played FPL that season are ranked by total points. Averages only count the seasons each person played, so joining later doesn’t count against anyone. FPL doesn’t keep old league tables or former members, so positions are among the current ${D.managers.length}. ${A.since ? `Seasons from ${esc(A.since)}, when the league was created. ` : ''}This season is added once it finishes.</p>`;
+    }
+
     /* ---------- Manager sheet ---------- */
     function openManager(id) {
       const m = D.managers.find(x => x.id === id);
@@ -835,19 +1153,80 @@
     }
 
     /* ---------- Views & events ---------- */
-    const VIEWS = ['teams', 'players', 'history'];
-    const viewFromHash = () => (VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'teams');
-    function setView(view, push = true) {
-      for (const v of VIEWS) {
-        $(`#view-${v}`).hidden = v !== view;
-        $(`#tab-${v}`).setAttribute('aria-selected', String(v === view));
+    const SECTIONS = ['battle', 'tables', 'h2h', 'stats', 'fines'];
+    const TABLE_SUBS = ['live', 'history', 'alltime'];
+    const STATS_SUBS = ['risk', 'captains', 'hits', 'mavericks'];
+    let tablesSub = 'live';
+    function route() {
+      const [a, b] = location.hash.slice(1).split('/');
+      if (a === 'players' || a === 'table') return ['tables', 'live'];
+      if (a === 'history') return ['tables', 'history'];
+      if (a === 'alltime') return ['tables', 'alltime'];
+      if (a === 'tables') return ['tables', TABLE_SUBS.includes(b) ? b : 'live'];
+      if (a === 'h2h') return ['h2h'];
+      if (a === 'fines') return ['fines'];
+      if (a === 'stats') return ['stats', STATS_SUBS.includes(b) ? b : statsSub];
+      return ['battle'];
+    }
+    function show(section, sub, push = true) {
+      for (const s of SECTIONS) {
+        $(`#view-${s}`).hidden = s !== section;
+        $(`#nav-${s}`).setAttribute('aria-selected', String(s === section));
       }
-      if (push) history.replaceState(null, '', view === 'teams' ? '#' : `#${view}`);
+      let hash = section === 'battle' ? '' : section;
+      if (section === 'tables') {
+        tablesSub = sub || tablesSub;
+        for (const t of TABLE_SUBS) $(`#panel-${t}`).hidden = tablesSub !== t;
+        document.querySelectorAll('[data-group="tables"] button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.sub === tablesSub)));
+        hash = tablesSub === 'live' ? 'table' : tablesSub;
+      }
+      if (section === 'stats') {
+        statsSub = sub || statsSub;
+        renderStats();
+        hash = `stats/${statsSub}`;
+      }
+      if (push) {
+        history.replaceState(null, '', hash ? `#${hash}` : location.pathname + location.search);
+        window.scrollTo(0, 0);
+      }
     }
 
-    document.querySelector('.tabs').addEventListener('click', e => {
+    $('.bnav').addEventListener('click', e => {
       const b = e.target.closest('button[data-view]');
-      if (b) setView(b.dataset.view);
+      if (b) show(b.dataset.view, null);
+    });
+    document.addEventListener('click', e => {
+      const b = e.target.closest('[data-group] button[data-sub]');
+      if (b) show(b.closest('[data-group]').dataset.group, b.dataset.sub);
+    });
+    $('#stats-body').addEventListener('click', e => {
+      const sb = e.target.closest('button[data-ssort]');
+      if (sb) {
+        const k = sb.dataset.ssort, st = statSort[statsSub];
+        statSort[statsSub] = st.key === k ? { key: k, dir: -st.dir } : { key: k, dir: k === 'name' ? 1 : -1 };
+        renderStats();
+        return;
+      }
+      const tr = e.target.closest('tbody tr[data-id]');
+      if (tr) openManager(+tr.dataset.id);
+    });
+    $('#stats-body').addEventListener('keydown', e => {
+      const tr = e.target.closest('tbody tr[data-id]');
+      if (tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openManager(+tr.dataset.id); }
+    });
+    $('#gws').addEventListener('click', async e => {
+      const b = e.target.closest('button[data-gwtab]');
+      if (!b) return;
+      const det = b.closest('details'), wantRep = b.dataset.gwtab === 'rep';
+      det.querySelectorAll('[data-gwtab]').forEach(x => x.setAttribute('aria-selected', String(x === b)));
+      $('.gw-mgrs', det).hidden = wantRep;
+      const box = $('.gw-rep', det);
+      box.hidden = !wantRep;
+      if (wantRep && !box.dataset.loaded) {
+        box.innerHTML = '<p class="empty">Loading…</p>';
+        try { box.innerHTML = reportHtml(await getReport(+det.dataset.gw)); box.dataset.loaded = '1'; }
+        catch (err) { box.innerHTML = `<p class="empty">Couldn’t load the report (${esc(err.message)}).</p>`; }
+      }
     });
     $('#ptable').addEventListener('click', e => {
       const sb = e.target.closest('button[data-sort]');
@@ -865,7 +1244,7 @@
       if (tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openManager(+tr.dataset.id); }
     });
     $('#sheet').addEventListener('click', e => { if (e.target.id === 'sheet') e.target.close(); });
-    window.addEventListener('hashchange', () => setView(viewFromHash(), false));
+    window.addEventListener('hashchange', () => show(...route(), false));
     $('#season').addEventListener('click', e => {
       const b = e.target.closest('#race button[data-gw]');
       if (!b) return;
@@ -877,7 +1256,22 @@
       const b = e.target.closest('#race button[data-gw]');
       if (b && e.pointerType === 'mouse') b.click();
     });
-    $('#view-history').addEventListener('click', e => {
+    $('#panel-alltime').addEventListener('click', e => {
+      const sb = e.target.closest('button[data-atsort]');
+      if (sb) {
+        const k = sb.dataset.atsort, col = AT_COLS.find(c => c.key === k);
+        at = at.key === k ? { key: k, dir: -at.dir } : { key: k, dir: col ? col.dir : 1 };
+        renderAlltime();
+        return;
+      }
+      const tr = e.target.closest('tbody tr[data-at]');
+      if (tr) { const id = +tr.dataset.at; atOpen.has(id) ? atOpen.delete(id) : atOpen.add(id); renderAlltime(); }
+    });
+    $('#panel-alltime').addEventListener('keydown', e => {
+      const tr = e.target.closest('tbody tr[data-at]');
+      if (tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); tr.click(); }
+    });
+    $('#panel-history').addEventListener('click', e => {
       const mode = e.target.closest('button[data-hmode]');
       if (mode) { hist.mode = mode.dataset.hmode; renderHistory(); return; }
       const sb = e.target.closest('button[data-hsort]');
@@ -898,11 +1292,15 @@
     function render() {
       renderStatus();
       renderHero();
+      renderReportCard();
       renderSeason();
       renderOverall();
       renderGws();
       renderPlayers();
       renderHistory();
+      renderAlltime();
+      renderH2H();
+      if (!$('#view-stats').hidden) renderStats();
     }
 
     async function load() {
@@ -922,7 +1320,7 @@
     setInterval(() => { if (D && D.gameweek.live_gw && !document.hidden) load(); }, 5 * 60 * 1000);
     document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - loadedAt > 2 * 60 * 1000) load(); });
 
-    setView(viewFromHash(), false);
+    show(...route(), false);
     load();
   })();
   </script>

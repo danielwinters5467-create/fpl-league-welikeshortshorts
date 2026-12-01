@@ -1,0 +1,197 @@
+"""Stats for the site's Stats tab (stats.json), built from the cached gameweeks.
+
+- captains: points from each manager's armband, blanks and points missed
+- hits: transfer hits taken and whether they paid off
+- mavericks: points from starters owned by under 10% of all FPL managers
+- risk: players one team is much more exposed to than the other
+"""
+
+from __future__ import annotations
+
+from collections import defaultdict
+
+from fpl import pick_multiplier
+
+MAVERICK_OWNERSHIP = 0.10   # under 10% of all FPL managers that gameweek
+RISK_THRESHOLD = 3          # flag a net exposure difference of 3 or more
+CAPTAIN_BLANK = 2           # a captain on 2 points or fewer has blanked
+
+
+def players(bootstrap):
+    clubs = {int(t["id"]): t["short_name"] for t in bootstrap["teams"]}
+    return {
+        int(e["id"]): {"name": e["web_name"], "club": clubs.get(int(e["team"]), ""),
+                       "club_id": int(e["team"])}
+        for e in bootstrap["elements"]
+    }
+
+
+def _pts(cache, el) -> int:
+    return int(cache["elements"].get(str(el), {}).get("pts", 0))
+
+
+def effective_captain(team):
+    """The pick that actually got the armband multiplier (the vice-captain if
+    the captain didn't play). None if neither played."""
+    best = max(team["picks"], key=lambda p: p[2])
+    return best if best[2] >= 2 else None
+
+
+def captain_week(team, cache):
+    cap = effective_captain(team)
+    mult = 3 if team.get("chip") == "3xc" else 2
+    scorers = [p for p in team["picks"] if p[2] > 0]
+    best_option = max((_pts(cache, p[0]) for p in scorers), default=0) * mult
+    if cap is None:
+        return {"el": None, "base": 0, "mult": mult, "total": 0, "missed": best_option}
+    base = _pts(cache, cap[0])
+    return {"el": cap[0], "base": base, "mult": cap[2], "total": base * cap[2],
+            "missed": max(0, best_option - base * cap[2])}
+
+
+def maverick_week(team, cache):
+    """[(element, points incl. multiplier, ownership %)] for under-owned starters."""
+    rc = cache.get("ranked_count") or 0
+    out = []
+    if not rc:
+        return out
+    for p in team["picks"]:
+        if p[2] <= 0:
+            continue
+        row = cache["elements"].get(str(p[0]), {})
+        sel = row.get("sel")
+        if sel and sel / rc < MAVERICK_OWNERSHIP:
+            out.append((p[0], int(row.get("pts", 0)) * p[2], round(100 * sel / rc, 1)))
+    return out
+
+
+def transfer_week(team, cache):
+    """[(in, in_pts, out, out_pts)] for the week's transfers."""
+    return [(i, _pts(cache, i), o, _pts(cache, o)) for i, o in team.get("transfers", [])]
+
+
+def build_stats(data, finals, bootstrap, fixtures, risk_ctx):
+    pl = players(bootstrap)
+    name = lambda el: pl.get(el, {}).get("name", f"#{el}")
+    gws = sorted(finals)
+    managers = data["managers"]
+
+    captains, hits, mavericks = [], [], []
+    for m in managers:
+        sid = str(m["id"])
+        weeks = [(g, finals[g]["managers"].get(sid)) for g in gws]
+        weeks = [(g, t) for g, t in weeks if t]
+
+        # Captains
+        caps = [(g, captain_week(t, finals[g])) for g, t in weeks]
+        total = sum(c["total"] for _, c in caps)
+        best = max(caps, key=lambda gc: gc[1]["total"], default=None)
+        captains.append({
+            "id": m["id"], "name": m["name"], "team": m["team"],
+            "total": total,
+            "avg": round(total / len(caps), 1) if caps else 0,
+            "blanks": sum(1 for _, c in caps if c["base"] <= CAPTAIN_BLANK),
+            "missed": sum(c["missed"] for _, c in caps),
+            "best": ({"gw": best[0], "player": name(best[1]["el"]), "pts": best[1]["total"]}
+                     if best and best[1]["el"] else None),
+            "weeks": [{"gw": g, "player": name(c["el"]) if c["el"] else "–", "pts": c["total"],
+                       "mult": c["mult"], "missed": c["missed"]} for g, c in caps],
+        })
+
+        # Hits
+        rows = {r["gw"]: r for r in m["history"]}
+        hit_weeks = []
+        for g, t in weeks:
+            cost = t.get("hits", 0)
+            if cost > 0:
+                moves = transfer_week(t, finals[g])
+                gain = sum(ip - op for _, ip, _, op in moves)
+                hit_weeks.append({"gw": g, "cost": cost, "gain": gain, "return": gain - cost,
+                                  "moves": [f"{name(i)} ({ip}) for {name(o)} ({op})"
+                                            for i, ip, o, op in moves]})
+        hit_points = sum(r.get("hits", 0) for r in m["history"])
+        worst = min(hit_weeks, key=lambda h: h["return"], default=None)
+        hits.append({
+            "id": m["id"], "name": m["name"], "team": m["team"],
+            "hits": hit_points // 4,
+            "hit_points": hit_points,
+            "transfers": sum(r.get("transfers", 0) for r in rows.values()),
+            "hit_return": sum(h["return"] for h in hit_weeks),
+            "worst": ({"gw": worst["gw"], "return": worst["return"], "moves": worst["moves"]}
+                      if worst else None),
+            "weeks": hit_weeks,
+        })
+
+        # Mavericks
+        picks = []
+        for g, t in weeks:
+            for el, p, own in maverick_week(t, finals[g]):
+                picks.append({"gw": g, "player": name(el), "pts": p, "own": own})
+        top = max(picks, key=lambda x: x["pts"], default=None)
+        mavericks.append({
+            "id": m["id"], "name": m["name"], "team": m["team"],
+            "points": sum(x["pts"] for x in picks),
+            "picks": len(picks),
+            "best": top,
+        })
+
+    return {
+        "gws": gws,
+        "rules": {"maverick_ownership_pct": int(MAVERICK_OWNERSHIP * 100),
+                  "captain_blank": CAPTAIN_BLANK, "risk_threshold": RISK_THRESHOLD},
+        "captains": captains,
+        "hits": hits,
+        "mavericks": mavericks,
+        "risk": build_risk(data, pl, fixtures, risk_ctx),
+    }
+
+
+def build_risk(data, pl, fixtures, ctx):
+    """Exposure per team: each starter counts 1, captain 2, triple captain 3
+    (bench boost counts the bench). Flags a net difference of 3 or more."""
+    if not ctx:
+        return None
+    gw, basis, teams = ctx["gw"], ctx["basis"], ctx["teams"]
+    names = {m["id"]: m["name"] for m in data["managers"]}
+    exposure = {"A": defaultdict(int), "B": defaultdict(int)}
+    owners = {"A": defaultdict(list), "B": defaultdict(list)}
+    for key in ("A", "B"):
+        for eid in data["teams"][key]["manager_ids"]:
+            team = teams.get(str(eid))
+            if not team:
+                continue
+            for p in team["picks"]:
+                if basis == "confirmed":
+                    mult = pick_multiplier(p, team.get("chip"))
+                else:  # projected from last week's team: no chips known
+                    mult = (1 if p[1] <= 11 else 0) * (2 if p[3] else 1)
+                if mult > 0:
+                    exposure[key][p[0]] += mult
+                    owners[key][p[0]].append([names.get(eid, "?"), mult])
+
+    by_club = defaultdict(list)
+    for f in fixtures:
+        if f["event"] == gw:
+            by_club[f["h"]].append({"opp": f["a"], "home": True, "kickoff": f["kickoff"]})
+            by_club[f["a"]].append({"opp": f["h"], "home": False, "kickoff": f["kickoff"]})
+    club_name = {}
+    for info in pl.values():
+        club_name[info["club_id"]] = info["club"]
+
+    flagged = []
+    for el in set(exposure["A"]) | set(exposure["B"]):
+        a, b = exposure["A"].get(el, 0), exposure["B"].get(el, 0)
+        if abs(a - b) >= RISK_THRESHOLD:
+            info = pl.get(el, {"name": f"#{el}", "club": "", "club_id": 0})
+            flagged.append({
+                "el": el, "name": info["name"], "club": info["club"],
+                "fixtures": [{"opp": club_name.get(x["opp"], "?"), "home": x["home"],
+                              "kickoff": x["kickoff"]}
+                             for x in sorted(by_club.get(info["club_id"], []),
+                                             key=lambda x: x["kickoff"] or "")],
+                "A": a, "B": b, "net": a - b,
+                "owners": {"A": owners["A"].get(el, []), "B": owners["B"].get(el, [])},
+            })
+    flagged.sort(key=lambda x: (-abs(x["net"]), x["name"]))
+    return {"gw": gw, "basis": basis, "deadline": ctx.get("deadline"),
+            "threshold": RISK_THRESHOLD, "players": flagged}

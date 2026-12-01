@@ -1,0 +1,129 @@
+"""Per-gameweek detail saved in the repo as cache/gwN.json.
+
+Once FPL has locked a gameweek's points (data_checked), its file is written
+with "final": true and never fetched again: every manager's team, captain,
+chip, automatic subs, transfers, bench points, plus each relevant player's
+points and ownership that week. The stats and reports are built from these.
+
+While a gameweek is live, the teams (fixed at the deadline) are cached with
+"final": false so later refreshes only need the live player scores.
+"""
+
+from __future__ import annotations
+
+import json
+import time
+from pathlib import Path
+
+import fpl
+
+ROOT = Path(__file__).resolve().parent.parent
+CACHE_DIR = ROOT / "cache"
+
+
+def _path(gw: int) -> Path:
+    return CACHE_DIR / f"gw{gw}.json"
+
+
+def load(gw: int):
+    p = _path(gw)
+    if not p.exists():
+        return None
+    with p.open(encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save(gw: int, obj) -> None:
+    CACHE_DIR.mkdir(exist_ok=True)
+    _path(gw).write_text(json.dumps(obj, separators=(",", ":"), ensure_ascii=False) + "\n",
+                         encoding="utf-8")
+
+
+def load_all_final() -> dict[int, dict]:
+    out = {}
+    if CACHE_DIR.exists():
+        for p in CACHE_DIR.glob("gw*.json"):
+            with p.open(encoding="utf-8") as f:
+                c = json.load(f)
+            if c.get("final"):
+                out[int(c["gw"])] = c
+    return dict(sorted(out.items()))
+
+
+def live_teams(gw: int, entry_ids) -> dict[str, dict | None]:
+    """Teams for a live gameweek: fetched once after the deadline, then reused."""
+    cached = load(gw)
+    want = {str(e) for e in entry_ids}
+    if cached and want <= set(cached.get("managers", {})):
+        return cached["managers"]
+    teams = {}
+    for eid in entry_ids:
+        teams[str(eid)] = fpl.fetch_picks(eid, gw)
+        time.sleep(fpl.PAUSE)
+    save(gw, {"gw": gw, "final": False, "managers": teams})
+    return teams
+
+
+def ensure_final(events, entry_ids, fixtures) -> list[int]:
+    """Write the final cache for every locked gameweek that doesn't have one.
+
+    Returns the gameweeks newly cached. Raises fpl.FetchError on any failure,
+    before anything is written.
+    """
+    ev = {int(e["id"]): e for e in events}
+    locked = [g for g, e in ev.items() if e.get("finished") and e.get("data_checked")]
+    todo = [g for g in sorted(locked) if not (load(g) or {}).get("final")]
+    if not todo:
+        return []
+
+    transfers = {}
+    for eid in entry_ids:
+        transfers[eid] = fpl.fetch_transfers(eid)
+        time.sleep(fpl.PAUSE)
+    live = {}
+    teams = {}
+    for g in todo:
+        live[g] = fpl.fetch_live_points(g)
+        teams[g] = {}
+        for eid in entry_ids:
+            teams[g][eid] = fpl.fetch_picks(eid, g)
+            time.sleep(fpl.PAUSE)
+
+    # Ownership that week, for players who were actually in a starting XI.
+    starters = {p[0] for g in todo for t in teams[g].values() if t for p in t["picks"] if p[2] > 0}
+    ownership = {}
+    for el in sorted(starters):
+        ownership[el] = fpl.fetch_element_history(el)
+        time.sleep(fpl.PAUSE)
+
+    kickoffs: dict[int, list[str]] = {}
+    for f in fixtures:
+        if f["event"] and f["kickoff"]:
+            kickoffs.setdefault(int(f["event"]), []).append(f["kickoff"])
+
+    for g in todo:
+        managers = {}
+        referenced = set()
+        for eid, t in teams[g].items():
+            if t is None:
+                managers[str(eid)] = None
+                continue
+            moves = [[x["in"], x["out"]] for x in transfers[eid] if x["event"] == g]
+            managers[str(eid)] = {**t, "transfers": moves}
+            referenced.update(p[0] for p in t["picks"])
+            referenced.update(el for pair in moves for el in pair)
+        elements = {}
+        for el in sorted(referenced):
+            row = {"pts": live[g].get(el, 0)}
+            if el in ownership and g in ownership[el]:
+                row["sel"] = ownership[el][g][1]
+            elements[str(el)] = row
+        save(g, {
+            "gw": g,
+            "final": True,
+            "ranked_count": int(ev[g].get("ranked_count") or 0),
+            "last_kickoff": max(kickoffs.get(g, [""])) or None,
+            "managers": managers,
+            "elements": elements,
+        })
+    return todo

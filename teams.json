@@ -1,5 +1,5 @@
 {
-  "_readme": "Edit freely. Managers are matched to the league by name (case-insensitive); entry_id is used if the name doesn't match. Anyone in the league who isn't listed here is put in Team B.",
+  "_readme": "Edit freely. Managers are matched to the league by name (case-insensitive); entry_id is used if the name doesn't match. display_name (optional) changes how a manager is shown on the site. Anyone in the league who isn't listed here is put in Team B. h2h.pairs are the season-long tequila match-ups (a = Team A, b = Team B); tie_rule is 'both' (both drink) or 'neither'.",
   "teams": {
     "A": {
       "name": "Team A",
@@ -65,9 +65,85 @@
         },
         {
           "name": "Mr J Emerton",
-          "entry_id": 734772
+          "entry_id": 734772,
+          "display_name": "James Emerton"
         }
       ]
     }
+  },
+  "h2h": {
+    "tie_rule": "both",
+    "pairs": [
+      {
+        "a": {
+          "name": "Billy James",
+          "entry_id": 4633756
+        },
+        "b": {
+          "name": "Sam Ovens",
+          "entry_id": 1927158
+        }
+      },
+      {
+        "a": {
+          "name": "James Ward",
+          "entry_id": 6025190
+        },
+        "b": {
+          "name": "James Harvey",
+          "entry_id": 5623761
+        }
+      },
+      {
+        "a": {
+          "name": "Adam Knauer",
+          "entry_id": 1682680
+        },
+        "b": {
+          "name": "Harry Davies",
+          "entry_id": 4891707
+        }
+      },
+      {
+        "a": {
+          "name": "Mark Smith",
+          "entry_id": 6415688
+        },
+        "b": {
+          "name": "Jack Sutton",
+          "entry_id": 2401215
+        }
+      },
+      {
+        "a": {
+          "name": "Daniel Winters",
+          "entry_id": 4826712
+        },
+        "b": {
+          "name": "John Brassel",
+          "entry_id": 6587060
+        }
+      },
+      {
+        "a": {
+          "name": "Harry James",
+          "entry_id": 5824053
+        },
+        "b": {
+          "name": "James Emerton",
+          "entry_id": 734772
+        }
+      },
+      {
+        "a": {
+          "name": "Ryan Skingle",
+          "entry_id": 408318
+        },
+        "b": {
+          "name": "Bradley Padget",
+          "entry_id": 2746708
+        }
+      }
+    ]
   }
 }
