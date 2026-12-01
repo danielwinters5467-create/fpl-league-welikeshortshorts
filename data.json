@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-01T19:13:50Z",
+  "last_updated": "2026-12-01T19:21:16Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-01T19:13:50Z"
+  "last_checked": "2026-12-01T19:21:16Z"
  },
  "status": {
   "ok": true,
@@ -2174,108 +2174,1917 @@
   }
  },
  "alltime": {
-  "since": "2026/27",
-  "created": "2026-08-03T17:27:27.494885Z",
-  "seasons": [],
-  "fields": {},
-  "rows": [
+  "latest": "2025/26",
+  "windows": [
    {
-    "id": 4826712,
-    "name": "Daniel Winters",
-    "team": "A",
-    "seasons": 0,
-    "history": []
+    "years": 5,
+    "seasons": [
+     "2021/22",
+     "2022/23",
+     "2023/24",
+     "2024/25",
+     "2025/26"
+    ],
+    "fields": {
+     "2021/22": 14,
+     "2022/23": 13,
+     "2023/24": 14,
+     "2024/25": 14,
+     "2025/26": 14
+    },
+    "rows": [
+     {
+      "id": 4826712,
+      "name": "Daniel Winters",
+      "team": "A",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 8,
+        "of": 14,
+        "pts": 2367,
+        "scaled": 8.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 13,
+        "of": 13,
+        "pts": 2267,
+        "scaled": 14.0
+       },
+       {
+        "season": "2023/24",
+        "pos": 10,
+        "of": 14,
+        "pts": 2334,
+        "scaled": 10.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 8,
+        "of": 14,
+        "pts": 2375,
+        "scaled": 8.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 10,
+        "of": 14,
+        "pts": 2129,
+        "scaled": 10.0
+       }
+      ],
+      "avg_finish": 10.0,
+      "avg_points": 2294,
+      "best_finish": 8,
+      "titles": 0,
+      "best_season": {
+       "season": "2024/25",
+       "pts": 2375
+      }
+     },
+     {
+      "id": 6415688,
+      "name": "Mark Smith",
+      "team": "A",
+      "seasons": 4,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 14,
+        "of": 14,
+        "pts": 1606,
+        "scaled": 14.0
+       },
+       {
+        "season": "2023/24",
+        "pos": 9,
+        "of": 14,
+        "pts": 2337,
+        "scaled": 9.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 14,
+        "of": 14,
+        "pts": 2187,
+        "scaled": 14.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 7,
+        "of": 14,
+        "pts": 2194,
+        "scaled": 7.0
+       }
+      ],
+      "avg_finish": 11.0,
+      "avg_points": 2081,
+      "best_finish": 7,
+      "titles": 0,
+      "best_season": {
+       "season": "2023/24",
+       "pts": 2337
+      }
+     },
+     {
+      "id": 4633756,
+      "name": "Billy James",
+      "team": "A",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 3,
+        "of": 14,
+        "pts": 2507,
+        "scaled": 3.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 10,
+        "of": 13,
+        "pts": 2390,
+        "scaled": 10.75
+       },
+       {
+        "season": "2023/24",
+        "pos": 2,
+        "of": 14,
+        "pts": 2443,
+        "scaled": 2.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 7,
+        "of": 14,
+        "pts": 2394,
+        "scaled": 7.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 4,
+        "of": 14,
+        "pts": 2275,
+        "scaled": 4.0
+       }
+      ],
+      "avg_finish": 5.35,
+      "avg_points": 2402,
+      "best_finish": 2,
+      "titles": 0,
+      "best_season": {
+       "season": "2021/22",
+       "pts": 2507
+      }
+     },
+     {
+      "id": 5824053,
+      "name": "Harry James",
+      "team": "A",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 10,
+        "of": 14,
+        "pts": 2314,
+        "scaled": 10.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 7,
+        "of": 13,
+        "pts": 2443,
+        "scaled": 7.5
+       },
+       {
+        "season": "2023/24",
+        "pos": 6,
+        "of": 14,
+        "pts": 2428,
+        "scaled": 6.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 10,
+        "of": 14,
+        "pts": 2302,
+        "scaled": 10.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 3,
+        "of": 14,
+        "pts": 2289,
+        "scaled": 3.0
+       }
+      ],
+      "avg_finish": 7.3,
+      "avg_points": 2355,
+      "best_finish": 3,
+      "titles": 0,
+      "best_season": {
+       "season": "2022/23",
+       "pts": 2443
+      }
+     },
+     {
+      "id": 408318,
+      "name": "Ryan Skingle",
+      "team": "A",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 6,
+        "of": 14,
+        "pts": 2416,
+        "scaled": 6.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 5,
+        "of": 13,
+        "pts": 2476,
+        "scaled": 5.33
+       },
+       {
+        "season": "2023/24",
+        "pos": 1,
+        "of": 14,
+        "pts": 2493,
+        "scaled": 1.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 3,
+        "of": 14,
+        "pts": 2473,
+        "scaled": 3.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 9,
+        "of": 14,
+        "pts": 2138,
+        "scaled": 9.0
+       }
+      ],
+      "avg_finish": 4.87,
+      "avg_points": 2399,
+      "best_finish": 1,
+      "titles": 1,
+      "best_season": {
+       "season": "2023/24",
+       "pts": 2493
+      }
+     },
+     {
+      "id": 1682680,
+      "name": "Adam Knauer",
+      "team": "A",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 5,
+        "of": 14,
+        "pts": 2448,
+        "scaled": 5.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 3,
+        "of": 13,
+        "pts": 2537,
+        "scaled": 3.17
+       },
+       {
+        "season": "2023/24",
+        "pos": 12,
+        "of": 14,
+        "pts": 2306,
+        "scaled": 12.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 6,
+        "of": 14,
+        "pts": 2409,
+        "scaled": 6.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 1,
+        "of": 14,
+        "pts": 2335,
+        "scaled": 1.0
+       }
+      ],
+      "avg_finish": 5.43,
+      "avg_points": 2407,
+      "best_finish": 1,
+      "titles": 1,
+      "best_season": {
+       "season": "2022/23",
+       "pts": 2537
+      }
+     },
+     {
+      "id": 6025190,
+      "name": "James Ward",
+      "team": "A",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 7,
+        "of": 14,
+        "pts": 2407,
+        "scaled": 7.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 11,
+        "of": 13,
+        "pts": 2360,
+        "scaled": 11.83
+       },
+       {
+        "season": "2023/24",
+        "pos": 14,
+        "of": 14,
+        "pts": 2123,
+        "scaled": 14.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 5,
+        "of": 14,
+        "pts": 2437,
+        "scaled": 5.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 13,
+        "of": 14,
+        "pts": 2048,
+        "scaled": 13.0
+       }
+      ],
+      "avg_finish": 10.17,
+      "avg_points": 2275,
+      "best_finish": 5,
+      "titles": 0,
+      "best_season": {
+       "season": "2024/25",
+       "pts": 2437
+      }
+     },
+     {
+      "id": 1927158,
+      "name": "Sam Ovens",
+      "team": "B",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 2,
+        "of": 14,
+        "pts": 2529,
+        "scaled": 2.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 9,
+        "of": 13,
+        "pts": 2402,
+        "scaled": 9.67
+       },
+       {
+        "season": "2023/24",
+        "pos": 11,
+        "of": 14,
+        "pts": 2333,
+        "scaled": 11.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 1,
+        "of": 14,
+        "pts": 2593,
+        "scaled": 1.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 8,
+        "of": 14,
+        "pts": 2169,
+        "scaled": 8.0
+       }
+      ],
+      "avg_finish": 6.33,
+      "avg_points": 2405,
+      "best_finish": 1,
+      "titles": 1,
+      "best_season": {
+       "season": "2024/25",
+       "pts": 2593
+      }
+     },
+     {
+      "id": 5623761,
+      "name": "James Harvey",
+      "team": "B",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 9,
+        "of": 14,
+        "pts": 2337,
+        "scaled": 9.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 8,
+        "of": 13,
+        "pts": 2426,
+        "scaled": 8.58
+       },
+       {
+        "season": "2023/24",
+        "pos": 2,
+        "of": 14,
+        "pts": 2443,
+        "scaled": 2.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 9,
+        "of": 14,
+        "pts": 2305,
+        "scaled": 9.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 5,
+        "of": 14,
+        "pts": 2240,
+        "scaled": 5.0
+       }
+      ],
+      "avg_finish": 6.72,
+      "avg_points": 2350,
+      "best_finish": 2,
+      "titles": 0,
+      "best_season": {
+       "season": "2023/24",
+       "pts": 2443
+      }
+     },
+     {
+      "id": 2746708,
+      "name": "Bradley Padget",
+      "team": "B",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 4,
+        "of": 14,
+        "pts": 2479,
+        "scaled": 4.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 1,
+        "of": 13,
+        "pts": 2612,
+        "scaled": 1.0
+       },
+       {
+        "season": "2023/24",
+        "pos": 5,
+        "of": 14,
+        "pts": 2438,
+        "scaled": 5.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 4,
+        "of": 14,
+        "pts": 2456,
+        "scaled": 4.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 2,
+        "of": 14,
+        "pts": 2292,
+        "scaled": 2.0
+       }
+      ],
+      "avg_finish": 3.2,
+      "avg_points": 2455,
+      "best_finish": 1,
+      "titles": 1,
+      "best_season": {
+       "season": "2022/23",
+       "pts": 2612
+      }
+     },
+     {
+      "id": 2401215,
+      "name": "Jack Sutton",
+      "team": "B",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 1,
+        "of": 14,
+        "pts": 2700,
+        "scaled": 1.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 4,
+        "of": 13,
+        "pts": 2498,
+        "scaled": 4.25
+       },
+       {
+        "season": "2023/24",
+        "pos": 8,
+        "of": 14,
+        "pts": 2412,
+        "scaled": 8.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 2,
+        "of": 14,
+        "pts": 2588,
+        "scaled": 2.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 6,
+        "of": 14,
+        "pts": 2220,
+        "scaled": 6.0
+       }
+      ],
+      "avg_finish": 4.25,
+      "avg_points": 2484,
+      "best_finish": 1,
+      "titles": 1,
+      "best_season": {
+       "season": "2021/22",
+       "pts": 2700
+      }
+     },
+     {
+      "id": 6587060,
+      "name": "John Brassel",
+      "team": "B",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 13,
+        "of": 14,
+        "pts": 2258,
+        "scaled": 13.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 6,
+        "of": 13,
+        "pts": 2467,
+        "scaled": 6.42
+       },
+       {
+        "season": "2023/24",
+        "pos": 7,
+        "of": 14,
+        "pts": 2418,
+        "scaled": 7.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 11,
+        "of": 14,
+        "pts": 2259,
+        "scaled": 11.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 11,
+        "of": 14,
+        "pts": 2128,
+        "scaled": 11.0
+       }
+      ],
+      "avg_finish": 9.68,
+      "avg_points": 2306,
+      "best_finish": 6,
+      "titles": 0,
+      "best_season": {
+       "season": "2022/23",
+       "pts": 2467
+      }
+     },
+     {
+      "id": 4891707,
+      "name": "Harry Davies",
+      "team": "B",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 11,
+        "of": 14,
+        "pts": 2313,
+        "scaled": 11.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 12,
+        "of": 13,
+        "pts": 2334,
+        "scaled": 12.92
+       },
+       {
+        "season": "2023/24",
+        "pos": 13,
+        "of": 14,
+        "pts": 2207,
+        "scaled": 13.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 12,
+        "of": 14,
+        "pts": 2245,
+        "scaled": 12.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 12,
+        "of": 14,
+        "pts": 2049,
+        "scaled": 12.0
+       }
+      ],
+      "avg_finish": 12.18,
+      "avg_points": 2230,
+      "best_finish": 11,
+      "titles": 0,
+      "best_season": {
+       "season": "2022/23",
+       "pts": 2334
+      }
+     },
+     {
+      "id": 734772,
+      "name": "James Emerton",
+      "team": "B",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2021/22",
+        "pos": 12,
+        "of": 14,
+        "pts": 2274,
+        "scaled": 12.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 2,
+        "of": 13,
+        "pts": 2540,
+        "scaled": 2.08
+       },
+       {
+        "season": "2023/24",
+        "pos": 4,
+        "of": 14,
+        "pts": 2442,
+        "scaled": 4.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 13,
+        "of": 14,
+        "pts": 2191,
+        "scaled": 13.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 14,
+        "of": 14,
+        "pts": 1888,
+        "scaled": 14.0
+       }
+      ],
+      "avg_finish": 9.02,
+      "avg_points": 2267,
+      "best_finish": 2,
+      "titles": 0,
+      "best_season": {
+       "season": "2022/23",
+       "pts": 2540
+      }
+     }
+    ]
    },
    {
-    "id": 6415688,
-    "name": "Mark Smith",
-    "team": "A",
-    "seasons": 0,
-    "history": []
-   },
-   {
-    "id": 4633756,
-    "name": "Billy James",
-    "team": "A",
-    "seasons": 0,
-    "history": []
-   },
-   {
-    "id": 5824053,
-    "name": "Harry James",
-    "team": "A",
-    "seasons": 0,
-    "history": []
-   },
-   {
-    "id": 408318,
-    "name": "Ryan Skingle",
-    "team": "A",
-    "seasons": 0,
-    "history": []
-   },
-   {
-    "id": 1682680,
-    "name": "Adam Knauer",
-    "team": "A",
-    "seasons": 0,
-    "history": []
-   },
-   {
-    "id": 6025190,
-    "name": "James Ward",
-    "team": "A",
-    "seasons": 0,
-    "history": []
-   },
-   {
-    "id": 1927158,
-    "name": "Sam Ovens",
-    "team": "B",
-    "seasons": 0,
-    "history": []
-   },
-   {
-    "id": 5623761,
-    "name": "James Harvey",
-    "team": "B",
-    "seasons": 0,
-    "history": []
-   },
-   {
-    "id": 2746708,
-    "name": "Bradley Padget",
-    "team": "B",
-    "seasons": 0,
-    "history": []
-   },
-   {
-    "id": 2401215,
-    "name": "Jack Sutton",
-    "team": "B",
-    "seasons": 0,
-    "history": []
-   },
-   {
-    "id": 6587060,
-    "name": "John Brassel",
-    "team": "B",
-    "seasons": 0,
-    "history": []
-   },
-   {
-    "id": 4891707,
-    "name": "Harry Davies",
-    "team": "B",
-    "seasons": 0,
-    "history": []
-   },
-   {
-    "id": 734772,
-    "name": "James Emerton",
-    "team": "B",
-    "seasons": 0,
-    "history": []
+    "years": 10,
+    "seasons": [
+     "2016/17",
+     "2017/18",
+     "2018/19",
+     "2019/20",
+     "2020/21",
+     "2021/22",
+     "2022/23",
+     "2023/24",
+     "2024/25",
+     "2025/26"
+    ],
+    "fields": {
+     "2016/17": 12,
+     "2017/18": 13,
+     "2018/19": 12,
+     "2019/20": 14,
+     "2020/21": 13,
+     "2021/22": 14,
+     "2022/23": 13,
+     "2023/24": 14,
+     "2024/25": 14,
+     "2025/26": 14
+    },
+    "rows": [
+     {
+      "id": 4826712,
+      "name": "Daniel Winters",
+      "team": "A",
+      "seasons": 10,
+      "history": [
+       {
+        "season": "2016/17",
+        "pos": 8,
+        "of": 12,
+        "pts": 1954,
+        "scaled": 9.27
+       },
+       {
+        "season": "2017/18",
+        "pos": 7,
+        "of": 13,
+        "pts": 2082,
+        "scaled": 7.5
+       },
+       {
+        "season": "2018/19",
+        "pos": 6,
+        "of": 12,
+        "pts": 2061,
+        "scaled": 6.91
+       },
+       {
+        "season": "2019/20",
+        "pos": 13,
+        "of": 14,
+        "pts": 2070,
+        "scaled": 13.0
+       },
+       {
+        "season": "2020/21",
+        "pos": 4,
+        "of": 13,
+        "pts": 2401,
+        "scaled": 4.25
+       },
+       {
+        "season": "2021/22",
+        "pos": 8,
+        "of": 14,
+        "pts": 2367,
+        "scaled": 8.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 13,
+        "of": 13,
+        "pts": 2267,
+        "scaled": 14.0
+       },
+       {
+        "season": "2023/24",
+        "pos": 10,
+        "of": 14,
+        "pts": 2334,
+        "scaled": 10.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 8,
+        "of": 14,
+        "pts": 2375,
+        "scaled": 8.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 10,
+        "of": 14,
+        "pts": 2129,
+        "scaled": 10.0
+       }
+      ],
+      "avg_finish": 9.09,
+      "avg_points": 2204,
+      "best_finish": 4,
+      "titles": 0,
+      "best_season": {
+       "season": "2020/21",
+       "pts": 2401
+      }
+     },
+     {
+      "id": 6415688,
+      "name": "Mark Smith",
+      "team": "A",
+      "seasons": 5,
+      "history": [
+       {
+        "season": "2019/20",
+        "pos": 14,
+        "of": 14,
+        "pts": 1750,
+        "scaled": 14.0
+       },
+       {
+        "season": "2021/22",
+        "pos": 14,
+        "of": 14,
+        "pts": 1606,
+        "scaled": 14.0
+       },
+       {
+        "season": "2023/24",
+        "pos": 9,
+        "of": 14,
+        "pts": 2337,
+        "scaled": 9.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 14,
+        "of": 14,
+        "pts": 2187,
+        "scaled": 14.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 7,
+        "of": 14,
+        "pts": 2194,
+        "scaled": 7.0
+       }
+      ],
+      "avg_finish": 11.6,
+      "avg_points": 2015,
+      "best_finish": 7,
+      "titles": 0,
+      "best_season": {
+       "season": "2023/24",
+       "pts": 2337
+      }
+     },
+     {
+      "id": 4633756,
+      "name": "Billy James",
+      "team": "A",
+      "seasons": 10,
+      "history": [
+       {
+        "season": "2016/17",
+        "pos": 1,
+        "of": 12,
+        "pts": 2202,
+        "scaled": 1.0
+       },
+       {
+        "season": "2017/18",
+        "pos": 2,
+        "of": 13,
+        "pts": 2165,
+        "scaled": 2.08
+       },
+       {
+        "season": "2018/19",
+        "pos": 8,
+        "of": 12,
+        "pts": 2005,
+        "scaled": 9.27
+       },
+       {
+        "season": "2019/20",
+        "pos": 7,
+        "of": 14,
+        "pts": 2171,
+        "scaled": 7.0
+       },
+       {
+        "season": "2020/21",
+        "pos": 2,
+        "of": 13,
+        "pts": 2441,
+        "scaled": 2.08
+       },
+       {
+        "season": "2021/22",
+        "pos": 3,
+        "of": 14,
+        "pts": 2507,
+        "scaled": 3.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 10,
+        "of": 13,
+        "pts": 2390,
+        "scaled": 10.75
+       },
+       {
+        "season": "2023/24",
+        "pos": 2,
+        "of": 14,
+        "pts": 2443,
+        "scaled": 2.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 7,
+        "of": 14,
+        "pts": 2394,
+        "scaled": 7.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 4,
+        "of": 14,
+        "pts": 2275,
+        "scaled": 4.0
+       }
+      ],
+      "avg_finish": 4.82,
+      "avg_points": 2299,
+      "best_finish": 1,
+      "titles": 1,
+      "best_season": {
+       "season": "2021/22",
+       "pts": 2507
+      }
+     },
+     {
+      "id": 5824053,
+      "name": "Harry James",
+      "team": "A",
+      "seasons": 10,
+      "history": [
+       {
+        "season": "2016/17",
+        "pos": 9,
+        "of": 12,
+        "pts": 1863,
+        "scaled": 10.45
+       },
+       {
+        "season": "2017/18",
+        "pos": 11,
+        "of": 13,
+        "pts": 1919,
+        "scaled": 11.83
+       },
+       {
+        "season": "2018/19",
+        "pos": 9,
+        "of": 12,
+        "pts": 1997,
+        "scaled": 10.45
+       },
+       {
+        "season": "2019/20",
+        "pos": 10,
+        "of": 14,
+        "pts": 2131,
+        "scaled": 10.0
+       },
+       {
+        "season": "2020/21",
+        "pos": 8,
+        "of": 13,
+        "pts": 2270,
+        "scaled": 8.58
+       },
+       {
+        "season": "2021/22",
+        "pos": 10,
+        "of": 14,
+        "pts": 2314,
+        "scaled": 10.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 7,
+        "of": 13,
+        "pts": 2443,
+        "scaled": 7.5
+       },
+       {
+        "season": "2023/24",
+        "pos": 6,
+        "of": 14,
+        "pts": 2428,
+        "scaled": 6.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 10,
+        "of": 14,
+        "pts": 2302,
+        "scaled": 10.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 3,
+        "of": 14,
+        "pts": 2289,
+        "scaled": 3.0
+       }
+      ],
+      "avg_finish": 8.78,
+      "avg_points": 2196,
+      "best_finish": 3,
+      "titles": 0,
+      "best_season": {
+       "season": "2022/23",
+       "pts": 2443
+      }
+     },
+     {
+      "id": 408318,
+      "name": "Ryan Skingle",
+      "team": "A",
+      "seasons": 10,
+      "history": [
+       {
+        "season": "2016/17",
+        "pos": 5,
+        "of": 12,
+        "pts": 2061,
+        "scaled": 5.73
+       },
+       {
+        "season": "2017/18",
+        "pos": 4,
+        "of": 13,
+        "pts": 2140,
+        "scaled": 4.25
+       },
+       {
+        "season": "2018/19",
+        "pos": 4,
+        "of": 12,
+        "pts": 2198,
+        "scaled": 4.55
+       },
+       {
+        "season": "2019/20",
+        "pos": 3,
+        "of": 14,
+        "pts": 2320,
+        "scaled": 3.0
+       },
+       {
+        "season": "2020/21",
+        "pos": 1,
+        "of": 13,
+        "pts": 2458,
+        "scaled": 1.0
+       },
+       {
+        "season": "2021/22",
+        "pos": 6,
+        "of": 14,
+        "pts": 2416,
+        "scaled": 6.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 5,
+        "of": 13,
+        "pts": 2476,
+        "scaled": 5.33
+       },
+       {
+        "season": "2023/24",
+        "pos": 1,
+        "of": 14,
+        "pts": 2493,
+        "scaled": 1.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 3,
+        "of": 14,
+        "pts": 2473,
+        "scaled": 3.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 9,
+        "of": 14,
+        "pts": 2138,
+        "scaled": 9.0
+       }
+      ],
+      "avg_finish": 4.29,
+      "avg_points": 2317,
+      "best_finish": 1,
+      "titles": 2,
+      "best_season": {
+       "season": "2023/24",
+       "pts": 2493
+      }
+     },
+     {
+      "id": 1682680,
+      "name": "Adam Knauer",
+      "team": "A",
+      "seasons": 10,
+      "history": [
+       {
+        "season": "2016/17",
+        "pos": 3,
+        "of": 12,
+        "pts": 2121,
+        "scaled": 3.36
+       },
+       {
+        "season": "2017/18",
+        "pos": 3,
+        "of": 13,
+        "pts": 2163,
+        "scaled": 3.17
+       },
+       {
+        "season": "2018/19",
+        "pos": 5,
+        "of": 12,
+        "pts": 2073,
+        "scaled": 5.73
+       },
+       {
+        "season": "2019/20",
+        "pos": 8,
+        "of": 14,
+        "pts": 2142,
+        "scaled": 8.0
+       },
+       {
+        "season": "2020/21",
+        "pos": 11,
+        "of": 13,
+        "pts": 2164,
+        "scaled": 11.83
+       },
+       {
+        "season": "2021/22",
+        "pos": 5,
+        "of": 14,
+        "pts": 2448,
+        "scaled": 5.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 3,
+        "of": 13,
+        "pts": 2537,
+        "scaled": 3.17
+       },
+       {
+        "season": "2023/24",
+        "pos": 12,
+        "of": 14,
+        "pts": 2306,
+        "scaled": 12.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 6,
+        "of": 14,
+        "pts": 2409,
+        "scaled": 6.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 1,
+        "of": 14,
+        "pts": 2335,
+        "scaled": 1.0
+       }
+      ],
+      "avg_finish": 5.93,
+      "avg_points": 2270,
+      "best_finish": 1,
+      "titles": 1,
+      "best_season": {
+       "season": "2022/23",
+       "pts": 2537
+      }
+     },
+     {
+      "id": 6025190,
+      "name": "James Ward",
+      "team": "A",
+      "seasons": 10,
+      "history": [
+       {
+        "season": "2016/17",
+        "pos": 10,
+        "of": 12,
+        "pts": 1797,
+        "scaled": 11.64
+       },
+       {
+        "season": "2017/18",
+        "pos": 6,
+        "of": 13,
+        "pts": 2112,
+        "scaled": 6.42
+       },
+       {
+        "season": "2018/19",
+        "pos": 7,
+        "of": 12,
+        "pts": 2047,
+        "scaled": 8.09
+       },
+       {
+        "season": "2019/20",
+        "pos": 9,
+        "of": 14,
+        "pts": 2132,
+        "scaled": 9.0
+       },
+       {
+        "season": "2020/21",
+        "pos": 3,
+        "of": 13,
+        "pts": 2410,
+        "scaled": 3.17
+       },
+       {
+        "season": "2021/22",
+        "pos": 7,
+        "of": 14,
+        "pts": 2407,
+        "scaled": 7.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 11,
+        "of": 13,
+        "pts": 2360,
+        "scaled": 11.83
+       },
+       {
+        "season": "2023/24",
+        "pos": 14,
+        "of": 14,
+        "pts": 2123,
+        "scaled": 14.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 5,
+        "of": 14,
+        "pts": 2437,
+        "scaled": 5.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 13,
+        "of": 14,
+        "pts": 2048,
+        "scaled": 13.0
+       }
+      ],
+      "avg_finish": 8.92,
+      "avg_points": 2187,
+      "best_finish": 3,
+      "titles": 0,
+      "best_season": {
+       "season": "2024/25",
+       "pts": 2437
+      }
+     },
+     {
+      "id": 1927158,
+      "name": "Sam Ovens",
+      "team": "B",
+      "seasons": 10,
+      "history": [
+       {
+        "season": "2016/17",
+        "pos": 4,
+        "of": 12,
+        "pts": 2105,
+        "scaled": 4.55
+       },
+       {
+        "season": "2017/18",
+        "pos": 8,
+        "of": 13,
+        "pts": 2074,
+        "scaled": 8.58
+       },
+       {
+        "season": "2018/19",
+        "pos": 2,
+        "of": 12,
+        "pts": 2321,
+        "scaled": 2.18
+       },
+       {
+        "season": "2019/20",
+        "pos": 1,
+        "of": 14,
+        "pts": 2428,
+        "scaled": 1.0
+       },
+       {
+        "season": "2020/21",
+        "pos": 7,
+        "of": 13,
+        "pts": 2275,
+        "scaled": 7.5
+       },
+       {
+        "season": "2021/22",
+        "pos": 2,
+        "of": 14,
+        "pts": 2529,
+        "scaled": 2.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 9,
+        "of": 13,
+        "pts": 2402,
+        "scaled": 9.67
+       },
+       {
+        "season": "2023/24",
+        "pos": 11,
+        "of": 14,
+        "pts": 2333,
+        "scaled": 11.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 1,
+        "of": 14,
+        "pts": 2593,
+        "scaled": 1.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 8,
+        "of": 14,
+        "pts": 2169,
+        "scaled": 8.0
+       }
+      ],
+      "avg_finish": 5.55,
+      "avg_points": 2323,
+      "best_finish": 1,
+      "titles": 2,
+      "best_season": {
+       "season": "2024/25",
+       "pts": 2593
+      }
+     },
+     {
+      "id": 5623761,
+      "name": "James Harvey",
+      "team": "B",
+      "seasons": 9,
+      "history": [
+       {
+        "season": "2016/17",
+        "pos": 7,
+        "of": 12,
+        "pts": 2038,
+        "scaled": 8.09
+       },
+       {
+        "season": "2017/18",
+        "pos": 12,
+        "of": 13,
+        "pts": 1818,
+        "scaled": 12.92
+       },
+       {
+        "season": "2019/20",
+        "pos": 11,
+        "of": 14,
+        "pts": 2117,
+        "scaled": 11.0
+       },
+       {
+        "season": "2020/21",
+        "pos": 13,
+        "of": 13,
+        "pts": 2148,
+        "scaled": 14.0
+       },
+       {
+        "season": "2021/22",
+        "pos": 9,
+        "of": 14,
+        "pts": 2337,
+        "scaled": 9.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 8,
+        "of": 13,
+        "pts": 2426,
+        "scaled": 8.58
+       },
+       {
+        "season": "2023/24",
+        "pos": 2,
+        "of": 14,
+        "pts": 2443,
+        "scaled": 2.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 9,
+        "of": 14,
+        "pts": 2305,
+        "scaled": 9.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 5,
+        "of": 14,
+        "pts": 2240,
+        "scaled": 5.0
+       }
+      ],
+      "avg_finish": 8.84,
+      "avg_points": 2208,
+      "best_finish": 2,
+      "titles": 0,
+      "best_season": {
+       "season": "2023/24",
+       "pts": 2443
+      }
+     },
+     {
+      "id": 2746708,
+      "name": "Bradley Padget",
+      "team": "B",
+      "seasons": 9,
+      "history": [
+       {
+        "season": "2017/18",
+        "pos": 5,
+        "of": 13,
+        "pts": 2136,
+        "scaled": 5.33
+       },
+       {
+        "season": "2018/19",
+        "pos": 3,
+        "of": 12,
+        "pts": 2251,
+        "scaled": 3.36
+       },
+       {
+        "season": "2019/20",
+        "pos": 5,
+        "of": 14,
+        "pts": 2234,
+        "scaled": 5.0
+       },
+       {
+        "season": "2020/21",
+        "pos": 5,
+        "of": 13,
+        "pts": 2391,
+        "scaled": 5.33
+       },
+       {
+        "season": "2021/22",
+        "pos": 4,
+        "of": 14,
+        "pts": 2479,
+        "scaled": 4.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 1,
+        "of": 13,
+        "pts": 2612,
+        "scaled": 1.0
+       },
+       {
+        "season": "2023/24",
+        "pos": 5,
+        "of": 14,
+        "pts": 2438,
+        "scaled": 5.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 4,
+        "of": 14,
+        "pts": 2456,
+        "scaled": 4.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 2,
+        "of": 14,
+        "pts": 2292,
+        "scaled": 2.0
+       }
+      ],
+      "avg_finish": 3.89,
+      "avg_points": 2365,
+      "best_finish": 1,
+      "titles": 1,
+      "best_season": {
+       "season": "2022/23",
+       "pts": 2612
+      }
+     },
+     {
+      "id": 2401215,
+      "name": "Jack Sutton",
+      "team": "B",
+      "seasons": 10,
+      "history": [
+       {
+        "season": "2016/17",
+        "pos": 2,
+        "of": 12,
+        "pts": 2176,
+        "scaled": 2.18
+       },
+       {
+        "season": "2017/18",
+        "pos": 1,
+        "of": 13,
+        "pts": 2166,
+        "scaled": 1.0
+       },
+       {
+        "season": "2018/19",
+        "pos": 1,
+        "of": 12,
+        "pts": 2457,
+        "scaled": 1.0
+       },
+       {
+        "season": "2019/20",
+        "pos": 5,
+        "of": 14,
+        "pts": 2234,
+        "scaled": 5.0
+       },
+       {
+        "season": "2020/21",
+        "pos": 6,
+        "of": 13,
+        "pts": 2356,
+        "scaled": 6.42
+       },
+       {
+        "season": "2021/22",
+        "pos": 1,
+        "of": 14,
+        "pts": 2700,
+        "scaled": 1.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 4,
+        "of": 13,
+        "pts": 2498,
+        "scaled": 4.25
+       },
+       {
+        "season": "2023/24",
+        "pos": 8,
+        "of": 14,
+        "pts": 2412,
+        "scaled": 8.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 2,
+        "of": 14,
+        "pts": 2588,
+        "scaled": 2.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 6,
+        "of": 14,
+        "pts": 2220,
+        "scaled": 6.0
+       }
+      ],
+      "avg_finish": 3.69,
+      "avg_points": 2381,
+      "best_finish": 1,
+      "titles": 3,
+      "best_season": {
+       "season": "2021/22",
+       "pts": 2700
+      }
+     },
+     {
+      "id": 6587060,
+      "name": "John Brassel",
+      "team": "B",
+      "seasons": 10,
+      "history": [
+       {
+        "season": "2016/17",
+        "pos": 11,
+        "of": 12,
+        "pts": 1777,
+        "scaled": 12.82
+       },
+       {
+        "season": "2017/18",
+        "pos": 13,
+        "of": 13,
+        "pts": 1615,
+        "scaled": 14.0
+       },
+       {
+        "season": "2018/19",
+        "pos": 12,
+        "of": 12,
+        "pts": 1939,
+        "scaled": 14.0
+       },
+       {
+        "season": "2019/20",
+        "pos": 4,
+        "of": 14,
+        "pts": 2239,
+        "scaled": 4.0
+       },
+       {
+        "season": "2020/21",
+        "pos": 10,
+        "of": 13,
+        "pts": 2171,
+        "scaled": 10.75
+       },
+       {
+        "season": "2021/22",
+        "pos": 13,
+        "of": 14,
+        "pts": 2258,
+        "scaled": 13.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 6,
+        "of": 13,
+        "pts": 2467,
+        "scaled": 6.42
+       },
+       {
+        "season": "2023/24",
+        "pos": 7,
+        "of": 14,
+        "pts": 2418,
+        "scaled": 7.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 11,
+        "of": 14,
+        "pts": 2259,
+        "scaled": 11.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 11,
+        "of": 14,
+        "pts": 2128,
+        "scaled": 11.0
+       }
+      ],
+      "avg_finish": 10.4,
+      "avg_points": 2127,
+      "best_finish": 4,
+      "titles": 0,
+      "best_season": {
+       "season": "2022/23",
+       "pts": 2467
+      }
+     },
+     {
+      "id": 4891707,
+      "name": "Harry Davies",
+      "team": "B",
+      "seasons": 10,
+      "history": [
+       {
+        "season": "2016/17",
+        "pos": 12,
+        "of": 12,
+        "pts": 1717,
+        "scaled": 14.0
+       },
+       {
+        "season": "2017/18",
+        "pos": 10,
+        "of": 13,
+        "pts": 1973,
+        "scaled": 10.75
+       },
+       {
+        "season": "2018/19",
+        "pos": 11,
+        "of": 12,
+        "pts": 1959,
+        "scaled": 12.82
+       },
+       {
+        "season": "2019/20",
+        "pos": 11,
+        "of": 14,
+        "pts": 2117,
+        "scaled": 11.0
+       },
+       {
+        "season": "2020/21",
+        "pos": 12,
+        "of": 13,
+        "pts": 2153,
+        "scaled": 12.92
+       },
+       {
+        "season": "2021/22",
+        "pos": 11,
+        "of": 14,
+        "pts": 2313,
+        "scaled": 11.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 12,
+        "of": 13,
+        "pts": 2334,
+        "scaled": 12.92
+       },
+       {
+        "season": "2023/24",
+        "pos": 13,
+        "of": 14,
+        "pts": 2207,
+        "scaled": 13.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 12,
+        "of": 14,
+        "pts": 2245,
+        "scaled": 12.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 12,
+        "of": 14,
+        "pts": 2049,
+        "scaled": 12.0
+       }
+      ],
+      "avg_finish": 12.24,
+      "avg_points": 2107,
+      "best_finish": 10,
+      "titles": 0,
+      "best_season": {
+       "season": "2022/23",
+       "pts": 2334
+      }
+     },
+     {
+      "id": 734772,
+      "name": "James Emerton",
+      "team": "B",
+      "seasons": 10,
+      "history": [
+       {
+        "season": "2016/17",
+        "pos": 6,
+        "of": 12,
+        "pts": 2054,
+        "scaled": 6.91
+       },
+       {
+        "season": "2017/18",
+        "pos": 9,
+        "of": 13,
+        "pts": 2029,
+        "scaled": 9.67
+       },
+       {
+        "season": "2018/19",
+        "pos": 10,
+        "of": 12,
+        "pts": 1986,
+        "scaled": 11.64
+       },
+       {
+        "season": "2019/20",
+        "pos": 2,
+        "of": 14,
+        "pts": 2418,
+        "scaled": 2.0
+       },
+       {
+        "season": "2020/21",
+        "pos": 9,
+        "of": 13,
+        "pts": 2225,
+        "scaled": 9.67
+       },
+       {
+        "season": "2021/22",
+        "pos": 12,
+        "of": 14,
+        "pts": 2274,
+        "scaled": 12.0
+       },
+       {
+        "season": "2022/23",
+        "pos": 2,
+        "of": 13,
+        "pts": 2540,
+        "scaled": 2.08
+       },
+       {
+        "season": "2023/24",
+        "pos": 4,
+        "of": 14,
+        "pts": 2442,
+        "scaled": 4.0
+       },
+       {
+        "season": "2024/25",
+        "pos": 13,
+        "of": 14,
+        "pts": 2191,
+        "scaled": 13.0
+       },
+       {
+        "season": "2025/26",
+        "pos": 14,
+        "of": 14,
+        "pts": 1888,
+        "scaled": 14.0
+       }
+      ],
+      "avg_finish": 8.5,
+      "avg_points": 2205,
+      "best_finish": 2,
+      "titles": 0,
+      "best_season": {
+       "season": "2022/23",
+       "pts": 2540
+      }
+     }
+    ]
    }
   ]
  },
