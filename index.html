@@ -420,6 +420,7 @@
       padding: 3px 7px; font-variant-numeric: tabular-nums; white-space: nowrap;
     }
     .at-seasons b { font-weight: 700; }
+    .at-switch { margin: 2px 16px 8px; }
 
     /* Fines (under construction) */
     .soon { text-align: center; padding: 28px 8px 22px; }
@@ -1083,13 +1084,12 @@
       { key: 'best_finish', label: 'Best', dir: 1, fmt: ordinal },
       { key: 'titles', label: 'Titles', dir: -1, fmt: x => x },
     ];
+    let atWin = 0;
     function renderAlltime() {
-      const el = $('#panel-alltime'), A = D.alltime;
-      if (!A || !A.seasons.length) {
-        el.innerHTML = `<h2>All-time</h2><p class="empty">No completed seasons since the league started${A && A.since ? ` (${esc(A.since)})` : ''}.</p>`;
-        return;
-      }
-      const played = A.rows.filter(r => r.seasons), none = A.rows.filter(r => !r.seasons);
+      const el = $('#panel-alltime'), wins = (D.alltime && D.alltime.windows) || [];
+      const W = wins[atWin] || wins[0];
+      if (!W || !W.seasons.length) { el.innerHTML = '<h2>All-time</h2><p class="empty">No completed seasons yet.</p>'; return; }
+      const played = W.rows.filter(r => r.seasons), none = W.rows.filter(r => !r.seasons);
       played.sort((a, b) => (at.key === 'name' ? a.name.localeCompare(b.name) : (a[at.key] - b[at.key])) * at.dir
         || a.avg_finish - b.avg_finish || b.avg_points - a.avg_points);
       const aria = k => (at.key === k ? (at.dir === 1 ? 'ascending' : 'descending') : 'none');
@@ -1103,12 +1103,16 @@
             <td class="col-name"><span class="nm"><span class="tag ${tclass(r.team)}">${esc(team(r.team).short || r.team)}</span>${esc(r.name)}</span><span class="en">Best season: ${fmt(r.best_season.pts)} (${esc(r.best_season.season)})</span></td>
             ${AT_COLS.map(c => `<td class="num${c.key === at.key ? ' strong' : ''}">${c.fmt(r[c.key])}</td>`).join('')}
           </tr>${detail}`;
-      }).join('') + none.map(r => `<tr><td class="col-name"><span class="nm"><span class="tag ${tclass(r.team)}">${esc(team(r.team).short || r.team)}</span>${esc(r.name)}</span><span class="en">No completed seasons yet</span></td>${AT_COLS.map(() => '<td class="num muted">–</td>').join('')}</tr>`).join('');
-      const first = A.seasons[0], last = A.seasons[A.seasons.length - 1];
-      el.innerHTML = `<h2>All-time <span class="sub">since ${esc(A.since || first)}</span></h2>
-        <p class="hint">Completed seasons ${esc(first === last ? first : `${first}–${last}`)} · tap a manager for season by season</p>
+      }).join('') + none.map(r => `<tr><td class="col-name"><span class="nm"><span class="tag ${tclass(r.team)}">${esc(team(r.team).short || r.team)}</span>${esc(r.name)}</span><span class="en">No seasons in this period</span></td>${AT_COLS.map(() => '<td class="num muted">–</td>').join('')}</tr>`).join('');
+      const first = W.seasons[0], last = W.seasons[W.seasons.length - 1];
+      const smaller = Object.values(W.fields).some(n => n < D.managers.length);
+      const sw = wins.length > 1 ? `<div class="subtabs at-switch" role="tablist" aria-label="Period">${wins.map((w, i) =>
+        `<button type="button" role="tab" data-atwin="${i}" aria-selected="${w === W}">Last ${w.years} seasons</button>`).join('')}</div>` : '';
+      el.innerHTML = `<h2>All-time <span class="sub">last ${W.seasons.length} seasons</span></h2>
+        ${sw}
+        <p class="hint">${esc(first)} to ${esc(last)} · tap a manager for season by season</p>
         <div class="table-wrap"><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>
-        <p class="tbl-foot">Avg pos = average finishing position; Avg pts = average season total. Each season, the members who played FPL that season are ranked by total points. Averages only count the seasons each person played, so joining later doesn’t count against anyone. FPL doesn’t keep old league tables or former members, so positions are among the current ${D.managers.length}. ${A.since ? `All-time stats count seasons since ${esc(A.since)}; some of you played FPL before then. ` : ''}This season is added once it finishes.</p>`;
+        <p class="tbl-foot">Avg pos = average finishing position; Avg pts = average season total. Each season, the members who played FPL that season are ranked by total points. Averages only count the seasons each person played, so missing seasons don’t count against anyone.${smaller ? ` In seasons where fewer of you played, positions are scaled to a ${D.managers.length}-person table so everyone is compared fairly (the season-by-season view shows the actual finish).` : ''} FPL doesn’t keep old league tables or former members, so positions are among the current ${D.managers.length}. This season is added once it finishes.</p>`;
     }
 
     /* ---------- Manager sheet ---------- */
@@ -1257,6 +1261,8 @@
       if (b && e.pointerType === 'mouse') b.click();
     });
     $('#panel-alltime').addEventListener('click', e => {
+      const wb = e.target.closest('button[data-atwin]');
+      if (wb) { atWin = +wb.dataset.atwin; renderAlltime(); return; }
       const sb = e.target.closest('button[data-atsort]');
       if (sb) {
         const k = sb.dataset.atsort, col = AT_COLS.find(c => c.key === k);
