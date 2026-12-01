@@ -31,6 +31,8 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
+      notify_gw: ${{ steps.build.outputs.notify_gw }}
+      notify_problem: ${{ steps.build.outputs.notify_problem }}
     steps:
       - uses: actions/checkout@v7
 
@@ -48,10 +50,10 @@ jobs:
         run: pip install --quiet "anthropic==2.16.0"
 
       - name: Fetch FPL data and rebuild the site data
+        id: build
         if: steps.due.outputs.due == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           FORCE_REPORT: ${{ inputs.force_report }}
         # Standard-library Python plus the Anthropic SDK. If any FPL request
         # fails the script leaves every file untouched (and prints a warning).
@@ -120,3 +122,11 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      - name: Send the report notification
+        if: needs.update.outputs.notify_gw != ''
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NOTIFY_GW: ${{ needs.update.outputs.notify_gw }}
+          NOTIFY_PROBLEM: ${{ needs.update.outputs.notify_problem }}
+        run: python3 scripts/notify.py "$NOTIFY_GW"

@@ -727,7 +727,7 @@ def main() -> int:
         print("Wrote stats.json")
 
     # Gameweek report (when due)
-    report_due, written = report.run(data, finals, bootstrap, config, site, force=force_report)
+    report_due, to_notify = report.run(data, finals, bootstrap, config, site, force=force_report)
     data["gameweek"]["report_due"] = report_due
     data["reports"] = report.index()
 
@@ -751,6 +751,17 @@ def main() -> int:
     for m in data["status"]["messages"]:
         if m["level"] == "warning":
             print(f"::warning::{m['text']}")
+
+    # The phone notification goes out after the site is published (a later
+    # workflow step), so its "Read report" link works straight away.
+    if to_notify:
+        gw, problem = to_notify
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+                f.write(f"notify_gw={gw}\n")
+                f.write("notify_problem=" + " ".join(str(problem or "").split()) + "\n")
+        else:
+            report.notify(report.load(gw), site, problem)
     return 0
 
 

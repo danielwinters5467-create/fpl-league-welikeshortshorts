@@ -56,6 +56,10 @@ def path(gw: int, ext: str) -> Path:
     return REPORTS_DIR / f"gw{gw}.{ext}"
 
 
+def load(gw: int):
+    return json.loads(path(gw, "json").read_text(encoding="utf-8"))
+
+
 def index():
     """[{gw, headline, teaser, source}] newest first, for data.json."""
     out = []
@@ -425,7 +429,7 @@ p{{margin:0 0 10px}}
 def notify(report, site, problem=None):
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not topic:
-        print("No NTFY_TOPIC secret set; skipping the notification.")
+        print("::warning::No NTFY_TOPIC secret set, so no notification was sent.")
         return
     gw = report["gw"]
     page = f"{site}reports/gw{gw}.html" if site else ""
@@ -462,30 +466,52 @@ def write(gw, content, source, data, site):
     return report
 
 
-def run(data, finals, bootstrap, config, site, force=False, now=None):
-    """Write the latest gameweek's report if it's due. Returns (report_due, written_gw)."""
-    now = now or datetime.now(timezone.utc)
-    start = int(config.get("reports_from_gw") or 1)
-    eligible = [g for g in finals if g >= start and any(r["gw"] == g for r in data["results"])]
-    if not eligible:
-        return None, None
-    latest = max(eligible)
-    if path(latest, "json").exists() and not force:
-        return None, None
-    due = due_at(finals[latest])
-    pending = {"gw": latest, "due_at": due.strftime("%Y-%m-%dT%H:%M:%SZ")}
-    if (now < due and not force) or os.environ.get("NO_REPORT"):
-        return pending, None
+MAX_REPORTS_PER_RUN = 12   # only reached when catching up on past gameweeks
 
-    facts = build_facts(data, finals, bootstrap, latest)
+
+def generate(gw, data, finals, bootstrap, site):
+    """Write one gameweek's report. Returns (report, problem or None)."""
+    facts = build_facts(data, finals, bootstrap, gw)
     problem = None
     try:
         content, source = ai_write(facts), "ai"
     except ReportError as exc:
         problem = str(exc)
-        print(f"::warning::AI report unavailable ({problem}); using the template version.")
+        print(f"::warning::GW{gw}: AI report unavailable ({problem}); using the template version.")
         content, source = template_write(facts), "template"
-    report = write(latest, content, source, data, site)
-    print(f"Wrote the GW{latest} report ({source}): {report['headline']}")
-    notify(report, site, problem)
-    return None, latest
+    report = write(gw, content, source, data, site)
+    print(f"Wrote the GW{gw} report ({source}): {report['headline']}")
+    return report, problem
+
+
+def run(data, finals, bootstrap, config, site, force=False, now=None):
+    """Write the gameweek reports that are due.
+
+    Normally that's one: the latest gameweek, at 09:15 UK the day after its last
+    match (or once FPL locks the points). Earlier gameweeks without a report
+    (the first time this runs) are written too, without notifications.
+
+    Returns (report_due, notify): report_due is {"gw", "due_at"} while the latest
+    report is still waiting; notify is (gw, problem) for the notification to send.
+    """
+    now = now or datetime.now(timezone.utc)
+    start = int(config.get("reports_from_gw") or 1)
+    eligible = sorted(g for g in finals if g >= start and any(r["gw"] == g for r in data["results"]))
+    if not eligible:
+        return None, None
+    latest = eligible[-1]
+    due = due_at(finals[latest])
+    pending = {"gw": latest, "due_at": due.strftime("%Y-%m-%dT%H:%M:%SZ")}
+    latest_needed = force or not path(latest, "json").exists()
+    earlier = [g for g in eligible[:-1] if not path(g, "json").exists()]
+
+    if os.environ.get("NO_REPORT"):
+        return (pending if latest_needed else None), None
+    for g in earlier[:MAX_REPORTS_PER_RUN]:
+        generate(g, data, finals, bootstrap, site)
+    if not latest_needed:
+        return None, None
+    if now < due and not force:
+        return pending, None
+    _, problem = generate(latest, data, finals, bootstrap, site)
+    return None, (latest, problem)
