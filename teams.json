@@ -1,0 +1,73 @@
+{
+  "_readme": "Edit freely. Managers are matched to the league by name (case-insensitive); entry_id is used if the name doesn't match. Anyone in the league who isn't listed here is put in Team B.",
+  "teams": {
+    "A": {
+      "name": "Team A",
+      "short": "A",
+      "managers": [
+        {
+          "name": "Daniel Winters",
+          "entry_id": 4826712
+        },
+        {
+          "name": "Mark Smith",
+          "entry_id": 6415688
+        },
+        {
+          "name": "Billy James",
+          "entry_id": 4633756
+        },
+        {
+          "name": "Harry James",
+          "entry_id": 5824053
+        },
+        {
+          "name": "Ryan Skingle",
+          "entry_id": 408318
+        },
+        {
+          "name": "Adam Knauer",
+          "entry_id": 1682680
+        },
+        {
+          "name": "James Ward",
+          "entry_id": 6025190
+        }
+      ]
+    },
+    "B": {
+      "name": "Team B",
+      "short": "B",
+      "managers": [
+        {
+          "name": "Sam Ovens",
+          "entry_id": 1927158
+        },
+        {
+          "name": "James Harvey",
+          "entry_id": 5623761
+        },
+        {
+          "name": "Bradley Padget",
+          "entry_id": 2746708
+        },
+        {
+          "name": "Jack Sutton",
+          "entry_id": 2401215
+        },
+        {
+          "name": "John Brassel",
+          "entry_id": 6587060
+        },
+        {
+          "name": "Harry Davies",
+          "entry_id": 4891707
+        },
+        {
+          "name": "Mr J Emerton",
+          "entry_id": 734772
+        }
+      ]
+    }
+  }
+}

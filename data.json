@@ -1,0 +1,1499 @@
+{
+ "meta": {
+  "title": "FPL Team Battle",
+  "league_id": 549694,
+  "league_name": "We Like Short Shorts",
+  "last_updated": "2026-12-01T16:07:17Z",
+  "fine_per_player": 5,
+  "settled_up_to_gw": 0,
+  "team_size": 7
+ },
+ "status": {
+  "ok": true,
+  "messages": []
+ },
+ "gameweek": {
+  "hero_gw": 12,
+  "hero_status": "confirmed",
+  "live_gw": null,
+  "last_finished_gw": 12,
+  "next_gw": 13,
+  "next_deadline": "2026-12-01T18:30:00Z",
+  "next_stake": 5,
+  "rollover_from": []
+ },
+ "teams": {
+  "A": {
+   "name": "Team A",
+   "short": "A",
+   "manager_ids": [
+    4826712,
+    6415688,
+    4633756,
+    5824053,
+    408318,
+    1682680,
+    6025190
+   ]
+  },
+  "B": {
+   "name": "Team B",
+   "short": "B",
+   "manager_ids": [
+    1927158,
+    5623761,
+    2746708,
+    2401215,
+    6587060,
+    4891707,
+    734772
+   ]
+  }
+ },
+ "standings": {
+  "played": 12,
+  "first_gw": 1,
+  "last_gw": 12,
+  "ties": 0,
+  "A": {
+   "won": 6,
+   "lost": 6,
+   "fines_total": 210,
+   "fines_outstanding": 210
+  },
+  "B": {
+   "won": 6,
+   "lost": 6,
+   "fines_total": 210,
+   "fines_outstanding": 210
+  }
+ },
+ "results": [
+  {
+   "gw": 1,
+   "status": "confirmed",
+   "scores": {
+    "A": 396,
+    "B": 370
+   },
+   "margin": 26,
+   "winner": "A",
+   "loser": "B",
+   "stake": 5,
+   "fine": 5,
+   "rollover_from": [],
+   "note": "",
+   "settled": false
+  },
+  {
+   "gw": 2,
+   "status": "confirmed",
+   "scores": {
+    "A": 694,
+    "B": 662
+   },
+   "margin": 32,
+   "winner": "A",
+   "loser": "B",
+   "stake": 5,
+   "fine": 5,
+   "rollover_from": [],
+   "note": "",
+   "settled": false
+  },
+  {
+   "gw": 3,
+   "status": "confirmed",
+   "scores": {
+    "A": 340,
+    "B": 418
+   },
+   "margin": 78,
+   "winner": "B",
+   "loser": "A",
+   "stake": 5,
+   "fine": 5,
+   "rollover_from": [],
+   "note": "",
+   "settled": false
+  },
+  {
+   "gw": 4,
+   "status": "confirmed",
+   "scores": {
+    "A": 547,
+    "B": 509
+   },
+   "margin": 38,
+   "winner": "A",
+   "loser": "B",
+   "stake": 5,
+   "fine": 5,
+   "rollover_from": [],
+   "note": "",
+   "settled": false
+  },
+  {
+   "gw": 5,
+   "status": "confirmed",
+   "scores": {
+    "A": 344,
+    "B": 289
+   },
+   "margin": 55,
+   "winner": "A",
+   "loser": "B",
+   "stake": 5,
+   "fine": 5,
+   "rollover_from": [],
+   "note": "",
+   "settled": false
+  },
+  {
+   "gw": 6,
+   "status": "confirmed",
+   "scores": {
+    "A": 452,
+    "B": 472
+   },
+   "margin": 20,
+   "winner": "B",
+   "loser": "A",
+   "stake": 5,
+   "fine": 5,
+   "rollover_from": [],
+   "note": "",
+   "settled": false
+  },
+  {
+   "gw": 7,
+   "status": "confirmed",
+   "scores": {
+    "A": 525,
+    "B": 531
+   },
+   "margin": 6,
+   "winner": "B",
+   "loser": "A",
+   "stake": 5,
+   "fine": 5,
+   "rollover_from": [],
+   "note": "",
+   "settled": false
+  },
+  {
+   "gw": 8,
+   "status": "confirmed",
+   "scores": {
+    "A": 390,
+    "B": 365
+   },
+   "margin": 25,
+   "winner": "A",
+   "loser": "B",
+   "stake": 5,
+   "fine": 5,
+   "rollover_from": [],
+   "note": "",
+   "settled": false
+  },
+  {
+   "gw": 9,
+   "status": "confirmed",
+   "scores": {
+    "A": 375,
+    "B": 416
+   },
+   "margin": 41,
+   "winner": "B",
+   "loser": "A",
+   "stake": 5,
+   "fine": 5,
+   "rollover_from": [],
+   "note": "",
+   "settled": false
+  },
+  {
+   "gw": 10,
+   "status": "confirmed",
+   "scores": {
+    "A": 413,
+    "B": 394
+   },
+   "margin": 19,
+   "winner": "A",
+   "loser": "B",
+   "stake": 5,
+   "fine": 5,
+   "rollover_from": [],
+   "note": "",
+   "settled": false
+  },
+  {
+   "gw": 11,
+   "status": "confirmed",
+   "scores": {
+    "A": 253,
+    "B": 256
+   },
+   "margin": 3,
+   "winner": "B",
+   "loser": "A",
+   "stake": 5,
+   "fine": 5,
+   "rollover_from": [],
+   "note": "",
+   "settled": false
+  },
+  {
+   "gw": 12,
+   "status": "confirmed",
+   "scores": {
+    "A": 337,
+    "B": 390
+   },
+   "margin": 53,
+   "winner": "B",
+   "loser": "A",
+   "stake": 5,
+   "fine": 5,
+   "rollover_from": [],
+   "note": "",
+   "settled": false
+  }
+ ],
+ "managers": [
+  {
+   "id": 4826712,
+   "name": "Daniel Winters",
+   "fpl_name": "Daniel Winters",
+   "entry_name": "Winters FC",
+   "team": "A",
+   "rank": 11,
+   "gw_net": 49,
+   "season_net": 689,
+   "hits": 0,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 48,
+     "hits": 0,
+     "net": 48
+    },
+    {
+     "gw": 2,
+     "points": 101,
+     "hits": 0,
+     "net": 101
+    },
+    {
+     "gw": 3,
+     "points": 39,
+     "hits": 0,
+     "net": 39
+    },
+    {
+     "gw": 4,
+     "points": 60,
+     "hits": 0,
+     "net": 60
+    },
+    {
+     "gw": 5,
+     "points": 43,
+     "hits": 0,
+     "net": 43
+    },
+    {
+     "gw": 6,
+     "points": 67,
+     "hits": 0,
+     "net": 67
+    },
+    {
+     "gw": 7,
+     "points": 74,
+     "hits": 0,
+     "net": 74
+    },
+    {
+     "gw": 8,
+     "points": 48,
+     "hits": 0,
+     "net": 48
+    },
+    {
+     "gw": 9,
+     "points": 54,
+     "hits": 0,
+     "net": 54
+    },
+    {
+     "gw": 10,
+     "points": 61,
+     "hits": 0,
+     "net": 61
+    },
+    {
+     "gw": 11,
+     "points": 45,
+     "hits": 0,
+     "net": 45
+    },
+    {
+     "gw": 12,
+     "points": 49,
+     "hits": 0,
+     "net": 49
+    }
+   ]
+  },
+  {
+   "id": 6415688,
+   "name": "Mark Smith",
+   "fpl_name": "Mark Smith",
+   "entry_name": "Smiths Superstars",
+   "team": "A",
+   "rank": 14,
+   "gw_net": 46,
+   "season_net": 633,
+   "hits": 12,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 43,
+     "hits": 0,
+     "net": 43
+    },
+    {
+     "gw": 2,
+     "points": 91,
+     "hits": 0,
+     "net": 91
+    },
+    {
+     "gw": 3,
+     "points": 54,
+     "hits": 0,
+     "net": 54
+    },
+    {
+     "gw": 4,
+     "points": 60,
+     "hits": 0,
+     "net": 60
+    },
+    {
+     "gw": 5,
+     "points": 53,
+     "hits": 0,
+     "net": 53
+    },
+    {
+     "gw": 6,
+     "points": 39,
+     "hits": 0,
+     "net": 39
+    },
+    {
+     "gw": 7,
+     "points": 89,
+     "hits": 8,
+     "net": 81
+    },
+    {
+     "gw": 8,
+     "points": 69,
+     "hits": 0,
+     "net": 69
+    },
+    {
+     "gw": 9,
+     "points": 44,
+     "hits": 0,
+     "net": 44
+    },
+    {
+     "gw": 10,
+     "points": 35,
+     "hits": 0,
+     "net": 35
+    },
+    {
+     "gw": 11,
+     "points": 18,
+     "hits": 0,
+     "net": 18
+    },
+    {
+     "gw": 12,
+     "points": 50,
+     "hits": 4,
+     "net": 46
+    }
+   ]
+  },
+  {
+   "id": 4633756,
+   "name": "Billy James",
+   "fpl_name": "billy james",
+   "entry_name": "We Got Taty",
+   "team": "A",
+   "rank": 2,
+   "gw_net": 37,
+   "season_net": 766,
+   "hits": 0,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 67,
+     "hits": 0,
+     "net": 67
+    },
+    {
+     "gw": 2,
+     "points": 97,
+     "hits": 0,
+     "net": 97
+    },
+    {
+     "gw": 3,
+     "points": 48,
+     "hits": 0,
+     "net": 48
+    },
+    {
+     "gw": 4,
+     "points": 91,
+     "hits": 0,
+     "net": 91
+    },
+    {
+     "gw": 5,
+     "points": 51,
+     "hits": 0,
+     "net": 51
+    },
+    {
+     "gw": 6,
+     "points": 84,
+     "hits": 0,
+     "net": 84
+    },
+    {
+     "gw": 7,
+     "points": 81,
+     "hits": 0,
+     "net": 81
+    },
+    {
+     "gw": 8,
+     "points": 56,
+     "hits": 0,
+     "net": 56
+    },
+    {
+     "gw": 9,
+     "points": 67,
+     "hits": 0,
+     "net": 67
+    },
+    {
+     "gw": 10,
+     "points": 58,
+     "hits": 0,
+     "net": 58
+    },
+    {
+     "gw": 11,
+     "points": 29,
+     "hits": 0,
+     "net": 29
+    },
+    {
+     "gw": 12,
+     "points": 37,
+     "hits": 0,
+     "net": 37
+    }
+   ]
+  },
+  {
+   "id": 5824053,
+   "name": "Harry James",
+   "fpl_name": "Harry James",
+   "entry_name": "Fornaldinho",
+   "team": "A",
+   "rank": 1,
+   "gw_net": 51,
+   "season_net": 779,
+   "hits": 0,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 70,
+     "hits": 0,
+     "net": 70
+    },
+    {
+     "gw": 2,
+     "points": 104,
+     "hits": 0,
+     "net": 104
+    },
+    {
+     "gw": 3,
+     "points": 42,
+     "hits": 0,
+     "net": 42
+    },
+    {
+     "gw": 4,
+     "points": 97,
+     "hits": 0,
+     "net": 97
+    },
+    {
+     "gw": 5,
+     "points": 51,
+     "hits": 0,
+     "net": 51
+    },
+    {
+     "gw": 6,
+     "points": 66,
+     "hits": 0,
+     "net": 66
+    },
+    {
+     "gw": 7,
+     "points": 84,
+     "hits": 0,
+     "net": 84
+    },
+    {
+     "gw": 8,
+     "points": 47,
+     "hits": 0,
+     "net": 47
+    },
+    {
+     "gw": 9,
+     "points": 66,
+     "hits": 0,
+     "net": 66
+    },
+    {
+     "gw": 10,
+     "points": 56,
+     "hits": 0,
+     "net": 56
+    },
+    {
+     "gw": 11,
+     "points": 45,
+     "hits": 0,
+     "net": 45
+    },
+    {
+     "gw": 12,
+     "points": 51,
+     "hits": 0,
+     "net": 51
+    }
+   ]
+  },
+  {
+   "id": 408318,
+   "name": "Ryan Skingle",
+   "fpl_name": "Ryan Skingle",
+   "entry_name": "Not Too Xabi",
+   "team": "A",
+   "rank": 4,
+   "gw_net": 54,
+   "season_net": 756,
+   "hits": 8,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 71,
+     "hits": 0,
+     "net": 71
+    },
+    {
+     "gw": 2,
+     "points": 102,
+     "hits": 0,
+     "net": 102
+    },
+    {
+     "gw": 3,
+     "points": 49,
+     "hits": 4,
+     "net": 45
+    },
+    {
+     "gw": 4,
+     "points": 84,
+     "hits": 0,
+     "net": 84
+    },
+    {
+     "gw": 5,
+     "points": 58,
+     "hits": 0,
+     "net": 58
+    },
+    {
+     "gw": 6,
+     "points": 62,
+     "hits": 0,
+     "net": 62
+    },
+    {
+     "gw": 7,
+     "points": 68,
+     "hits": 0,
+     "net": 68
+    },
+    {
+     "gw": 8,
+     "points": 61,
+     "hits": 0,
+     "net": 61
+    },
+    {
+     "gw": 9,
+     "points": 45,
+     "hits": 0,
+     "net": 45
+    },
+    {
+     "gw": 10,
+     "points": 71,
+     "hits": 0,
+     "net": 71
+    },
+    {
+     "gw": 11,
+     "points": 39,
+     "hits": 4,
+     "net": 35
+    },
+    {
+     "gw": 12,
+     "points": 54,
+     "hits": 0,
+     "net": 54
+    }
+   ]
+  },
+  {
+   "id": 1682680,
+   "name": "Adam Knauer",
+   "fpl_name": "Adam Knauer",
+   "entry_name": "Hard Hat-trick",
+   "team": "A",
+   "rank": 10,
+   "gw_net": 49,
+   "season_net": 708,
+   "hits": 0,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 39,
+     "hits": 0,
+     "net": 39
+    },
+    {
+     "gw": 2,
+     "points": 102,
+     "hits": 0,
+     "net": 102
+    },
+    {
+     "gw": 3,
+     "points": 58,
+     "hits": 0,
+     "net": 58
+    },
+    {
+     "gw": 4,
+     "points": 75,
+     "hits": 0,
+     "net": 75
+    },
+    {
+     "gw": 5,
+     "points": 42,
+     "hits": 0,
+     "net": 42
+    },
+    {
+     "gw": 6,
+     "points": 67,
+     "hits": 0,
+     "net": 67
+    },
+    {
+     "gw": 7,
+     "points": 67,
+     "hits": 0,
+     "net": 67
+    },
+    {
+     "gw": 8,
+     "points": 61,
+     "hits": 0,
+     "net": 61
+    },
+    {
+     "gw": 9,
+     "points": 49,
+     "hits": 0,
+     "net": 49
+    },
+    {
+     "gw": 10,
+     "points": 61,
+     "hits": 0,
+     "net": 61
+    },
+    {
+     "gw": 11,
+     "points": 38,
+     "hits": 0,
+     "net": 38
+    },
+    {
+     "gw": 12,
+     "points": 49,
+     "hits": 0,
+     "net": 49
+    }
+   ]
+  },
+  {
+   "id": 6025190,
+   "name": "James Ward",
+   "fpl_name": "James Ward",
+   "entry_name": "When's the deadline?",
+   "team": "A",
+   "rank": 7,
+   "gw_net": 51,
+   "season_net": 735,
+   "hits": 4,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 58,
+     "hits": 0,
+     "net": 58
+    },
+    {
+     "gw": 2,
+     "points": 97,
+     "hits": 0,
+     "net": 97
+    },
+    {
+     "gw": 3,
+     "points": 54,
+     "hits": 0,
+     "net": 54
+    },
+    {
+     "gw": 4,
+     "points": 80,
+     "hits": 0,
+     "net": 80
+    },
+    {
+     "gw": 5,
+     "points": 46,
+     "hits": 0,
+     "net": 46
+    },
+    {
+     "gw": 6,
+     "points": 67,
+     "hits": 0,
+     "net": 67
+    },
+    {
+     "gw": 7,
+     "points": 74,
+     "hits": 4,
+     "net": 70
+    },
+    {
+     "gw": 8,
+     "points": 48,
+     "hits": 0,
+     "net": 48
+    },
+    {
+     "gw": 9,
+     "points": 50,
+     "hits": 0,
+     "net": 50
+    },
+    {
+     "gw": 10,
+     "points": 71,
+     "hits": 0,
+     "net": 71
+    },
+    {
+     "gw": 11,
+     "points": 43,
+     "hits": 0,
+     "net": 43
+    },
+    {
+     "gw": 12,
+     "points": 51,
+     "hits": 0,
+     "net": 51
+    }
+   ]
+  },
+  {
+   "id": 1927158,
+   "name": "Sam Ovens",
+   "fpl_name": "Sam Ovens",
+   "entry_name": "The Differential",
+   "team": "B",
+   "rank": 3,
+   "gw_net": 66,
+   "season_net": 762,
+   "hits": 0,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 48,
+     "hits": 0,
+     "net": 48
+    },
+    {
+     "gw": 2,
+     "points": 107,
+     "hits": 0,
+     "net": 107
+    },
+    {
+     "gw": 3,
+     "points": 50,
+     "hits": 0,
+     "net": 50
+    },
+    {
+     "gw": 4,
+     "points": 94,
+     "hits": 0,
+     "net": 94
+    },
+    {
+     "gw": 5,
+     "points": 43,
+     "hits": 0,
+     "net": 43
+    },
+    {
+     "gw": 6,
+     "points": 60,
+     "hits": 0,
+     "net": 60
+    },
+    {
+     "gw": 7,
+     "points": 79,
+     "hits": 0,
+     "net": 79
+    },
+    {
+     "gw": 8,
+     "points": 58,
+     "hits": 0,
+     "net": 58
+    },
+    {
+     "gw": 9,
+     "points": 65,
+     "hits": 0,
+     "net": 65
+    },
+    {
+     "gw": 10,
+     "points": 55,
+     "hits": 0,
+     "net": 55
+    },
+    {
+     "gw": 11,
+     "points": 37,
+     "hits": 0,
+     "net": 37
+    },
+    {
+     "gw": 12,
+     "points": 66,
+     "hits": 0,
+     "net": 66
+    }
+   ]
+  },
+  {
+   "id": 5623761,
+   "name": "James Harvey",
+   "fpl_name": "James Harvey",
+   "entry_name": "Ha! Guéhi!",
+   "team": "B",
+   "rank": 5,
+   "gw_net": 50,
+   "season_net": 755,
+   "hits": 0,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 53,
+     "hits": 0,
+     "net": 53
+    },
+    {
+     "gw": 2,
+     "points": 84,
+     "hits": 0,
+     "net": 84
+    },
+    {
+     "gw": 3,
+     "points": 75,
+     "hits": 0,
+     "net": 75
+    },
+    {
+     "gw": 4,
+     "points": 76,
+     "hits": 0,
+     "net": 76
+    },
+    {
+     "gw": 5,
+     "points": 30,
+     "hits": 0,
+     "net": 30
+    },
+    {
+     "gw": 6,
+     "points": 89,
+     "hits": 0,
+     "net": 89
+    },
+    {
+     "gw": 7,
+     "points": 83,
+     "hits": 0,
+     "net": 83
+    },
+    {
+     "gw": 8,
+     "points": 61,
+     "hits": 0,
+     "net": 61
+    },
+    {
+     "gw": 9,
+     "points": 52,
+     "hits": 0,
+     "net": 52
+    },
+    {
+     "gw": 10,
+     "points": 57,
+     "hits": 0,
+     "net": 57
+    },
+    {
+     "gw": 11,
+     "points": 45,
+     "hits": 0,
+     "net": 45
+    },
+    {
+     "gw": 12,
+     "points": 50,
+     "hits": 0,
+     "net": 50
+    }
+   ]
+  },
+  {
+   "id": 2746708,
+   "name": "Bradley Padget",
+   "fpl_name": "Bradley Padget",
+   "entry_name": "Red Djed Redemption",
+   "team": "B",
+   "rank": 6,
+   "gw_net": 60,
+   "season_net": 752,
+   "hits": 4,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 52,
+     "hits": 0,
+     "net": 52
+    },
+    {
+     "gw": 2,
+     "points": 108,
+     "hits": 0,
+     "net": 108
+    },
+    {
+     "gw": 3,
+     "points": 57,
+     "hits": 0,
+     "net": 57
+    },
+    {
+     "gw": 4,
+     "points": 66,
+     "hits": 0,
+     "net": 66
+    },
+    {
+     "gw": 5,
+     "points": 34,
+     "hits": 0,
+     "net": 34
+    },
+    {
+     "gw": 6,
+     "points": 75,
+     "hits": 0,
+     "net": 75
+    },
+    {
+     "gw": 7,
+     "points": 89,
+     "hits": 4,
+     "net": 85
+    },
+    {
+     "gw": 8,
+     "points": 49,
+     "hits": 0,
+     "net": 49
+    },
+    {
+     "gw": 9,
+     "points": 70,
+     "hits": 0,
+     "net": 70
+    },
+    {
+     "gw": 10,
+     "points": 60,
+     "hits": 0,
+     "net": 60
+    },
+    {
+     "gw": 11,
+     "points": 36,
+     "hits": 0,
+     "net": 36
+    },
+    {
+     "gw": 12,
+     "points": 60,
+     "hits": 0,
+     "net": 60
+    }
+   ]
+  },
+  {
+   "id": 2401215,
+   "name": "Jack Sutton",
+   "fpl_name": "Jack Sutton",
+   "entry_name": "TwitterGameNow",
+   "team": "B",
+   "rank": 8,
+   "gw_net": 66,
+   "season_net": 732,
+   "hits": 0,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 51,
+     "hits": 0,
+     "net": 51
+    },
+    {
+     "gw": 2,
+     "points": 107,
+     "hits": 0,
+     "net": 107
+    },
+    {
+     "gw": 3,
+     "points": 50,
+     "hits": 0,
+     "net": 50
+    },
+    {
+     "gw": 4,
+     "points": 77,
+     "hits": 0,
+     "net": 77
+    },
+    {
+     "gw": 5,
+     "points": 42,
+     "hits": 0,
+     "net": 42
+    },
+    {
+     "gw": 6,
+     "points": 64,
+     "hits": 0,
+     "net": 64
+    },
+    {
+     "gw": 7,
+     "points": 67,
+     "hits": 0,
+     "net": 67
+    },
+    {
+     "gw": 8,
+     "points": 42,
+     "hits": 0,
+     "net": 42
+    },
+    {
+     "gw": 9,
+     "points": 62,
+     "hits": 0,
+     "net": 62
+    },
+    {
+     "gw": 10,
+     "points": 69,
+     "hits": 0,
+     "net": 69
+    },
+    {
+     "gw": 11,
+     "points": 35,
+     "hits": 0,
+     "net": 35
+    },
+    {
+     "gw": 12,
+     "points": 66,
+     "hits": 0,
+     "net": 66
+    }
+   ]
+  },
+  {
+   "id": 6587060,
+   "name": "John Brassel",
+   "fpl_name": "John Brassel",
+   "entry_name": "John's Team",
+   "team": "B",
+   "rank": 9,
+   "gw_net": 49,
+   "season_net": 724,
+   "hits": 0,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 55,
+     "hits": 0,
+     "net": 55
+    },
+    {
+     "gw": 2,
+     "points": 98,
+     "hits": 0,
+     "net": 98
+    },
+    {
+     "gw": 3,
+     "points": 62,
+     "hits": 0,
+     "net": 62
+    },
+    {
+     "gw": 4,
+     "points": 62,
+     "hits": 0,
+     "net": 62
+    },
+    {
+     "gw": 5,
+     "points": 56,
+     "hits": 0,
+     "net": 56
+    },
+    {
+     "gw": 6,
+     "points": 67,
+     "hits": 0,
+     "net": 67
+    },
+    {
+     "gw": 7,
+     "points": 75,
+     "hits": 0,
+     "net": 75
+    },
+    {
+     "gw": 8,
+     "points": 62,
+     "hits": 0,
+     "net": 62
+    },
+    {
+     "gw": 9,
+     "points": 54,
+     "hits": 0,
+     "net": 54
+    },
+    {
+     "gw": 10,
+     "points": 55,
+     "hits": 0,
+     "net": 55
+    },
+    {
+     "gw": 11,
+     "points": 29,
+     "hits": 0,
+     "net": 29
+    },
+    {
+     "gw": 12,
+     "points": 49,
+     "hits": 0,
+     "net": 49
+    }
+   ]
+  },
+  {
+   "id": 4891707,
+   "name": "Harry Davies",
+   "fpl_name": "Harry Davies",
+   "entry_name": "Quantum of Tzolis",
+   "team": "B",
+   "rank": 12,
+   "gw_net": 43,
+   "season_net": 676,
+   "hits": 0,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 61,
+     "hits": 0,
+     "net": 61
+    },
+    {
+     "gw": 2,
+     "points": 80,
+     "hits": 0,
+     "net": 80
+    },
+    {
+     "gw": 3,
+     "points": 48,
+     "hits": 0,
+     "net": 48
+    },
+    {
+     "gw": 4,
+     "points": 67,
+     "hits": 0,
+     "net": 67
+    },
+    {
+     "gw": 5,
+     "points": 39,
+     "hits": 0,
+     "net": 39
+    },
+    {
+     "gw": 6,
+     "points": 62,
+     "hits": 0,
+     "net": 62
+    },
+    {
+     "gw": 7,
+     "points": 84,
+     "hits": 0,
+     "net": 84
+    },
+    {
+     "gw": 8,
+     "points": 40,
+     "hits": 0,
+     "net": 40
+    },
+    {
+     "gw": 9,
+     "points": 61,
+     "hits": 0,
+     "net": 61
+    },
+    {
+     "gw": 10,
+     "points": 57,
+     "hits": 0,
+     "net": 57
+    },
+    {
+     "gw": 11,
+     "points": 34,
+     "hits": 0,
+     "net": 34
+    },
+    {
+     "gw": 12,
+     "points": 43,
+     "hits": 0,
+     "net": 43
+    }
+   ]
+  },
+  {
+   "id": 734772,
+   "name": "Mr J Emerton",
+   "fpl_name": "Mr J Emerton",
+   "entry_name": "Levels Redux",
+   "team": "B",
+   "rank": 13,
+   "gw_net": 56,
+   "season_net": 671,
+   "hits": 0,
+   "fines_total": 30,
+   "fines_paid": 0,
+   "fines_outstanding": 30,
+   "history": [
+    {
+     "gw": 1,
+     "points": 50,
+     "hits": 0,
+     "net": 50
+    },
+    {
+     "gw": 2,
+     "points": 78,
+     "hits": 0,
+     "net": 78
+    },
+    {
+     "gw": 3,
+     "points": 76,
+     "hits": 0,
+     "net": 76
+    },
+    {
+     "gw": 4,
+     "points": 67,
+     "hits": 0,
+     "net": 67
+    },
+    {
+     "gw": 5,
+     "points": 45,
+     "hits": 0,
+     "net": 45
+    },
+    {
+     "gw": 6,
+     "points": 55,
+     "hits": 0,
+     "net": 55
+    },
+    {
+     "gw": 7,
+     "points": 58,
+     "hits": 0,
+     "net": 58
+    },
+    {
+     "gw": 8,
+     "points": 53,
+     "hits": 0,
+     "net": 53
+    },
+    {
+     "gw": 9,
+     "points": 52,
+     "hits": 0,
+     "net": 52
+    },
+    {
+     "gw": 10,
+     "points": 41,
+     "hits": 0,
+     "net": 41
+    },
+    {
+     "gw": 11,
+     "points": 40,
+     "hits": 0,
+     "net": 40
+    },
+    {
+     "gw": 12,
+     "points": 56,
+     "hits": 0,
+     "net": 56
+    }
+   ]
+  }
+ ]
+}

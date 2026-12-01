@@ -1,0 +1,89 @@
+name: Update FPL data
+
+on:
+  schedule:
+    # Every 30 minutes. Minutes 7 and 37 dodge the busy top/half of the hour,
+    # when GitHub often delays scheduled runs.
+    - cron: "7,37 * * * *"
+  workflow_dispatch: # the "Run workflow" button
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fpl-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Fetch FPL data and rebuild data.json
+        # Standard-library Python only. If any FPL request fails the script
+        # leaves data.json untouched (and prints a warning).
+        run: python3 scripts/update_data.py
+
+      - name: Commit data.json if it changed
+        id: commit
+        run: |
+          if git diff --quiet -- data.json index.html teams.json; then
+            echo "Data unchanged, nothing to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json index.html teams.json
+          git commit -m "Update FPL data ($(date -u '+%Y-%m-%d %H:%M') UTC)"
+          pushed=false
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              pushed=true
+              break
+            fi
+            sleep 5
+          done
+          if [ "$pushed" != true ]; then
+            echo "::error::Could not push the updated data.json"
+            exit 1
+          fi
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    # Publish to GitHub Pages when the data changed, and on every manual run
+    # or push (so edits to the page or teams.json go live straight away).
+    needs: update
+    if: needs.update.outputs.changed == 'true' || github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # include the data commit made by the update job
+
+      - name: Collect site files
+        run: |
+          mkdir _site
+          cp index.html data.json og-image.png icon.png _site/
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
