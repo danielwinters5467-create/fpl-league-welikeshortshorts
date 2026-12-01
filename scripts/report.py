@@ -1,0 +1,491 @@
+"""Gameweek reports: facts -> write-up (Claude, or a free template) -> page + notification.
+
+A report is written once per gameweek, at 09:15 UK time on the day after the
+gameweek's last match, or as soon as FPL locks the points if that's later.
+It is saved as reports/gwN.json and reports/gwN.html (its own link, with a
+WhatsApp preview), and a phone notification is sent through ntfy with a
+one-tap "send to WhatsApp" link.
+
+Cost control: at most one Claude call per run, one report per gameweek, and a
+hard cap on output length. If the call fails for any reason (no key, no credit,
+API error) the free template version is used instead.
+"""
+
+from __future__ import annotations
+
+import html
+import json
+import os
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from stats import captain_week, maverick_week, players, transfer_week
+
+ROOT = Path(__file__).resolve().parent.parent
+REPORTS_DIR = ROOT / "reports"
+UK = ZoneInfo("Europe/London")
+
+MODEL = "claude-opus-5-5"
+MAX_TOKENS = 8000          # hard cap on each report's output (incl. thinking)
+REPORT_TIME = (9, 15)      # 09:15 UK on the day after the last match
+CHIPS = {"bboost": "Bench Boost", "3xc": "Triple Captain", "freehit": "Free Hit",
+         "wildcard": "Wildcard", "manager": "Assistant Manager"}
+
+
+class ReportError(Exception):
+    """The AI write-up couldn't be produced; the template is used instead."""
+
+
+# --------------------------------------------------------------------------
+# When
+# --------------------------------------------------------------------------
+
+def due_at(cache):
+    """09:15 UK on the day after the gameweek's last kick-off, as UTC."""
+    lk = cache.get("last_kickoff")
+    if not lk:
+        return datetime.now(timezone.utc)
+    day = datetime.fromisoformat(lk.replace("Z", "+00:00")).astimezone(UK).date() + timedelta(days=1)
+    return datetime(day.year, day.month, day.day, *REPORT_TIME, tzinfo=UK).astimezone(timezone.utc)
+
+
+def path(gw: int, ext: str) -> Path:
+    return REPORTS_DIR / f"gw{gw}.{ext}"
+
+
+def index():
+    """[{gw, headline, teaser, source}] newest first, for data.json."""
+    out = []
+    if REPORTS_DIR.exists():
+        for p in REPORTS_DIR.glob("gw*.json"):
+            r = json.loads(p.read_text(encoding="utf-8"))
+            first = (r.get("sections") or [{}])[0].get("text", "")
+            out.append({"gw": r["gw"], "headline": r["headline"], "source": r.get("source"),
+                        "teaser": first[:240].rsplit(" ", 1)[0] + ("…" if len(first) > 240 else "")})
+    return sorted(out, key=lambda r: -r["gw"])
+
+
+# --------------------------------------------------------------------------
+# Facts
+# --------------------------------------------------------------------------
+
+def build_facts(data, finals, bootstrap, gw):
+    pl = players(bootstrap)
+    nm = lambda el: pl.get(el, {}).get("name", f"#{el}") if el else None
+    cache = finals[gw]
+    teams = data["teams"]
+    tname = {k: teams[k]["name"] for k in ("A", "B")}
+    r = next(x for x in data["results"] if x["gw"] == gw)
+    ev = next((e for e in bootstrap["events"] if int(e["id"]) == gw), {})
+
+    rows = []
+    season_to_date = {}
+    for m in data["managers"]:
+        h = next((x for x in m["history"] if x["gw"] == gw), None)
+        season_to_date[m["id"]] = sum(x["net"] for x in m["history"] if x["gw"] <= gw)
+        if not h:
+            continue
+        row = {"name": m["name"], "team": tname[m["team"]], "points": h["points"],
+               "hit": h["hits"], "net": h["net"]}
+        t = cache["managers"].get(str(m["id"]))
+        if t:
+            c = captain_week(t, cache)
+            row["captain"] = {
+                "player": nm(c["el"]) or "nobody (captain and vice both missed out)",
+                "points_with_multiplier": c["total"], "base_points": c["base"],
+                "multiplier": c["mult"], "blanked": c["base"] <= 2,
+                "points_missed_vs_best_captain_option": c["missed"],
+            }
+            row["bench_points"] = t.get("bench", 0)
+            if t.get("chip"):
+                row["chip"] = CHIPS.get(t["chip"], t["chip"])
+            moves = transfer_week(t, cache)
+            if moves:
+                row["transfers"] = [{"in": nm(i), "in_points": ip, "out": nm(o), "out_points": op}
+                                    for i, ip, o, op in moves]
+                row["transfer_gain_after_hit"] = sum(ip - op for _, ip, _, op in moves) - h["hits"]
+            mav = maverick_week(t, cache)
+            if mav:
+                row["maverick_picks_under_10pct_owned"] = [
+                    {"player": nm(el), "points": p, "owned_pct": own} for el, p, own in mav]
+        rows.append(row)
+    rows.sort(key=lambda x: -x["net"])
+    for i, row in enumerate(rows, 1):
+        row["rank_this_gw"] = i
+
+    by_id = {m["id"]: m for m in data["managers"]}
+    pairs = []
+    for p in (data.get("h2h") or {}).get("pairs", []):
+        a, b = by_id.get(p["a"]), by_id.get(p["b"])
+        if not a or not b:
+            continue
+        ga = next((x["net"] for x in a["history"] if x["gw"] == gw), 0)
+        gb = next((x["net"] for x in b["history"] if x["gw"] == gw), 0)
+        sa, sb = season_to_date[a["id"]], season_to_date[b["id"]]
+        drinking = ([a["name"], b["name"]] if sa == sb else [b["name"] if sa > sb else a["name"]])
+        pairs.append({"pair": f"{a['name']} v {b['name']}", "this_gw": {a["name"]: ga, b["name"]: gb},
+                      "season_so_far": {a["name"]: sa, b["name"]: sb},
+                      "currently_doing_the_tequila": drinking})
+
+    size = {k: len(teams[k]["manager_ids"]) for k in ("A", "B")}
+    final_upto = [x for x in data["results"] if x["gw"] <= gw and x["status"] != "live"]
+    return {
+        "league": data["meta"]["league_name"],
+        "gameweek": gw,
+        "fpl_average_score_this_gw": ev.get("average_entry_score"),
+        "teams": {tname[k]: {"score": r["scores"][k],
+                             "managers": [by_id[i]["name"] for i in teams[k]["manager_ids"]]}
+                  for k in ("A", "B")},
+        "result": {
+            "winner": "tie" if r["winner"] == "tie" else tname[r["winner"]],
+            "margin": r["margin"],
+            "losing_team": tname[r["loser"]] if r["loser"] else None,
+            "fine_per_losing_player": r["fine"],
+            "total_fines_this_gw": r["fine"] * size[r["loser"]] if r["loser"] else 0,
+            "note": r["note"] or None,
+        },
+        "weekly_record_so_far": {
+            tname["A"]: sum(1 for x in final_upto if x["winner"] == "A"),
+            tname["B"]: sum(1 for x in final_upto if x["winner"] == "B"),
+            "ties": sum(1 for x in final_upto if x["winner"] == "tie"),
+        },
+        "season_totals_so_far": {tname[k]: r["cumulative"][k] for k in ("A", "B")},
+        "season_fine_per_player_for_lower_total": data["meta"].get("season_fine_per_player"),
+        "managers_best_to_worst": rows,
+        "tequila_head_to_heads": pairs,
+    }
+
+
+# --------------------------------------------------------------------------
+# Writing
+# --------------------------------------------------------------------------
+
+SCHEMA = {
+    "type": "object",
+    "properties": {
+        "headline": {"type": "string"},
+        "whatsapp": {"type": "string"},
+        "sections": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {"title": {"type": "string"}, "text": {"type": "string"}},
+                "required": ["title", "text"],
+                "additionalProperties": False,
+            },
+        },
+    },
+    "required": ["headline", "whatsapp", "sections"],
+    "additionalProperties": False,
+}
+
+
+def system_prompt(facts):
+    teams = list(facts["teams"])
+    return f"""You write the weekly gameweek report for 14 friends in a Fantasy Premier League \
+mini-league called "{facts['league']}". They're split into two teams of seven, {teams[0]} and \
+{teams[1]}, who battle every gameweek: the team with the higher combined score (points net of \
+transfer hits) wins, and every player on the losing team pays a fine (a tie rolls the fine over to \
+the next week). There's also a season-long race on total points, where the lower team pays \
+£{facts['season_fine_per_player_for_lower_total']} a head at the end, and seven season-long \
+individual head-to-heads where whoever is behind at the end does a shot of tequila.
+
+Tone: cheeky British pundit banter. Roast bad FPL decisions (captain blanks, hits that backfired, \
+big points left on the bench, transfers that went the wrong way) and give credit for good ones. \
+Keep it good-natured: only joke about FPL decisions and results, never about anyone's appearance, \
+job, relationships or anything personal. Mild language only.
+
+Accuracy matters more than jokes. Use only the facts provided: don't invent scores, players, \
+matches, events or history, and use people's names exactly as given. Points are net of transfer \
+hits unless a fact says otherwise.
+
+Return:
+- headline: one punchy line under 90 characters.
+- whatsapp: the message to post in the group chat, under 900 characters, using WhatsApp formatting \
+(*bold*, _italics_) and a few emojis at most. Cover the result and who pays, the star and the flop, \
+and one standout captain or transfer moment. Don't include a link; one is added automatically.
+- sections: 4 to 6 sections for the full report page, each with a short title and one to three \
+short paragraphs of plain text (no markdown; separate paragraphs with a blank line). Cover the \
+result and fines, star man and wooden spoon, captaincy, transfers and hits, the tequila \
+head-to-heads, and the season race."""
+
+
+def ai_write(facts):
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        raise ReportError("no ANTHROPIC_API_KEY secret set")
+    try:
+        import anthropic
+    except ImportError as exc:
+        raise ReportError("the anthropic package isn't installed") from exc
+
+    client = anthropic.Anthropic(max_retries=2, timeout=300)
+    try:
+        response = client.beta.messages.create(
+            model=MODEL,
+            max_tokens=MAX_TOKENS,
+            betas=["server-side-fallback-2026-07-01"],
+            fallbacks="default",
+            output_config={"effort": "medium",
+                           "format": {"type": "json_schema", "schema": SCHEMA}},
+            system=system_prompt(facts),
+            messages=[{"role": "user", "content":
+                       "This gameweek's facts as JSON:\n" + json.dumps(facts, ensure_ascii=False)}],
+        )
+    except anthropic.AuthenticationError as exc:
+        raise ReportError("the API key was rejected") from exc
+    except anthropic.PermissionDeniedError as exc:
+        raise ReportError("the API key isn't allowed to call Claude") from exc
+    except anthropic.RateLimitError as exc:
+        raise ReportError("rate limited by the API") from exc
+    except anthropic.BadRequestError as exc:
+        raise ReportError(f"request refused: {exc.message} (out of credit?)") from exc
+    except anthropic.APIStatusError as exc:
+        raise ReportError(f"API error {exc.status_code}") from exc
+    except anthropic.APIConnectionError as exc:
+        raise ReportError("couldn't reach the API") from exc
+
+    if response.stop_reason in ("refusal", "max_tokens"):
+        raise ReportError(f"the write-up stopped early ({response.stop_reason})")
+    text = next((b.text for b in response.content if b.type == "text"), "")
+    try:
+        out = json.loads(text)
+    except ValueError as exc:
+        raise ReportError("the write-up wasn't valid JSON") from exc
+    if not out.get("headline") or not out.get("whatsapp") or not out.get("sections"):
+        raise ReportError("the write-up was missing parts")
+    usage = response.usage
+    print(f"Report written by {response.model}: {usage.input_tokens} in / "
+          f"{usage.output_tokens} out tokens (request {response._request_id})")
+    return {"headline": out["headline"].strip()[:140],
+            "whatsapp": out["whatsapp"].strip()[:1500],
+            "sections": [{"title": s["title"].strip(), "text": s["text"].strip()}
+                         for s in out["sections"][:8]],
+            "model": response.model}
+
+
+def template_write(f):
+    """Free, deterministic write-up from the same facts."""
+    gw, res = f["gameweek"], f["result"]
+    teams = f["teams"]
+    names = list(teams)
+    ms = f["managers_best_to_worst"]
+    top, bottom = ms[0], ms[-1]
+    score = f"{teams[names[0]]['score']}–{teams[names[1]]['score']}"
+    if res["winner"] == "tie":
+        headline = f"GW{gw}: all square at {score}, the fine rolls over"
+        result = f"Honours even at {score}, so nobody pays this week and the fine rolls over."
+    else:
+        headline = f"GW{gw}: {res['winner']} win by {res['margin']}, {res['losing_team']} pay £{res['fine_per_losing_player']:g} each"
+        result = (f"{res['winner']} win {score} by {res['margin']} points. Everyone on "
+                  f"{res['losing_team']} owes £{res['fine_per_losing_player']:g} "
+                  f"(£{res['total_fines_this_gw']:g} in total).")
+    if res.get("note"):
+        result += f" {res['note']}."
+
+    caps = [m for m in ms if m.get("captain")]
+    best_cap = max(caps, key=lambda m: m["captain"]["points_with_multiplier"], default=None)
+    blanks = [m for m in caps if m["captain"]["blanked"]]
+    moved = [m for m in ms if m.get("transfers")]
+    best_tr = max(moved, key=lambda m: m["transfer_gain_after_hit"], default=None)
+    worst_tr = min(moved, key=lambda m: m["transfer_gain_after_hit"], default=None)
+    bench = max(ms, key=lambda m: m.get("bench_points", 0))
+
+    def moves(m):
+        return ", ".join(f"{t['in']} ({t['in_points']}) for {t['out']} ({t['out_points']})"
+                         for t in m["transfers"])
+
+    cap_text = (f"Best armband: {best_cap['name']} with {best_cap['captain']['player']} for "
+                f"{best_cap['captain']['points_with_multiplier']} points." if best_cap else "")
+    if blanks:
+        cap_text += " Captain blanks for " + ", ".join(
+            f"{m['name']} ({m['captain']['player']}, {m['captain']['base_points']})" for m in blanks) + "."
+    tr_text = []
+    if best_tr:
+        tr_text.append(f"Best business: {best_tr['name']}, {moves(best_tr)}, net "
+                       f"{best_tr['transfer_gain_after_hit']:+d}.")
+    if worst_tr and worst_tr is not best_tr and worst_tr["transfer_gain_after_hit"] < 0:
+        tr_text.append(f"Worst: {worst_tr['name']}, {moves(worst_tr)}, net "
+                       f"{worst_tr['transfer_gain_after_hit']:+d}.")
+    hits = [m for m in ms if m["hit"]]
+    if hits:
+        tr_text.append("Hits taken: " + ", ".join(f"{m['name']} (−{m['hit']})" for m in hits) + ".")
+
+    tq = [f"{p['pair']}: {' and '.join(p['currently_doing_the_tequila'])} on the tequila"
+          for p in f["tequila_head_to_heads"]]
+    season = f["season_totals_so_far"]
+    s_names = list(season)
+    lead = max(season, key=season.get)
+    season_text = (f"Season totals: {s_names[0]} {season[s_names[0]]:,} v {season[s_names[1]]:,} "
+                   f"{s_names[1]}. " + ("Dead level." if season[s_names[0]] == season[s_names[1]] else
+                                        f"{lead} lead by {abs(season[s_names[0]] - season[s_names[1]])}."))
+
+    sections = [
+        {"title": "Result", "text": result},
+        {"title": "Star man and wooden spoon",
+         "text": f"Top scorer: {top['name']} with {top['net']}. Bottom: {bottom['name']} with "
+                 f"{bottom['net']}." + (f" Most left on the bench: {bench['name']} "
+                                        f"({bench['bench_points']})." if bench.get("bench_points") else "")},
+    ]
+    if cap_text:
+        sections.append({"title": "Captaincy", "text": cap_text})
+    if tr_text:
+        sections.append({"title": "Transfers and hits", "text": " ".join(tr_text)})
+    if tq:
+        sections.append({"title": "Tequila watch", "text": "\n\n".join(tq)})
+    sections.append({"title": "Season race", "text": season_text})
+
+    wa = [f"*GW{gw} report* ⚽", result,
+          f"🌟 *Star:* {top['name']} ({top['net']}) · 🥄 *Spoon:* {bottom['name']} ({bottom['net']})"]
+    if best_cap:
+        wa.append(f"©️ {cap_text.split('.')[0]}.")
+    if worst_tr and worst_tr["transfer_gain_after_hit"] < 0:
+        wa.append(f"🔁 Transfer flop: {worst_tr['name']}, {moves(worst_tr)}.")
+    wa.append(f"📈 {season_text}")
+    return {"headline": headline, "whatsapp": "\n".join(wa), "sections": sections, "model": None}
+
+
+# --------------------------------------------------------------------------
+# Output
+# --------------------------------------------------------------------------
+
+def render_page(report, data, site):
+    e = html.escape
+    gw = report["gw"]
+    url = f"{site}reports/gw{gw}.html" if site else ""
+    image = f"{site}og-image.png" if site else "../og-image.png"
+    teams, r = data["teams"], next(x for x in data["results"] if x["gw"] == gw)
+    body = "".join(
+        f"<section><h2>{e(s['title'])}</h2>"
+        + "".join(f"<p>{e(p.strip())}</p>" for p in s["text"].split("\n\n") if p.strip())
+        + "</section>"
+        for s in report["sections"])
+    when = datetime.fromisoformat(report["generated_at"].replace("Z", "+00:00")).astimezone(UK)
+    credit = "Written by Claude" if report["source"] == "ai" else "Automatic summary"
+    title = f"GW{gw} report · FPL Team Battle"
+    return f"""<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{e(title)}</title>
+<meta name="description" content="{e(report['headline'])}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FPL Team Battle">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(report['headline'])}">
+{f'<meta property="og:url" content="{e(url)}">' if url else ''}
+<meta property="og:image" content="{e(image)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f2f3f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f13" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="../icon.png">
+<style>
+:root{{color-scheme:light;--bg:#f2f3f5;--card:#fff;--text:#16181c;--muted:#5c636e;--line:#e3e6ea;--a:#257de0;--b:#f47230;--a-soft:rgba(37,125,224,.12);--b-soft:rgba(244,114,48,.14)}}
+@media (prefers-color-scheme:dark){{:root{{color-scheme:dark;--bg:#0d0f13;--card:#171a20;--text:#eef0f3;--muted:#a3aab4;--line:#272c34;--a:#338ced;--b:#e76624;--a-soft:rgba(51,140,237,.18);--b-soft:rgba(231,102,36,.2)}}}}
+*{{box-sizing:border-box}}
+body{{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}}
+.wrap{{max-width:640px;margin:0 auto;padding:16px 16px 40px}}
+a{{color:inherit}}
+.back{{display:inline-block;font-size:14px;color:var(--muted);text-decoration:none;margin:4px 0 14px}}
+.card{{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 18px}}
+.eyebrow{{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.02em;text-transform:uppercase;margin:0 0 6px}}
+h1{{font-size:24px;line-height:1.25;margin:0 0 14px;letter-spacing:-.01em}}
+.score{{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}}
+.chip{{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;padding:4px 10px;border-radius:999px;font-variant-numeric:tabular-nums}}
+.chip i{{width:10px;height:10px;border-radius:3px;display:inline-block}}
+.chip.a{{background:var(--a-soft)}}.chip.a i{{background:var(--a)}}
+.chip.b{{background:var(--b-soft)}}.chip.b i{{background:var(--b)}}
+section{{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}}
+h2{{font-size:17px;margin:0 0 6px}}
+p{{margin:0 0 10px}}
+.foot{{font-size:13px;color:var(--muted);margin-top:16px;text-align:center}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../">← FPL Team Battle</a>
+<article class="card">
+<p class="eyebrow">Gameweek {gw} report</p>
+<h1>{e(report['headline'])}</h1>
+<div class="score"><span class="chip a"><i></i>{e(teams['A']['name'])} {r['scores']['A']}</span><span class="chip b"><i></i>{e(teams['B']['name'])} {r['scores']['B']}</span></div>
+{body}
+</article>
+<p class="foot">{credit} · {e(when.strftime('%a %-d %b %Y, %H:%M'))} UK time</p>
+</div>
+</body>
+</html>
+"""
+
+
+def notify(report, site, problem=None):
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topic:
+        print("No NTFY_TOPIC secret set; skipping the notification.")
+        return
+    gw = report["gw"]
+    page = f"{site}reports/gw{gw}.html" if site else ""
+    wa_text = report["whatsapp"] + (f"\n\nFull report: {page}" if page else "")
+    wa_link = "https://wa.me/?text=" + urllib.parse.quote(wa_text)
+    message = report["headline"]
+    if problem:
+        message += f"\n(Basic version: the AI write-up failed because {problem}.)"
+    payload = {
+        "topic": topic,
+        "title": f"GW{gw} report is ready",
+        "message": message,
+        "click": wa_link,
+        "tags": ["soccer"],
+        "actions": [{"action": "view", "label": "Send to WhatsApp", "url": wa_link}]
+                   + ([{"action": "view", "label": "Read report", "url": page}] if page else []),
+    }
+    req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(payload).encode("utf-8"),
+                                 headers={"Content-Type": "application/json"}, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            print(f"Notification sent (HTTP {resp.status}).")
+    except OSError as exc:
+        print(f"::warning::Couldn't send the notification: {exc}")
+
+
+def write(gw, content, source, data, site):
+    REPORTS_DIR.mkdir(exist_ok=True)
+    report = {"gw": gw, "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "source": source, **content}
+    path(gw, "json").write_text(json.dumps(report, indent=1, ensure_ascii=False) + "\n",
+                                encoding="utf-8")
+    path(gw, "html").write_text(render_page(report, data, site), encoding="utf-8")
+    return report
+
+
+def run(data, finals, bootstrap, config, site, force=False, now=None):
+    """Write the latest gameweek's report if it's due. Returns (report_due, written_gw)."""
+    now = now or datetime.now(timezone.utc)
+    start = int(config.get("reports_from_gw") or 1)
+    eligible = [g for g in finals if g >= start and any(r["gw"] == g for r in data["results"])]
+    if not eligible:
+        return None, None
+    latest = max(eligible)
+    if path(latest, "json").exists() and not force:
+        return None, None
+    due = due_at(finals[latest])
+    pending = {"gw": latest, "due_at": due.strftime("%Y-%m-%dT%H:%M:%SZ")}
+    if (now < due and not force) or os.environ.get("NO_REPORT"):
+        return pending, None
+
+    facts = build_facts(data, finals, bootstrap, latest)
+    problem = None
+    try:
+        content, source = ai_write(facts), "ai"
+    except ReportError as exc:
+        problem = str(exc)
+        print(f"::warning::AI report unavailable ({problem}); using the template version.")
+        content, source = template_write(facts), "template"
+    report = write(latest, content, source, data, site)
+    print(f"Wrote the GW{latest} report ({source}): {report['headline']}")
+    notify(report, site, problem)
+    return None, latest
