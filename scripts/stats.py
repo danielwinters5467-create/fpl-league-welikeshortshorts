@@ -70,7 +70,7 @@ def transfer_week(team, cache):
     return [(i, _pts(cache, i), o, _pts(cache, o)) for i, o in team.get("transfers", [])]
 
 
-def build_stats(data, finals, bootstrap, fixtures, risk_ctx):
+def build_stats(data, finals, bootstrap, fixtures, risk_ctx, captain_ctx=None):
     pl = players(bootstrap)
     name = lambda el: pl.get(el, {}).get("name", f"#{el}")
     gws = sorted(finals)
@@ -143,6 +143,63 @@ def build_stats(data, finals, bootstrap, fixtures, risk_ctx):
         "hits": hits,
         "mavericks": mavericks,
         "risk": build_risk(data, pl, fixtures, risk_ctx),
+        "gw_captains": build_gw_captains(data, pl, fixtures, captain_ctx),
+    }
+
+
+def _fixtures_for(pl, fixtures, gw):
+    """{club_id: [{opp, home, kickoff}]} for one gameweek."""
+    club_name = {info["club_id"]: info["club"] for info in pl.values()}
+    by_club = defaultdict(list)
+    for f in fixtures:
+        if f["event"] == gw:
+            by_club[f["h"]].append({"opp": club_name.get(f["a"], "?"), "home": True, "kickoff": f["kickoff"]})
+            by_club[f["a"]].append({"opp": club_name.get(f["h"], "?"), "home": False, "kickoff": f["kickoff"]})
+    return by_club
+
+
+def build_gw_captains(data, pl, fixtures, ctx):
+    """Every manager's captain choice for the current gameweek (or the last
+    one, before the next deadline), with the captain's points so far."""
+    if not ctx:
+        return None
+    pts = lambda el: int(ctx["pts"].get(el, 0))
+    name = lambda el: pl.get(el, {}).get("name", f"#{el}")
+    by_club = _fixtures_for(pl, fixtures, ctx["gw"])
+    names = {m["id"]: m["name"] for m in data["managers"]}
+    rows, players, totals = [], {}, {"A": 0, "B": 0}
+    for key in ("A", "B"):
+        for eid in data["teams"][key]["manager_ids"]:
+            team = ctx["teams"].get(str(eid))
+            if not team:
+                continue
+            cap = next((p for p in team["picks"] if p[3]), None)
+            if not cap:
+                continue
+            vice = next((p for p in team["picks"] if p[4]), None)
+            mult = 3 if team.get("chip") == "3xc" else 2
+            row = {"id": eid, "name": names.get(eid, "?"), "team": key,
+                   "captain": name(cap[0]), "vice": name(vice[0]) if vice else None,
+                   "triple": mult == 3, "pts": pts(cap[0]), "total": pts(cap[0]) * mult, "note": None}
+            if ctx["status"] == "final":
+                eff = effective_captain(team)
+                if eff is None:
+                    row.update(total=0, note="Captain and vice both missed out")
+                elif eff[0] != cap[0]:
+                    row.update(total=pts(eff[0]) * eff[2],
+                               note=f"Captain didn't play; {name(eff[0])} took the armband")
+            rows.append(row)
+            totals[key] += row["total"]
+            info = pl.get(cap[0], {"club": "", "club_id": 0})
+            pr = players.setdefault(cap[0], {
+                "name": name(cap[0]), "club": info["club"], "pts": pts(cap[0]), "A": 0, "B": 0,
+                "fixtures": [{"opp": f["opp"], "home": f["home"]}
+                             for f in sorted(by_club.get(info["club_id"], []), key=lambda f: f["kickoff"] or "")]})
+            pr[key] += 1
+    return {
+        "gw": ctx["gw"], "status": ctx["status"], "next_deadline": ctx.get("next_deadline"),
+        "rows": rows, "totals": totals,
+        "players": sorted(players.values(), key=lambda x: (-(x["A"] + x["B"]), x["name"])),
     }
 
 

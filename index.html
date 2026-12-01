@@ -411,6 +411,27 @@
     .risk-owners { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
     .risk-owners b { color: var(--text); font-weight: 600; }
     .stat-tbl td.col-name .nm .tag { margin-right: 5px; }
+    .gwc { padding: 0 16px 14px; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+    .gwc > h2 { font-size: 15px; font-weight: 700; padding-top: 16px; margin: 0 0 4px; display: flex; align-items: baseline; gap: 8px; }
+    .gwc > h2 .sub { font-weight: 500; color: var(--live); font-size: 12.5px; }
+    .gwc .lead { margin: 0 0 10px; font-size: 12.5px; color: var(--muted); }
+    .gwc-sum { list-style: none; margin: 0 0 12px; padding: 0; }
+    .gwc-sum li { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 13.5px; }
+    .gwc-sum .who { min-width: 0; }
+    .gwc-sum .fx { display: block; font-size: 12px; color: var(--muted); }
+    .gwc-cnt { display: flex; align-items: center; gap: 4px; flex: none; }
+    .gwc-cnt .chip { padding: 2px 7px; font-size: 12px; }
+    .gwc-cnt b { min-width: 42px; text-align: right; font-variant-numeric: tabular-nums; }
+    .gwc-teams { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .gwc-teams h3 { font-size: 13px; display: flex; align-items: center; gap: 6px; margin: 0 0 4px; min-width: 0; }
+    .gwc-teams h3 span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .gwc-teams h3 b { margin-left: auto; font-variant-numeric: tabular-nums; }
+    .gwc-teams ol { list-style: none; margin: 0; padding: 0; font-size: 12.5px; }
+    .gwc-teams li { padding: 5px 0; border-top: 1px solid var(--line); line-height: 1.35; }
+    .gwc-teams .mgr { display: flex; justify-content: space-between; gap: 6px; font-weight: 600; }
+    .gwc-teams .mgr span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .gwc-teams .cap { color: var(--muted); display: block; }
+    .gwc-teams .note { color: var(--muted); font-style: italic; display: block; }
 
     /* All-time */
     .at-detail td { background: var(--sunk); padding: 8px 12px 12px !important; white-space: normal; cursor: default; }
@@ -997,7 +1018,7 @@
     const signed = n => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n);
     const STAT = {
       captains: {
-        title: 'Captain points',
+        title: 'Season captain points',
         lead: s => `Points from the armband (captain ×2, triple captain ×3), ${span([s.gws[0], s.gws[s.gws.length - 1]])}. Blanks = captain on ${s.rules.captain_blank} points or fewer. Missed = points lost against the best captain choice in their own team.`,
         cols: [{ key: 'total', label: 'Pts' }, { key: 'avg', label: 'Avg', fmt: x => Number(x).toFixed(1) }, { key: 'blanks', label: 'Blanks' }, { key: 'missed', label: 'Missed' }],
         sub: r => r.best ? `Best: ${r.best.player} ${r.best.pts} (GW${r.best.gw})` : '',
@@ -1042,10 +1063,35 @@
           <td class="col-name"><span class="nm"><span class="tag ${tclass(r.team)}">${esc(team(r.team).short || r.team)}</span>${esc(r.name)}</span><span class="en">${esc(def.sub(r))}</span></td>
           ${def.cols.map((c, i) => `<td class="num${i === 0 ? ' strong' : ''}">${(c.fmt || (x => x))(r[c.key])}</td>`).join('')}
         </tr>`).join('');
-      el.innerHTML = `<h2>${def.title} <span class="sub">${span([S.gws[0], S.gws[S.gws.length - 1]])}</span></h2>
+      el.innerHTML = `${statsSub === 'captains' ? gwCaptainsHtml() : ''}<h2>${def.title} <span class="sub">${span([S.gws[0], S.gws[S.gws.length - 1]])}</span></h2>
         <p class="lead">${esc(def.lead(S))}</p>
         <div class="table-wrap"><table class="stat-tbl"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>
         <p class="tbl-foot">Tap a column to sort; tap a manager for their gameweeks.</p>`;
+    }
+
+    function gwCaptainsHtml() {
+      const C = S.gw_captains;
+      if (!C || !C.rows.length) return '';
+      const live = C.status === 'live';
+      const fx = p => p.fixtures.length ? ' · ' + p.fixtures.map(f => `${f.opp} (${f.home ? 'H' : 'A'})`).join(', ') : '';
+      const summary = C.players.map(p => `<li>
+          <span class="who"><b>${esc(p.name)}</b><span class="fx">${esc(p.club + fx(p))}</span></span>
+          <span class="gwc-cnt">${p.A ? `<span class="chip a" title="${esc(team('A').name)}"><i class="sw"></i><span>${p.A}</span></span>` : ''}${p.B ? `<span class="chip b" title="${esc(team('B').name)}"><i class="sw"></i><span>${p.B}</span></span>` : ''}<b>${p.pts} pts</b></span>
+        </li>`).join('');
+      const col = k => `<div><h3><i class="sw ${tclass(k)}"></i><span>${esc(team(k).name)}</span><b>${C.totals[k]}</b></h3><ol>${C.rows.filter(r => r.team === k).sort((a, b) => b.total - a.total).map(r => `<li>
+          <span class="mgr"><span>${esc(r.name)}</span><span>${r.total}</span></span>
+          <span class="cap">${esc(r.captain)} ${r.triple ? '(TC)' : '(C)'}${r.vice ? ` · VC ${esc(r.vice)}` : ''}</span>
+          ${r.note ? `<span class="note">${esc(r.note)}</span>` : ''}
+        </li>`).join('')}</ol></div>`;
+      const lead = live
+        ? `Everyone’s captain this gameweek, with points so far (refreshed every 30 minutes during matches). Team totals are captain points including the multiplier.`
+        : `Last gameweek’s captains. The GW${C.gw + 1} picks appear once the deadline passes${C.next_deadline ? ` (${uk(C.next_deadline)})` : ''}.`;
+      return `<div class="gwc">
+        <h2>GW${C.gw} captains${live ? ' <span class="sub">● live</span>' : ''}</h2>
+        <p class="lead">${lead}</p>
+        <ul class="gwc-sum">${summary}</ul>
+        <div class="gwc-teams">${col('A')}${col('B')}</div>
+      </div>`;
     }
 
     function renderRisk(el) {

@@ -669,6 +669,18 @@ def risk_context(events, live_gw, live_teams, finals, entry_ids):
             "teams": teams}
 
 
+def captain_context(live_gw, live_teams, live_pts, finals, data):
+    """Captains for the live gameweek, or the last finished one before a deadline."""
+    if live_gw:
+        return {"gw": live_gw, "status": "live", "teams": live_teams, "pts": live_pts}
+    if not finals:
+        return None
+    g = max(finals)
+    return {"gw": g, "status": "final", "teams": finals[g]["managers"],
+            "pts": {int(el): v.get("pts", 0) for el, v in finals[g]["elements"].items()},
+            "next_deadline": data["gameweek"].get("next_deadline")}
+
+
 def main() -> int:
     strict = "--strict" in sys.argv
     force_report = os.environ.get("FORCE_REPORT", "").lower() in ("1", "true", "yes")
@@ -722,7 +734,8 @@ def main() -> int:
 
     # Stats tab
     stats = stats_mod.build_stats(data, finals, bootstrap, fixtures,
-                                  risk_context(events, live_gw, live_teams, finals, list(members)))
+                                  risk_context(events, live_gw, live_teams, finals, list(members)),
+                                  captain_context(live_gw, live_teams, live_pts, finals, data))
     stats["generated"] = data["meta"]["last_updated"]
     if write_if_changed(STATS_FILE, stats):
         print("Wrote stats.json")
