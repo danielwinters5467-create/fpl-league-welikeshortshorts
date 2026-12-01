@@ -22,13 +22,12 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: fpl-update
-  cancel-in-progress: false
-
 jobs:
   update:
     runs-on: ubuntu-latest
+    concurrency:
+      group: fpl-update
+      cancel-in-progress: false
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
       notify_gw: ${{ steps.build.outputs.notify_gw }}
@@ -96,6 +95,9 @@ jobs:
     needs: update
     if: needs.update.outputs.changed == 'true' || github.event_name != 'schedule'
     runs-on: ubuntu-latest
+    concurrency:
+      group: fpl-pages
+      cancel-in-progress: false
     permissions:
       contents: read
       pages: write
@@ -134,3 +136,37 @@ jobs:
           NOTIFY_GW: ${{ needs.update.outputs.notify_gw }}
           NOTIFY_PROBLEM: ${{ needs.update.outputs.notify_problem }}
         run: python3 scripts/notify.py "$NOTIFY_GW"
+
+  chain:
+    # GitHub's scheduler often runs late or skips runs, so during a gameweek
+    # (and ahead of a deadline or report) each run starts the next one itself:
+    # it waits until the next refresh is due, then presses "Run workflow".
+    # Only one chain waits at a time: a newer one replaces an older one.
+    needs: [update, deploy]
+    if: ${{ always() && !cancelled() && needs.update.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    permissions:
+      contents: read
+      actions: write
+    concurrency:
+      group: fpl-chain
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: When is the next run due?
+        id: wake
+        run: python3 scripts/schedule_check.py --next-wake
+
+      - name: Wait
+        if: steps.wake.outputs.sleep != ''
+        run: sleep "${{ steps.wake.outputs.sleep }}"
+
+      - name: Start the next run
+        if: steps.wake.outputs.sleep != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update.yml --ref main --repo "$GITHUB_REPOSITORY"

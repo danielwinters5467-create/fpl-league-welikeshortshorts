@@ -83,12 +83,16 @@ are written too (once, without notifications).
 
 ## Refresh schedule
 
-The workflow wakes every 30 minutes but only does work when something is due:
-
-- **During a gameweek** (from the deadline until FPL locks the points): every 30 minutes.
+- **During a gameweek** (from the deadline until FPL locks the points): about every 30 minutes.
 - **Every night** just after midnight UK time.
 - **The gameweek report** at 09:15 UK the day after the last match.
 - **On every push** and from the **Run workflow** button.
+
+GitHub's scheduler often runs late or skips runs, so the workflow doesn't rely on it when it
+matters: during a gameweek, and in the 24 hours before a deadline or report, each run waits
+until the next refresh is due and then starts the next run itself (the `chain` job). The
+30-minute schedule stays as a backup that restarts the chain if it ever stops. Only one chain
+waits at a time.
 
 If any FPL request fails (for example while FPL shows "the game is being updated" after a
 deadline), the run keeps the existing data and ends with a warning instead of an error.
