@@ -2115,8 +2115,8 @@
     "captain": "Haaland",
     "vice": "Isak",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2126,8 +2126,8 @@
     "captain": "Haaland",
     "vice": "Marmoush",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2137,8 +2137,8 @@
     "captain": "Haaland",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2148,8 +2148,8 @@
     "captain": "Haaland",
     "vice": "Isak",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2159,8 +2159,8 @@
     "captain": "Haaland",
     "vice": "Palmer",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2170,8 +2170,8 @@
     "captain": "Haaland",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2181,8 +2181,8 @@
     "captain": "Haaland",
     "vice": "Evanilson",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2192,8 +2192,8 @@
     "captain": "Haaland",
     "vice": "Wirtz",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2203,8 +2203,8 @@
     "captain": "Haaland",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2214,8 +2214,8 @@
     "captain": "Haaland",
     "vice": "Palmer",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2225,8 +2225,8 @@
     "captain": "Rogers",
     "vice": "Haaland",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 2,
+    "total": 4,
     "note": null
    },
    {
@@ -2264,14 +2264,14 @@
    }
   ],
   "totals": {
-   "A": 14,
-   "B": 12
+   "A": 112,
+   "B": 56
   },
   "players": [
    {
     "name": "Haaland",
     "club": "MCI",
-    "pts": 1,
+    "pts": 8,
     "A": 7,
     "B": 3,
     "fixtures": [
@@ -2297,7 +2297,7 @@
    {
     "name": "Rogers",
     "club": "CHE",
-    "pts": 1,
+    "pts": 2,
     "A": 0,
     "B": 1,
     "fixtures": [
@@ -2322,5 +2322,5 @@
    }
   ]
  },
- "generated": "2026-12-02T19:56:51Z"
+ "generated": "2026-12-02T20:32:22Z"
 }
