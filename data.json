@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-01T22:07:19Z",
+  "last_updated": "2026-12-02T02:15:40Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-02T01:46:47Z"
+  "last_checked": "2026-12-02T02:15:40Z"
  },
  "status": {
   "ok": true,
@@ -60,8 +60,8 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 5083,
-    "B": 5081
+    "A": 5084,
+    "B": 5082
    },
    "leader": "A",
    "loser": "B",
@@ -330,12 +330,12 @@
    "gw": 13,
    "status": "live",
    "scores": {
-    "A": 17,
-    "B": 9
+    "A": 18,
+    "B": 10
    },
    "cumulative": {
-    "A": 5083,
-    "B": 5081
+    "A": 5084,
+    "B": 5082
    },
    "margin": 8,
    "winner": "A",
@@ -826,9 +826,9 @@
    "fpl_name": "Ryan Skingle",
    "entry_name": "Not Too Xabi",
    "team": "A",
-   "rank": 3,
-   "gw_net": 9,
-   "season_net": 765,
+   "rank": 2,
+   "gw_net": 10,
+   "season_net": 766,
    "hits": 8,
    "fines_total": 30,
    "fines_paid": 0,
@@ -932,9 +932,9 @@
     },
     {
      "gw": 13,
-     "points": 9,
+     "points": 10,
      "hits": 0,
-     "net": 9
+     "net": 10
     }
    ]
   },
@@ -1535,8 +1535,8 @@
    "entry_name": "TwitterGameNow",
    "team": "B",
    "rank": 7,
-   "gw_net": 9,
-   "season_net": 741,
+   "gw_net": 10,
+   "season_net": 742,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -1640,9 +1640,9 @@
     },
     {
      "gw": 13,
-     "points": 9,
+     "points": 10,
      "hits": 0,
-     "net": 9
+     "net": 10
     }
    ]
   },
@@ -2080,9 +2080,9 @@
     "b": 2401215,
     "totals": {
      "a": 633,
-     "b": 741
+     "b": 742
     },
-    "margin": 108,
+    "margin": 109,
     "leader": "b",
     "drinks": [
      "a"
@@ -2094,7 +2094,7 @@
     },
     "gw": {
      "a": 0,
-     "b": 9
+     "b": 10
     }
    },
    {
@@ -2148,10 +2148,10 @@
     "a": 408318,
     "b": 2746708,
     "totals": {
-     "a": 765,
+     "a": 766,
      "b": 752
     },
-    "margin": 13,
+    "margin": 14,
     "leader": "a",
     "drinks": [
      "b"
@@ -2162,7 +2162,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 9,
+     "a": 10,
      "b": 0
     }
    }
