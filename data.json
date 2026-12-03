@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-03T01:59:26Z",
+  "last_updated": "2026-12-03T04:53:27Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-03T04:27:25Z"
+  "last_checked": "2026-12-03T04:53:27Z"
  },
  "status": {
   "ok": true,
@@ -60,8 +60,8 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 5381,
-    "B": 5364
+    "A": 5382,
+    "B": 5365
    },
    "leader": "A",
    "loser": "B",
@@ -330,12 +330,12 @@
    "gw": 13,
    "status": "live",
    "scores": {
-    "A": 315,
-    "B": 292
+    "A": 316,
+    "B": 293
    },
    "cumulative": {
-    "A": 5381,
-    "B": 5364
+    "A": 5382,
+    "B": 5365
    },
    "margin": 23,
    "winner": "A",
@@ -591,8 +591,8 @@
    "entry_name": "We Got Taty",
    "team": "A",
    "rank": 3,
-   "gw_net": 45,
-   "season_net": 811,
+   "gw_net": 46,
+   "season_net": 812,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -696,9 +696,9 @@
     },
     {
      "gw": 13,
-     "points": 45,
+     "points": 46,
      "hits": 0,
-     "net": 45
+     "net": 46
     }
    ]
   },
@@ -1181,8 +1181,8 @@
    "entry_name": "The Differential",
    "team": "B",
    "rank": 1,
-   "gw_net": 57,
-   "season_net": 819,
+   "gw_net": 58,
+   "season_net": 820,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -1286,9 +1286,9 @@
     },
     {
      "gw": 13,
-     "points": 57,
+     "points": 58,
      "hits": 0,
-     "net": 57
+     "net": 58
     }
    ]
   },
@@ -2010,8 +2010,8 @@
     "a": 4633756,
     "b": 1927158,
     "totals": {
-     "a": 811,
-     "b": 819
+     "a": 812,
+     "b": 820
     },
     "margin": 8,
     "leader": "b",
@@ -2024,8 +2024,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 45,
-     "b": 57
+     "a": 46,
+     "b": 58
     }
    },
    {
