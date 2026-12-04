@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-04T12:38:45Z",
+  "last_updated": "2026-12-04T12:59:41Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-04T12:38:45Z"
+  "last_checked": "2026-12-04T12:59:41Z"
  },
  "status": {
   "ok": true,
@@ -24,10 +24,7 @@
   "next_stake": 5,
   "rollover_from": [],
   "last_kickoff": null,
-  "report_due": {
-   "gw": 13,
-   "due_at": "2026-12-04T12:53:45Z"
-  }
+  "report_due": null
  },
  "teams": {
   "A": {
@@ -4125,7 +4122,7 @@
    "gw": 13,
    "headline": "One Point! Team B Edge It 337-336 as Winters' 22-Point Bench Haunts Team A",
    "source": "ai",
-   "status": "draft",
+   "status": "final",
    "teaser": "Team B 337, Team A 336. You could not script it tighter. On the provisional numbers (bonus and auto-subs applied by us, FPL yet to confirm), Team B edge it by a single point, which would leave all seven Team A managers paying £5 each, £35…"
   },
   {
