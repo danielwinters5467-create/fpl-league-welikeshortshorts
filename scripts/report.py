@@ -1,7 +1,8 @@
 """Gameweek reports: facts -> write-up (Claude, or a free template) -> page + notification.
 
-A report is written once per gameweek, at 09:15 UK time on the day after the
-gameweek's last match, or as soon as FPL locks the points if that's later.
+A report is written once per gameweek, 15 minutes after the refresh that first
+sees FPL's lock (normally just after 09:00 UK the morning after the last match),
+and never before 09:15 UK that morning, so nobody gets a notification at night.
 It is saved as reports/gwN.json and reports/gwN.html (its own link, with a
 WhatsApp preview), and a phone notification is sent through ntfy with a
 one-tap "send to WhatsApp" link.
@@ -30,7 +31,8 @@ UK = ZoneInfo("Europe/London")
 
 MODEL = "claude-opus-5-5"
 MAX_TOKENS = 8000          # hard cap on each report's output (incl. thinking)
-REPORT_TIME = (9, 15)      # 09:15 UK on the day after the last match
+REPORT_TIME = (9, 15)      # earliest: 09:15 UK on the day after the last match
+AFTER_LOCK = timedelta(minutes=15)
 CHIPS = {"bboost": "Bench Boost", "3xc": "Triple Captain", "freehit": "Free Hit",
          "wildcard": "Wildcard", "manager": "Assistant Manager"}
 
@@ -44,12 +46,16 @@ class ReportError(Exception):
 # --------------------------------------------------------------------------
 
 def due_at(cache):
-    """09:15 UK on the day after the gameweek's last kick-off, as UTC."""
+    """When the report is due (UTC): 15 minutes after the lock was first seen,
+    but not before 09:15 UK on the day after the gameweek's last kick-off."""
+    times = []
     lk = cache.get("last_kickoff")
-    if not lk:
-        return datetime.now(timezone.utc)
-    day = datetime.fromisoformat(lk.replace("Z", "+00:00")).astimezone(UK).date() + timedelta(days=1)
-    return datetime(day.year, day.month, day.day, *REPORT_TIME, tzinfo=UK).astimezone(timezone.utc)
+    if lk:
+        day = datetime.fromisoformat(lk.replace("Z", "+00:00")).astimezone(UK).date() + timedelta(days=1)
+        times.append(datetime(day.year, day.month, day.day, *REPORT_TIME, tzinfo=UK).astimezone(timezone.utc))
+    if cache.get("locked_at"):
+        times.append(datetime.fromisoformat(cache["locked_at"].replace("Z", "+00:00")) + AFTER_LOCK)
+    return max(times) if times else datetime.now(timezone.utc)
 
 
 def path(gw: int, ext: str) -> Path:

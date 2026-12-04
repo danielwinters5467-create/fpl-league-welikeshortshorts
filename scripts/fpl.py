@@ -106,13 +106,19 @@ def fetch_histories(entry_ids):
     return out, past
 
 
-def fetch_live_points(gw: int) -> dict[int, int]:
-    """{element_id: total points this gameweek} from the live endpoint."""
+def fetch_live(gw: int) -> dict[int, tuple[int, int]]:
+    """{element_id: (points, minutes)} this gameweek, from the live endpoint."""
     live = get_json(f"/event/{gw}/live/")
     elements = live["elements"]
     if isinstance(elements, dict):  # very old API shape
         elements = [{"id": int(k), **v} for k, v in elements.items()]
-    return {int(el["id"]): int(el["stats"]["total_points"]) for el in elements}
+    return {int(el["id"]): (int(el["stats"]["total_points"]), int(el["stats"].get("minutes") or 0))
+            for el in elements}
+
+
+def fetch_live_points(gw: int) -> dict[int, int]:
+    """{element_id: total points this gameweek}."""
+    return {el: v[0] for el, v in fetch_live(gw).items()}
 
 
 def fetch_picks(eid: int, gw: int):
@@ -153,8 +159,65 @@ def pick_multiplier(pick, chip) -> int:
     return mult
 
 
-def provisional_points(team, player_pts) -> int:
-    return sum(player_pts.get(p[0], 0) * pick_multiplier(p, team["chip"]) for p in team["picks"])
+# Allowed numbers of goalkeepers, defenders, midfielders and forwards in a starting XI.
+FORMATION = {1: (1, 1), 2: (3, 5), 3: (2, 5), 4: (1, 3)}
+
+
+def _valid(xi, etype) -> bool:
+    counts = {k: 0 for k in FORMATION}
+    for el in xi:
+        counts[etype.get(el, 3)] += 1
+    return all(lo <= counts[k] <= hi for k, (lo, hi) in FORMATION.items())
+
+
+def live_lineup(team, live, etype, match_over):
+    """Multipliers for a live gameweek, following FPL's automatic substitution rules.
+
+    A starter is replaced once his team's matches are over and he played 0 minutes:
+    by the highest-priority bench player who has played, goalkeeper for goalkeeper,
+    as long as the formation stays valid. If the captain didn't play, the
+    vice-captain gets the armband. Bench Boost means no substitutions.
+
+    live: {element: (points, minutes)}; etype: {element: 1-4};
+    match_over(element) -> True once all of the player's matches are finished.
+    Returns ({element: multiplier}, [(out, in)], captain element or None).
+    """
+    chip = team.get("chip")
+    picks = sorted(team["picks"], key=lambda p: p[1])
+    if chip not in KNOWN_CHIPS:
+        return {p[0]: p[2] for p in picks}, [], None
+    mins = lambda el: live.get(el, (0, 0))[1]
+    missed = lambda el: match_over(el) and mins(el) == 0
+    starters = [p[0] for p in picks if p[1] <= 11]
+    bench = [p[0] for p in picks if p[1] > 11]
+    xi, subs = list(starters), []
+    if chip != "bboost":
+        used = set()
+        for s in starters:
+            if not missed(s):
+                continue
+            for b in bench:
+                if b in used or mins(b) <= 0 or (etype.get(s) == 1) != (etype.get(b) == 1):
+                    continue
+                trial = [b if x == s else x for x in xi]
+                if _valid(trial, etype):
+                    xi, used = trial, used | {b}
+                    subs.append((s, b))
+                    break
+    mult = {el: 1 for el in (starters + bench if chip == "bboost" else xi)}
+    captain = next((p[0] for p in picks if p[3]), None)
+    vice = next((p[0] for p in picks if p[4]), None)
+    if captain is not None and missed(captain):
+        captain = vice if (vice is not None and not missed(vice)) else None
+    if captain is not None and captain in mult:
+        mult[captain] = 3 if chip == "3xc" else 2
+    return {p[0]: mult.get(p[0], 0) for p in picks}, subs, captain
+
+
+def provisional_points(team, live, etype, match_over):
+    """(points, subs, captain) for a live gameweek, auto-subs included."""
+    mult, subs, captain = live_lineup(team, live, etype, match_over)
+    return sum(live.get(el, (0, 0))[0] * m for el, m in mult.items()), subs, captain
 
 
 def fetch_transfers(eid: int):
@@ -181,6 +244,7 @@ def fetch_fixtures():
     """Every fixture this season (event, home/away team ids, kick-off)."""
     return [
         {"event": f.get("event"), "h": int(f["team_h"]), "a": int(f["team_a"]),
-         "kickoff": f.get("kickoff_time"), "finished": bool(f.get("finished"))}
+         "kickoff": f.get("kickoff_time"), "finished": bool(f.get("finished")),
+         "over": bool(f.get("finished") or f.get("finished_provisional"))}
         for f in get_json("/fixtures/")
     ]

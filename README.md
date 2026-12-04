@@ -35,8 +35,11 @@ Every page shows when the data was last refreshed.
 - **Head-to-heads**: seven fixed pairings (in `teams.json`). Season totals decide them; if a
   pair finish level, both drink.
 - Live gameweeks are scored from each manager's picks and live player points, counting
-  captain, triple captain and bench boost but not auto-subs. They're labelled **Provisional**
-  and don't count towards fines. Once FPL finishes the gameweek, official points are used.
+  captain, triple captain, bench boost and FPL's automatic substitutions: once a starter's
+  match is over and he hasn't played, the highest-priority bench player who has played comes
+  in (goalkeeper for goalkeeper, keeping a valid formation), and the vice-captain takes the
+  armband if the captain didn't play. They're labelled **Provisional** and don't count towards
+  fines. Once FPL locks the gameweek (normally 9am the morning after), official points are used.
 
 ### Stats definitions
 
@@ -52,16 +55,15 @@ Every page shows when the data was last refreshed.
 
 ### All-time
 
-Each completed season, the members who played FPL that season are ranked by total points.
-Average finish and average points only use the seasons each person played, so joining later
-doesn't count against anyone. FPL doesn't keep old league tables or former members, so positions
-are among the current members. Seasons count from `alltime_from_season` in `config.json` (for
-example `"2019/20"`), or from when FPL says this league was created if that's blank.
+Two views: the **last 5** and **last 10** completed seasons (`alltime_windows` in `config.json`).
+Each season, the members who played FPL that season are ranked by total points. Average finish
+and average points only use the seasons each person played, so missing seasons don't count
+against anyone; in seasons where fewer of you played, positions are scaled to a full-size table.
+FPL doesn't keep old league tables or former members, so positions are among the current members.
 
 ## Gameweek reports
 
-At **09:15 UK time the day after a gameweek's last match** (or as soon as FPL locks the points,
-if that's later; FPL normally locks them at 09:00), the workflow writes a report with Claude:
+**15 minutes after the refresh that first sees FPL lock the gameweek** (normally just after 9am the morning after the last match; never before 09:15, so no notifications at night), the workflow writes a report with Claude:
 the result and fines, star and flop, captaincy, transfer verdicts, the tequila match-ups and
 the season race. It's published at `reports/gwN.html`. Once the site has updated, the workflow posts the report in
 the repo's **"Gameweek reports"** issue and tags the repo owner, which sends a notification
@@ -85,7 +87,8 @@ are written too (once, without notifications).
 
 - **During a gameweek** (from the deadline until FPL locks the points): about every 30 minutes.
 - **Every night** just after midnight UK time.
-- **The gameweek report** at 09:15 UK the day after the last match.
+- **The gameweek report** 15 minutes after FPL locks the gameweek (normally ~9am the morning
+  after the last match; checked every 10 minutes from 08:45), and never before 09:15.
 - **On every push** and from the **Run workflow** button.
 
 GitHub's scheduler often runs late or skips runs, so the workflow doesn't rely on it when it
@@ -102,7 +105,7 @@ deadline), the run keeps the existing data and ends with a warning instead of an
 | File | What it's for |
 |---|---|
 | `teams.json` | Team names (`name`, and `short` for the tags), who's in each team, optional `display_name`s, and the `h2h` pairings with the `tie_rule`. Managers are matched by name (case-insensitive), falling back to `entry_id`. Anyone in the league who isn't listed goes into Team B. |
-| `config.json` | `settled_up_to_gw` (fines up to that gameweek count as paid), `fine_per_player` (5), `season_fine_per_player` (50), `reports_from_gw` (first gameweek to write reports for), `alltime_from_season` (first season for the All-time tab) and `site_url` (leave blank). |
+| `config.json` | `settled_up_to_gw` (fines up to that gameweek count as paid), `fine_per_player` (5), `season_fine_per_player` (50), `reports_from_gw` (first gameweek to write reports for), `alltime_windows` (the All-time periods, default `[5, 10]`) and `site_url` (leave blank). |
 
 Edit them on GitHub (pencil icon → Commit). The workflow runs on every push, so the site
 updates within a couple of minutes.

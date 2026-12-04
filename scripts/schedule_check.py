@@ -47,6 +47,9 @@ def reasons(data, now):
 
 
 GAP = 28 * 60                   # between refreshes during a gameweek (plus run time)
+FAST_GAP = 9 * 60               # while waiting for FPL's ~9am lock (plus run time)
+LOCK_WINDOW = ((8, 45), (10, 30))  # UK time to check more often for the lock
+UK = ZoneInfo("Europe/London")
 MIN_SLEEP = 10 * 60             # never chain faster than this (e.g. while FPL is down)
 MAX_SLEEP = 5 * 3600 + 45 * 60  # a GitHub job can run for at most 6 hours
 LOOKAHEAD = 24 * 3600
@@ -56,6 +59,17 @@ def next_wake(data, now):
     """(seconds until the next run should start, why) or (None, why)."""
     g = data.get("gameweek", {})
     if g.get("live_gw") or g.get("hero_status") == "finished":
+        lk = g.get("last_kickoff")
+        if lk and now > parse(lk) + timedelta(hours=2, minutes=15):
+            # All matches are over: FPL locks the points around 9am, so check
+            # every 10 minutes then, and every 30 the rest of the time.
+            uk = now.astimezone(UK)
+            start = uk.replace(hour=LOCK_WINDOW[0][0], minute=LOCK_WINDOW[0][1], second=0, microsecond=0)
+            end = uk.replace(hour=LOCK_WINDOW[1][0], minute=LOCK_WINDOW[1][1], second=0, microsecond=0)
+            if start <= uk < end:
+                return FAST_GAP, "waiting for FPL to lock the gameweek"
+            if uk < start and (start - uk).total_seconds() < GAP:
+                return max(60, int((start - uk).total_seconds())), "waiting for FPL to lock the gameweek"
         return GAP, "gameweek in progress"
     upcoming = []
     due = g.get("report_due")

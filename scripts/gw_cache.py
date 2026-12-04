@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 import fpl
@@ -121,6 +122,8 @@ def ensure_final(events, entry_ids, fixtures) -> list[int]:
         save(g, {
             "gw": g,
             "final": True,
+            # When this run first saw FPL's lock (the report waits 15 minutes after it).
+            "locked_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "ranked_count": int(ev[g].get("ranked_count") or 0),
             "last_kickoff": max(kickoffs.get(g, [""])) or None,
             "managers": managers,

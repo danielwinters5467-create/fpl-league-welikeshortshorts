@@ -36,8 +36,8 @@ from pathlib import Path
 import gw_cache
 import report
 import stats as stats_mod
-from fpl import (FetchError, fetch_fixtures, fetch_histories, fetch_league,
-                 fetch_live_points, get_json, provisional_points)
+from fpl import (FetchError, fetch_fixtures, fetch_histories, fetch_league, fetch_live,
+                 get_json, provisional_points)
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data.json"
@@ -669,10 +669,11 @@ def risk_context(events, live_gw, live_teams, finals, entry_ids):
             "teams": teams}
 
 
-def captain_context(live_gw, live_teams, live_pts, finals, data):
+def captain_context(live_gw, live_teams, live_pts, finals, data, lineups=None):
     """Captains for the live gameweek, or the last finished one before a deadline."""
     if live_gw:
-        return {"gw": live_gw, "status": "live", "teams": live_teams, "pts": live_pts}
+        return {"gw": live_gw, "status": "live", "teams": live_teams, "pts": live_pts,
+                "lineups": lineups or {}}
     if not finals:
         return None
     g = max(finals)
@@ -704,7 +705,7 @@ def main() -> int:
         fixtures = fetch_fixtures()
         new_finals = gw_cache.ensure_final(events, list(members), fixtures)
         live_teams = gw_cache.live_teams(live_gw, list(members)) if live_gw else {}
-        live_pts = fetch_live_points(live_gw) if live_gw else {}
+        live = fetch_live(live_gw) if live_gw else {}
     except FetchError as exc:
         msg = f"FPL fetch failed, keeping the previous data.json. {exc}"
         print(f"::warning::{msg}")
@@ -712,11 +713,23 @@ def main() -> int:
     if new_finals:
         print(f"Cached gameweek details: {', '.join('GW' + str(g) for g in new_finals)}")
 
-    provisional = {}
+    # Live scores: captain, chips and automatic substitutions (once a player's
+    # matches are over and he hasn't played), as FPL will apply them.
+    live_pts = {el: v[0] for el, v in live.items()}
+    etype = {int(e["id"]): int(e["element_type"]) for e in bootstrap["elements"]}
+    club = {int(e["id"]): int(e["team"]) for e in bootstrap["elements"]}
+    gw_fixtures = [f for f in fixtures if f["event"] == live_gw] if live_gw else []
+    clubs_not_done = {c for f in gw_fixtures if not f["over"] for c in (f["h"], f["a"])}
+    match_over = lambda el: club.get(el) not in clubs_not_done  # no match left this gameweek
+    provisional, lineups = {}, {}
     for eid in members:
         team = live_teams.get(str(eid))
-        provisional[eid] = ((provisional_points(team, live_pts), team["hits"], team["chip"])
-                            if team else None)
+        if not team:
+            provisional[eid] = None
+            continue
+        pts, subs, captain = provisional_points(team, live, etype, match_over)
+        provisional[eid] = (pts, team["hits"], team["chip"])
+        lineups[str(eid)] = {"subs": subs, "captain": captain}
 
     teams_cfg = load_json(TEAMS_FILE)
     if teams_cfg is None:
@@ -727,6 +740,10 @@ def main() -> int:
 
     data = build_data(config, teams_cfg, league_name, members, bootstrap,
                       histories, provisional, live_gw, issues)
+    # Last kick-off of the live gameweek (the schedule uses it to know when the
+    # matches are over and FPL's 9am lock is next).
+    data["gameweek"]["last_kickoff"] = max((f["kickoff"] for f in gw_fixtures if f["kickoff"]),
+                                           default=None)
     data["alltime"] = build_alltime(past, data["managers"],
                                     tuple(config.get("alltime_windows") or (5, 10)))
     finals = gw_cache.load_all_final()
@@ -735,7 +752,8 @@ def main() -> int:
     # Stats tab
     stats = stats_mod.build_stats(data, finals, bootstrap, fixtures,
                                   risk_context(events, live_gw, live_teams, finals, list(members)),
-                                  captain_context(live_gw, live_teams, live_pts, finals, data))
+                                  captain_context(live_gw, live_teams, live_pts, finals, data,
+                                                  lineups))
     stats["generated"] = data["meta"]["last_updated"]
     if write_if_changed(STATS_FILE, stats):
         print("Wrote stats.json")

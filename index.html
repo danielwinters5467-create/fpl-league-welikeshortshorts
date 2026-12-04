@@ -705,7 +705,7 @@
       if (r.rollover_from.length) {
         lines.push(`<li><span class="ico">↻</span><span class="roll">Rollover in play from ${span(r.rollover_from)}: ${money(r.stake)} each this week</span></li>`);
       }
-      if (live) lines.push('<li><span class="ico">ⓘ</span><span>Provisional: live points, captain and chips counted, auto-subs not. Official points once the gameweek finishes.</span></li>');
+      if (live) lines.push('<li><span class="ico">ⓘ</span><span>Provisional: live points with captain, chips and auto-subs (made once a player’s match is over and he hasn’t played). Official points once FPL locks the gameweek, normally 9am the morning after the last match.</span></li>');
       if (r.status === 'finished') lines.push('<li><span class="ico">ⓘ</span><span>Gameweek finished; FPL hasn’t confirmed the final data yet.</span></li>');
       if (nextLine) lines.push(nextLine);
       el.innerHTML = `

@@ -188,6 +188,14 @@ def build_gw_captains(data, pl, fixtures, ctx):
                 elif eff[0] != cap[0]:
                     row.update(total=pts(eff[0]) * eff[2],
                                note=f"Captain didn't play; {name(eff[0])} took the armband")
+            else:  # live: the armband moves to the vice once the captain has missed out
+                lu = ctx.get("lineups", {}).get(str(eid))
+                if lu and lu["captain"] != cap[0]:
+                    if lu["captain"] is None:
+                        row.update(total=0, note="Captain and vice both missed out")
+                    else:
+                        row.update(total=pts(lu["captain"]) * mult,
+                                   note=f"Captain didn't play; {name(lu['captain'])} took the armband")
             rows.append(row)
             totals[key] += row["total"]
             info = pl.get(cap[0], {"club": "", "club_id": 0})
