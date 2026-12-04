@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-04T07:28:52Z",
+  "last_updated": "2026-12-04T10:13:41Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-04T10:12:41Z"
+  "last_checked": "2026-12-04T10:13:41Z"
  },
  "status": {
   "ok": true,
@@ -4091,75 +4091,94 @@
  },
  "reports": [
   {
+   "gw": 13,
+   "headline": "One Point! Team B Edge It 337-336 as Winters' 22-Point Bench Haunts Team A",
+   "source": "ai",
+   "status": "draft",
+   "teaser": "Team B 337, Team A 336. You could not script it tighter. On the provisional numbers (bonus and auto-subs applied by us, FPL yet to confirm), Team B edge it by a single point, which would leave all seven Team A managers paying £5 each, £35…"
+  },
+  {
    "gw": 12,
    "headline": "Isak Blanks, Team A Pays: Team B Romp Home by 53",
    "source": "ai",
+   "status": "final",
    "teaser": "Team B took Gameweek 12 at a canter, 390 to 337, a 53-point thumping. That means every member of Team A coughs up £5, so £35 goes in the kitty this week.\n\nThe weekly scoreboard is now dead level at 6-6 with no ties. Everything to play for,…"
   },
   {
    "gw": 11,
    "headline": "Haaland Blanks for All 14 as Team B Edge It by Three",
    "source": "ai",
+   "status": "final",
    "teaser": "Team B edged a low-scoring scrap 256 to 253, a margin of just three points. In a week when the FPL average was 35, nobody broke 45, and the fine-dodgers on Team B will not care one bit how ugly it was.\n\nThat means £5 each from Daniel…"
   },
   {
    "gw": 10,
    "headline": "Captains Blank Everywhere, Team A Win Anyway as Team B Cough Up £35",
    "source": "ai",
+   "status": "final",
    "teaser": "Team A take Gameweek 10 by 413 to 394, a 19-point margin. That means all seven Team B managers pay £5 each, £35 in total into the kitty.\n\nIt stretches Team A's weekly record to 6 wins against Team B's 4, with no ties so far. And they did…"
   },
   {
    "gw": 9,
    "headline": "Haaland blanks for 12 of us, but Padget's 70 hands Team B the win",
    "source": "ai",
+   "status": "final",
    "teaser": "Team B took Gameweek 9 by 416 to 375, a comfortable 41-point win. That means all seven Team A managers cough up £5 each, £35 in total, so Daniel Winters, Mark Smith, Billy James, Harry James, Ryan Skingle, Adam Knauer and James Ward can…"
   },
   {
    "gw": 8,
    "headline": "Team A win by 25 as Jack Sutton's Palmer armband goes negative",
    "source": "ai",
+   "status": "final",
    "teaser": "Team A beat Team B 390 to 365 in Gameweek 8, a 25-point win that takes the weekly record to 5-3 in their favour. Every one of Team B's seven coughs up £5, so £35 goes into the pot.\n\nWith the FPL average at 45, both sides did decently…"
   },
   {
    "gw": 7,
    "headline": "Team B edge it by six as the Haaland triple captains can't save Team A",
    "source": "ai",
+   "status": "final",
    "teaser": "Team B took Gameweek 7 by 531 points to 525, a margin of just 6. That means all seven Team A managers cough up £5 each, £35 in total.\n\nThe weekly record now reads 4-3 to Team A with no ties, so Team B are breathing down their"
   },
   {
    "gw": 6,
    "headline": "Saka-mageddon! Team B win by 20 as seven captains blank",
    "source": "ai",
+   "status": "final",
    "teaser": "Team B took Gameweek 6 with 472 points to Team A's 452, a 20-point win. That means all seven Team A managers pay £5 each, £35 in total.\n\nTeam A still lead the weekly series 4-2, but Team B have given themselves something to build"
   },
   {
    "gw": 5,
    "headline": "Team A Romp Home by 55 as Harvey's Gibbs-White Swap Goes Horribly Wrong",
    "source": "ai",
+   "status": "final",
    "teaser": "Team A 344, Team B 289. A 55-point hammering that sees Team A go 4-1 up in the weekly series with no ties so far.\n\nThat means £5 a head from all seven of Team B: Sam Ovens, James Harvey, Bradley Padget, Jack Sutton, John Brassel, Harry…"
   },
   {
    "gw": 4,
    "headline": "Harry James hits 97 as Team A win by 38 and Palmer flops for nine captains",
    "source": "ai",
+   "status": "final",
    "teaser": "Team A take Gameweek 4 with 547 points to Team B's 509, a comfortable 38-point win. That means all seven of Team B pay £5 each, £35 into the kitty.\n\nTeam A now lead the weekly record 3-1 with no ties. Team B need to sort themselves out…"
   },
   {
    "gw": 3,
    "headline": "Triple Captain Carnage: Team B Win by 78 as Team A Cough Up £35",
    "source": "ai",
+   "status": "final",
    "teaser": "Team B smashed Team A 418 to 340, a 78-point demolition. All seven Team A managers owe £5, so £35 goes in the pot.\n\nTeam A still lead the weekly record 2-1. But Team B now lead the season race 1450 to 1430, so Team A are 20 points from a…"
   },
   {
    "gw": 2,
    "headline": "Team A make it two from two as Team B's tail sinks the ship",
    "source": "ai",
+   "status": "final",
    "teaser": "Team A beat Team B 694 to 662, a 32-point win that makes it 2-0 in the weekly battles with no ties so far. Team B cough up £5 a head, £35 in total.\n\nThe cruel bit for Team B: they had the three highest scorers in the league this week in…"
   },
   {
    "gw": 1,
    "headline": "Team A strike first as all 14 captains blank and Team B cough up £35",
    "source": "ai",
+   "status": "final",
    "teaser": "Gameweek 1 goes to Team A, 396 to 370, a 26-point win to open the season. Team A lead the weekly record 1-0.\n\nThat means every Team B manager owes £5, so £35 goes into the kitty. Sam Ovens, James Harvey, Bradley Padget, Jack Sutton, John…"
   }
  ]
