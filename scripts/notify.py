@@ -18,7 +18,8 @@ def main() -> int:
     gw = int(sys.argv[1])
     config = {**DEFAULT_CONFIG, **(load_json(CONFIG_FILE, {}) or {})}
     site = site_url(config, INDEX_FILE.read_text(encoding="utf-8"))
-    report.notify(report.load(gw), site, os.environ.get("NOTIFY_PROBLEM") or None)
+    report.notify(report.load(gw), site, os.environ.get("NOTIFY_PROBLEM") or None,
+                  os.environ.get("NOTIFY_KIND") or "final")
     return 0
 
 

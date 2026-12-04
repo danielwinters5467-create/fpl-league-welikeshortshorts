@@ -380,6 +380,10 @@
     .rep-link { font-weight: 600; font-size: 14px; color: inherit; }
     .rep-past { margin: 10px 0 0; font-size: 12.5px; color: var(--muted); }
     .rep-past a { color: inherit; }
+    .rep-draft {
+      margin: 0 0 10px; padding: 7px 10px; border-radius: 9px; font-size: 13px; font-weight: 600;
+      background: var(--warn-bg); border: 1px solid var(--warn-line); color: var(--warn-ink);
+    }
 
     /* Head-to-heads */
     .h2h-sum { margin: -4px 0 6px; font-size: 13px; color: var(--muted); }
@@ -959,7 +963,7 @@
       }
       return reportCache.get(gw);
     }
-    const reportHtml = j => `<h4 class="rep-h">${esc(j.headline)}</h4>` +
+    const reportHtml = j => (j.status === 'draft' ? '<p class="rep-draft">Draft – pending final confirmation of results from FPL</p>' : '') + `<h4 class="rep-h">${esc(j.headline)}</h4>` +
       j.sections.map(sec => `<h5>${esc(sec.title)}</h5>` + sec.text.split(/\n\s*\n/).map(t => `<p>${esc(t.trim())}</p>`).join('')).join('') +
       `<p><a href="reports/gw${j.gw}.html">Open the report page →</a></p>`;
 
@@ -973,7 +977,8 @@
       if (!latest) { el.innerHTML = `<p class="rep-eyebrow"><span>Gameweek report</span></p>${dueTxt}`; return; }
       const past = reps.slice(1, 9).map(r => `<a href="reports/gw${r.gw}.html">GW${r.gw}</a>`).join(' · ');
       el.innerHTML = `
-        <p class="rep-eyebrow"><span>GW${latest.gw} report</span>${latest.source === 'ai' ? '' : '<span>Automatic summary</span>'}</p>
+        <p class="rep-eyebrow"><span>GW${latest.gw} report${latest.status === 'draft' ? ' · Draft' : ''}</span>${latest.source === 'ai' ? '' : '<span>Automatic summary</span>'}</p>
+        ${latest.status === 'draft' ? '<p class="rep-draft">Draft – pending final confirmation of results from FPL</p>' : ''}
         <h2 class="rep-head"><a href="reports/gw${latest.gw}.html">${esc(latest.headline)}</a></h2>
         ${latest.teaser ? `<p class="rep-teaser">${esc(latest.teaser)}</p>` : ''}
         <a class="rep-link" href="reports/gw${latest.gw}.html">Read the full report →</a>

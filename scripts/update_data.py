@@ -37,7 +37,7 @@ import gw_cache
 import report
 import stats as stats_mod
 from fpl import (FetchError, fetch_fixtures, fetch_histories, fetch_league, fetch_live,
-                 get_json, provisional_points)
+                 get_json, live_lineup)
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data.json"
@@ -727,9 +727,10 @@ def main() -> int:
         if not team:
             provisional[eid] = None
             continue
-        pts, subs, captain = provisional_points(team, live, etype, match_over)
+        mult, subs, captain = live_lineup(team, live, etype, match_over)
+        pts = sum(live_pts.get(el, 0) * m for el, m in mult.items())
         provisional[eid] = (pts, team["hits"], team["chip"])
-        lineups[str(eid)] = {"subs": subs, "captain": captain}
+        lineups[str(eid)] = {"subs": subs, "captain": captain, "mult": mult}
 
     teams_cfg = load_json(TEAMS_FILE)
     if teams_cfg is None:
@@ -759,7 +760,16 @@ def main() -> int:
         print("Wrote stats.json")
 
     # Gameweek report (when due)
-    report_due, to_notify = report.run(data, finals, bootstrap, config, site, force=force_report)
+    live_report = None
+    if live_gw:
+        event = next((e for e in events if int(e["id"]) == live_gw), {})
+        live_report = {
+            "gw": live_gw, "last_kickoff": data["gameweek"]["last_kickoff"],
+            "cache": lambda: gw_cache.draft(live_gw, list(members), live_teams, live, lineups,
+                                            event, fixtures, bootstrap.get("total_players")),
+        }
+    report_due, to_notify = report.run(data, finals, bootstrap, config, site,
+                                       force=force_report, live=live_report)
     data["gameweek"]["report_due"] = report_due
     data["reports"] = report.index()
 
@@ -787,13 +797,14 @@ def main() -> int:
     # The phone notification goes out after the site is published (a later
     # workflow step), so its "Read report" link works straight away.
     if to_notify:
-        gw, problem = to_notify
+        gw, problem, kind = to_notify
         if os.environ.get("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
                 f.write(f"notify_gw={gw}\n")
+                f.write(f"notify_kind={kind}\n")
                 f.write("notify_problem=" + " ".join(str(problem or "").split()) + "\n")
         else:
-            report.notify(report.load(gw), site, problem)
+            report.notify(report.load(gw), site, problem, kind)
     return 0
 
 

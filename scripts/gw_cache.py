@@ -130,3 +130,39 @@ def ensure_final(events, entry_ids, fixtures) -> list[int]:
             "elements": elements,
         })
     return todo
+
+
+def draft(gw, entry_ids, teams, live, lineups, event, fixtures, total_players):
+    """Detail for a live gameweek in the same shape as a final cache, using our
+    own automatic substitutions (for a draft report before FPL locks it).
+    Not saved. Raises fpl.FetchError on any failure."""
+    managers, referenced = {}, set()
+    for eid in entry_ids:
+        t = teams.get(str(eid))
+        if not t:
+            managers[str(eid)] = None
+            continue
+        mult = lineups.get(str(eid), {}).get("mult", {})
+        picks = [[p[0], p[1], mult.get(p[0], 0), p[3], p[4]] for p in t["picks"]]
+        moves = [[x["in"], x["out"]] for x in fpl.fetch_transfers(eid) if x["event"] == gw]
+        time.sleep(fpl.PAUSE)
+        managers[str(eid)] = {**t, "picks": picks, "transfers": moves,
+                              "bench": sum(live.get(p[0], (0, 0))[0] for p in picks if p[2] == 0)}
+        referenced.update(p[0] for p in picks)
+        referenced.update(el for pair in moves for el in pair)
+    starters = {p[0] for t in managers.values() if t for p in t["picks"] if p[2] > 0}
+    ownership = {}
+    for el in sorted(starters):
+        ownership[el] = fpl.fetch_element_history(el)
+        time.sleep(fpl.PAUSE)
+    elements = {}
+    for el in sorted(referenced):
+        row = {"pts": live.get(el, (0, 0))[0]}
+        if el in ownership and gw in ownership[el]:
+            row["sel"] = ownership[el][gw][1]
+        elements[str(el)] = row
+    kickoffs = [f["kickoff"] for f in fixtures if f["event"] == gw and f["kickoff"]]
+    return {"gw": gw, "final": False, "draft": True,
+            "ranked_count": int(event.get("ranked_count") or total_players or 0),
+            "last_kickoff": max(kickoffs) if kickoffs else None,
+            "managers": managers, "elements": elements}

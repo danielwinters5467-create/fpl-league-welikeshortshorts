@@ -3,6 +3,11 @@
 A report is written once per gameweek, 15 minutes after the refresh that first
 sees FPL's lock (normally just after 09:00 UK the morning after the last match),
 and never before 09:15 UK that morning, so nobody gets a notification at night.
+
+If FPL hasn't locked the gameweek by 09:15, a draft is written from our own
+provisional scores (auto-subs included), labelled "Draft – pending final
+confirmation of results from FPL". When FPL locks it, the draft becomes final
+without another Claude call if the scores match, or is rewritten if they don't.
 It is saved as reports/gwN.json and reports/gwN.html (its own link, with a
 WhatsApp preview), and a phone notification is sent through ntfy with a
 one-tap "send to WhatsApp" link.
@@ -23,6 +28,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from fpl import FetchError
 from stats import captain_week, maverick_week, players, transfer_week
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -33,6 +39,7 @@ MODEL = "claude-opus-5-5"
 MAX_TOKENS = 8000          # hard cap on each report's output (incl. thinking)
 REPORT_TIME = (9, 15)      # earliest: 09:15 UK on the day after the last match
 AFTER_LOCK = timedelta(minutes=15)
+DRAFT_LABEL = "Draft – pending final confirmation of results from FPL"
 CHIPS = {"bboost": "Bench Boost", "3xc": "Triple Captain", "freehit": "Free Hit",
          "wildcard": "Wildcard", "manager": "Assistant Manager"}
 
@@ -74,6 +81,7 @@ def index():
             r = json.loads(p.read_text(encoding="utf-8"))
             first = (r.get("sections") or [{}])[0].get("text", "")
             out.append({"gw": r["gw"], "headline": r["headline"], "source": r.get("source"),
+                        "status": r.get("status", "final"),
                         "teaser": first[:240].rsplit(" ", 1)[0] + ("…" if len(first) > 240 else "")})
     return sorted(out, key=lambda r: -r["gw"])
 
@@ -82,10 +90,18 @@ def index():
 # Facts
 # --------------------------------------------------------------------------
 
-def build_facts(data, finals, bootstrap, gw):
+def basis(data, gw):
+    """The numbers a report was written from, to tell if a draft is still right."""
+    r = next(x for x in data["results"] if x["gw"] == gw)
+    return {"scores": r["scores"],
+            "nets": {str(m["id"]): next((h["net"] for h in m["history"] if h["gw"] == gw), 0)
+                     for m in data["managers"]}}
+
+
+def build_facts(data, finals, bootstrap, gw, cache=None):
     pl = players(bootstrap)
     nm = lambda el: pl.get(el, {}).get("name", f"#{el}") if el else None
-    cache = finals[gw]
+    cache = cache or finals[gw]
     teams = data["teams"]
     tname = {k: teams[k]["name"] for k in ("A", "B")}
     r = next(x for x in data["results"] if x["gw"] == gw)
@@ -141,10 +157,14 @@ def build_facts(data, finals, bootstrap, gw):
                       "currently_doing_the_tequila": drinking})
 
     size = {k: len(teams[k]["manager_ids"]) for k in ("A", "B")}
-    final_upto = [x for x in data["results"] if x["gw"] <= gw and x["status"] != "live"]
+    final_upto = [x for x in data["results"]
+                  if x["gw"] <= gw and (x["status"] != "live" or x["gw"] == gw)]
     return {
         "league": data["meta"]["league_name"],
         "gameweek": gw,
+        "results_status": ("provisional: FPL hasn't confirmed this gameweek yet (bonus and "
+                           "automatic substitutions applied by us)" if r["status"] == "live"
+                           else "final, confirmed by FPL"),
         "fpl_average_score_this_gw": ev.get("average_entry_score"),
         "teams": {tname[k]: {"score": r["scores"][k],
                              "managers": [by_id[i]["name"] for i in teams[k]["manager_ids"]]}
@@ -207,6 +227,8 @@ Tone: cheeky British pundit banter. Roast bad FPL decisions (captain blanks, hit
 big points left on the bench, transfers that went the wrong way) and give credit for good ones. \
 Keep it good-natured: only joke about FPL decisions and results, never about anyone's appearance, \
 job, relationships or anything personal. Mild language only.
+
+If results_status says the results are provisional, write the report as normal but don't describe the result as confirmed or official; a draft label is added automatically.
 
 Accuracy matters more than jokes. Use only the facts provided: don't invent scores, players, \
 matches, events or history, and use people's names exactly as given. Points are net of transfer \
@@ -375,6 +397,8 @@ def render_page(report, data, site):
         for s in report["sections"])
     when = datetime.fromisoformat(report["generated_at"].replace("Z", "+00:00")).astimezone(UK)
     credit = "Written by Claude" if report["source"] == "ai" else "Automatic summary"
+    draft = report.get("status") == "draft"
+    banner = f'<p class="draft">{e(DRAFT_LABEL)}</p>' if draft else ""
     title = f"GW{gw} report · FPL Team Battle"
     return f"""<!doctype html>
 <html lang="en-GB">
@@ -415,13 +439,16 @@ section{{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}}
 h2{{font-size:17px;margin:0 0 6px}}
 p{{margin:0 0 10px}}
 .foot{{font-size:13px;color:var(--muted);margin-top:16px;text-align:center}}
+.draft{{margin:0 0 14px;padding:8px 12px;border-radius:10px;background:#fff5dd;border:1px solid #f0d08a;color:#6e4600;font-size:14px;font-weight:600}}
+@media (prefers-color-scheme:dark){{.draft{{background:#2a2111;border-color:#574318;color:#f3d38e}}}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <a class="back" href="../">← FPL Team Battle</a>
 <article class="card">
-<p class="eyebrow">Gameweek {gw} report</p>
+<p class="eyebrow">Gameweek {gw} report{' · Draft' if draft else ''}</p>
+{banner}
 <h1>{e(report['headline'])}</h1>
 <div class="score"><span class="chip a"><i></i>{e(teams['A']['name'])} {r['scores']['A']}</span><span class="chip b"><i></i>{e(teams['B']['name'])} {r['scores']['B']}</span></div>
 {body}
@@ -438,7 +465,8 @@ THREAD_TITLE = "Gameweek reports"
 
 def _links(report, site):
     page = f"{site}reports/gw{report['gw']}.html" if site else ""
-    wa_text = report["whatsapp"] + (f"\n\nFull report: {page}" if page else "")
+    wa_text = ((f"_{DRAFT_LABEL}_\n\n" if report.get("status") == "draft" else "")
+               + report["whatsapp"] + (f"\n\nFull report: {page}" if page else ""))
     return "https://wa.me/?text=" + urllib.parse.quote(wa_text), page
 
 
@@ -455,20 +483,35 @@ def _github(method, api_path, body=None):
         return json.loads(resp.read() or b"null")
 
 
-def notify_github(report, site, problem=None) -> bool:
+TITLES = {
+    "final": "GW{gw} report is ready",
+    "draft": "GW{gw} report is ready (draft)",
+    "confirmed": "GW{gw} confirmed by FPL: no changes",
+    "updated": "GW{gw} final report (updated)",
+}
+DETAIL = {
+    "draft": DRAFT_LABEL + ".",
+    "confirmed": "FPL has confirmed the results and they match the draft, so it's now the final report.",
+    "updated": "FPL's confirmed results differed from the draft, so the report has been rewritten.",
+}
+
+
+def notify_github(report, site, problem=None, kind="final") -> bool:
     """Post the report in the repo's "Gameweek reports" issue, tagging the owner.
 
     The tag sends a notification through the GitHub app and/or email.
     """
-    if not os.environ.get("GITHUB_TOKEN") or not os.environ.get("GITHUB_REPOSITORY"):
+    if (os.environ.get("GITHUB_ACTIONS") != "true" or not os.environ.get("GITHUB_TOKEN")
+            or not os.environ.get("GITHUB_REPOSITORY")):
         print("Not running in GitHub Actions; no GitHub notification.")
         return False
     owner = os.environ["GITHUB_REPOSITORY"].split("/")[0]
     wa_link, page = _links(report, site)
-    lines = [f"@{owner} **GW{report['gw']} report is ready** "
-             + ("(written by Claude)" if report.get("source") == "ai" else "(basic version)"),
-             "", f"> {report['headline']}", "",
-             f"📲 **[Send to WhatsApp]({wa_link})**"]
+    lines = [f"@{owner} **{TITLES[kind].format(gw=report['gw'])}** "
+             + ("(written by Claude)" if report.get("source") == "ai" else "(basic version)")]
+    if kind in DETAIL:
+        lines += ["", DETAIL[kind]]
+    lines += ["", f"> {report['headline']}", "", f"📲 **[Send to WhatsApp]({wa_link})**"]
     if page:
         lines.append(f"📰 [Read the report]({page})")
     if problem:
@@ -493,18 +536,18 @@ def notify_github(report, site, problem=None) -> bool:
         return False
 
 
-def notify_ntfy(report, site, problem=None) -> bool:
+def notify_ntfy(report, site, problem=None, kind="final") -> bool:
     """Optional extra: a push through the ntfy app, if the NTFY_TOPIC secret is set."""
     topic = os.environ.get("NTFY_TOPIC", "").strip()
-    if not topic:
+    if not topic or os.environ.get("GITHUB_ACTIONS") != "true":
         return False
     wa_link, page = _links(report, site)
-    message = report["headline"]
+    message = report["headline"] + (f"\n{DETAIL[kind]}" if kind in DETAIL else "")
     if problem:
         message += f"\n(Basic version: the AI write-up failed because {problem}.)"
     payload = {
         "topic": topic,
-        "title": f"GW{report['gw']} report is ready",
+        "title": TITLES[kind].format(gw=report["gw"]),
         "message": message,
         "click": wa_link,
         "tags": ["soccer"],
@@ -522,17 +565,18 @@ def notify_ntfy(report, site, problem=None) -> bool:
         return False
 
 
-def notify(report, site, problem=None):
-    sent_github = notify_github(report, site, problem)
-    sent_ntfy = notify_ntfy(report, site, problem)
+def notify(report, site, problem=None, kind="final"):
+    sent_github = notify_github(report, site, problem, kind)
+    sent_ntfy = notify_ntfy(report, site, problem, kind)
     if not (sent_github or sent_ntfy):
         print("::warning::No notification was sent for this report.")
 
 
-def write(gw, content, source, data, site):
+def write(gw, content, source, data, site, status="final", based_on=None, generated_at=None):
     REPORTS_DIR.mkdir(exist_ok=True)
-    report = {"gw": gw, "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-              "source": source, **content}
+    report = {"gw": gw,
+              "generated_at": generated_at or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "source": source, "status": status, "basis": based_on or basis(data, gw), **content}
     path(gw, "json").write_text(json.dumps(report, indent=1, ensure_ascii=False) + "\n",
                                 encoding="utf-8")
     path(gw, "html").write_text(render_page(report, data, site), encoding="utf-8")
@@ -542,9 +586,9 @@ def write(gw, content, source, data, site):
 MAX_REPORTS_PER_RUN = 12   # only reached when catching up on past gameweeks
 
 
-def generate(gw, data, finals, bootstrap, site):
+def generate(gw, data, finals, bootstrap, site, status="final", cache=None):
     """Write one gameweek's report. Returns (report, problem or None)."""
-    facts = build_facts(data, finals, bootstrap, gw)
+    facts = build_facts(data, finals, bootstrap, gw, cache)
     problem = None
     try:
         content, source = ai_write(facts), "ai"
@@ -552,39 +596,68 @@ def generate(gw, data, finals, bootstrap, site):
         problem = str(exc)
         print(f"::warning::GW{gw}: AI report unavailable ({problem}); using the template version.")
         content, source = template_write(facts), "template"
-    report = write(gw, content, source, data, site)
-    print(f"Wrote the GW{gw} report ({source}): {report['headline']}")
+    report = write(gw, content, source, data, site, status)
+    print(f"Wrote the GW{gw} {status} report ({source}): {report['headline']}")
     return report, problem
 
 
-def run(data, finals, bootstrap, config, site, force=False, now=None):
+def draft_due(last_kickoff):
+    """09:15 UK on the day after the last kick-off (UTC), when a draft may be written."""
+    day = datetime.fromisoformat(last_kickoff.replace("Z", "+00:00")).astimezone(UK).date() + timedelta(days=1)
+    return datetime(day.year, day.month, day.day, *REPORT_TIME, tzinfo=UK).astimezone(timezone.utc)
+
+
+def run(data, finals, bootstrap, config, site, force=False, now=None, live=None):
     """Write the gameweek reports that are due.
 
-    Normally that's one: the latest gameweek, at 09:15 UK the day after its last
-    match (or once FPL locks the points). Earlier gameweeks without a report
-    (the first time this runs) are written too, without notifications.
+    - The latest locked gameweek: 15 minutes after the lock was seen, not before
+      09:15. A draft already written for it becomes final (no new Claude call)
+      if the scores still match, or is rewritten if they don't.
+    - Earlier gameweeks without a report (the first time this runs), quietly.
+    - A draft for the live gameweek: at 09:15 the day after its last match, if
+      FPL still hasn't locked it. live = {"gw", "last_kickoff", "cache": callable}.
 
     Returns (report_due, notify): report_due is {"gw", "due_at"} while the latest
-    report is still waiting; notify is (gw, problem) for the notification to send.
+    report is still waiting; notify is (gw, problem, kind) for the notification.
     """
     now = now or datetime.now(timezone.utc)
     start = int(config.get("reports_from_gw") or 1)
+    report_due, to_notify = None, None
     eligible = sorted(g for g in finals if g >= start and any(r["gw"] == g for r in data["results"]))
-    if not eligible:
-        return None, None
-    latest = eligible[-1]
-    due = due_at(finals[latest])
-    pending = {"gw": latest, "due_at": due.strftime("%Y-%m-%dT%H:%M:%SZ")}
-    latest_needed = force or not path(latest, "json").exists()
-    earlier = [g for g in eligible[:-1] if not path(g, "json").exists()]
+    if eligible:
+        latest = eligible[-1]
+        existing = load(latest) if path(latest, "json").exists() else None
+        was_draft = bool(existing) and existing.get("status") == "draft"
+        latest_needed = force or existing is None or was_draft
+        due = due_at(finals[latest])
+        pending = {"gw": latest, "due_at": due.strftime("%Y-%m-%dT%H:%M:%SZ")}
+        if os.environ.get("NO_REPORT"):
+            return (pending if latest_needed else None), None
+        for g in [g for g in eligible[:-1] if not path(g, "json").exists()][:MAX_REPORTS_PER_RUN]:
+            generate(g, data, finals, bootstrap, site)
+        if latest_needed:
+            if now < due and not force:
+                report_due = pending
+            elif was_draft and not force and existing.get("basis") == basis(data, latest):
+                content = {k: existing[k] for k in ("headline", "whatsapp", "sections", "model")}
+                write(latest, content, existing["source"], data, site, "final",
+                      generated_at=existing.get("generated_at"))
+                print(f"GW{latest}: FPL's results match the draft; it's now the final report.")
+                to_notify = (latest, None, "confirmed")
+            else:
+                _, problem = generate(latest, data, finals, bootstrap, site)
+                to_notify = (latest, problem, "updated" if was_draft else "final")
 
-    if os.environ.get("NO_REPORT"):
-        return (pending if latest_needed else None), None
-    for g in earlier[:MAX_REPORTS_PER_RUN]:
-        generate(g, data, finals, bootstrap, site)
-    if not latest_needed:
-        return None, None
-    if now < due and not force:
-        return pending, None
-    _, problem = generate(latest, data, finals, bootstrap, site)
-    return None, (latest, problem)
+    if (live and not to_notify and not os.environ.get("NO_REPORT") and live.get("last_kickoff")
+            and live["gw"] >= start and not path(live["gw"], "json").exists()):
+        over = now > datetime.fromisoformat(live["last_kickoff"].replace("Z", "+00:00")) + timedelta(hours=2, minutes=15)
+        if over and now >= draft_due(live["last_kickoff"]):
+            gw = live["gw"]
+            try:
+                cache = live["cache"]()
+            except FetchError as exc:
+                print(f"::warning::GW{gw} draft report skipped for now ({exc}); will retry next run.")
+            else:
+                _, problem = generate(gw, data, finals, bootstrap, site, "draft", cache=cache)
+                to_notify = (gw, problem, "draft")
+    return report_due, to_notify

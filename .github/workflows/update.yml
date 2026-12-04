@@ -32,6 +32,7 @@ jobs:
       changed: ${{ steps.commit.outputs.changed }}
       notify_gw: ${{ steps.build.outputs.notify_gw }}
       notify_problem: ${{ steps.build.outputs.notify_problem }}
+      notify_kind: ${{ steps.build.outputs.notify_kind }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -145,6 +146,7 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }} # optional extra
           NOTIFY_GW: ${{ needs.update.outputs.notify_gw }}
           NOTIFY_PROBLEM: ${{ needs.update.outputs.notify_problem }}
+          NOTIFY_KIND: ${{ needs.update.outputs.notify_kind }}
         run: python3 scripts/notify.py "$NOTIFY_GW"
 
   chain:

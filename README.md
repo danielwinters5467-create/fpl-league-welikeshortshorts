@@ -65,7 +65,7 @@ FPL doesn't keep old league tables or former members, so positions are among the
 
 **15 minutes after the refresh that first sees FPL lock the gameweek** (normally just after 9am the morning after the last match; never before 09:15, so no notifications at night), the workflow writes a report with Claude:
 the result and fines, star and flop, captaincy, transfer verdicts, the tequila match-ups and
-the season race. It's published at `reports/gwN.html`. Once the site has updated, the workflow posts the report in
+the season race. It's published at `reports/gwN.html`. If FPL hasn't locked the gameweek by 09:15, a **draft** is written from the site's own provisional scores (auto-subs included) and labelled *Draft – pending final confirmation of results from FPL*; when FPL locks it, the draft becomes final as-is if the scores match (no second Claude call), or is rewritten if they don't. Once the site has updated, the workflow posts the report in
 the repo's **"Gameweek reports"** issue and tags the repo owner, which sends a notification
 through the GitHub app and/or email. The post has a one-tap **Send to WhatsApp** link and a link
 to the report. There's no share button on the site itself. Any past gameweeks without a report
