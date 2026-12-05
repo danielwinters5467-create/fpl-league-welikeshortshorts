@@ -1957,133 +1957,69 @@
  ],
  "risk": {
   "gw": 14,
-  "basis": "projected",
+  "basis": "confirmed",
   "deadline": "2026-12-05T11:00:00Z",
   "threshold": 3,
   "players": [
    {
-    "el": 411,
-    "name": "Haaland",
-    "club": "MCI",
+    "el": 124,
+    "name": "Groß",
+    "club": "BHA",
     "fixtures": [
      {
-      "opp": "BRE",
+      "opp": "NFO",
       "home": false,
-      "kickoff": "2026-12-05T20:00:00Z"
+      "kickoff": "2026-12-05T17:30:00Z"
      }
     ],
-    "A": 14,
-    "B": 10,
+    "A": 5,
+    "B": 1,
     "net": 4,
     "owners": {
      "A": [
       [
        "Daniel Winters",
-       2
-      ],
-      [
-       "Mark Smith",
-       2
+       1
       ],
       [
        "Billy James",
-       2
+       1
       ],
       [
        "Harry James",
-       2
-      ],
-      [
-       "Ryan Skingle",
-       2
+       1
       ],
       [
        "Adam Knauer",
-       2
+       1
       ],
       [
        "James Ward",
-       2
+       1
       ]
      ],
      "B": [
       [
-       "Sam Ovens",
-       2
-      ],
-      [
-       "James Harvey",
-       2
-      ],
-      [
-       "Bradley Padget",
-       2
-      ],
-      [
-       "Jack Sutton",
-       1
-      ],
-      [
        "John Brassel",
        1
-      ],
-      [
-       "Harry Davies",
-       1
-      ],
-      [
-       "James Emerton",
-       1
       ]
      ]
     }
    },
    {
-    "el": 496,
-    "name": "Kinsky",
-    "club": "TOT",
+    "el": 379,
+    "name": "Isak",
+    "club": "LIV",
     "fixtures": [
      {
-      "opp": "ARS",
-      "home": true,
-      "kickoff": "2026-12-06T16:30:00Z"
-     }
-    ],
-    "A": 0,
-    "B": 3,
-    "net": -3,
-    "owners": {
-     "A": [],
-     "B": [
-      [
-       "James Harvey",
-       1
-      ],
-      [
-       "Jack Sutton",
-       1
-      ],
-      [
-       "James Emerton",
-       1
-      ]
-     ]
-    }
-   },
-   {
-    "el": 1,
-    "name": "Raya",
-    "club": "ARS",
-    "fixtures": [
-     {
-      "opp": "TOT",
+      "opp": "CHE",
       "home": false,
-      "kickoff": "2026-12-06T16:30:00Z"
+      "kickoff": "2026-12-05T12:30:00Z"
      }
     ],
-    "A": 6,
-    "B": 3,
-    "net": 3,
+    "A": 5,
+    "B": 8,
+    "net": -3,
     "owners": {
      "A": [
       [
@@ -2091,14 +2027,6 @@
        1
       ],
       [
-       "Mark Smith",
-       1
-      ],
-      [
-       "Billy James",
-       1
-      ],
-      [
        "Harry James",
        1
       ],
@@ -2109,20 +2037,32 @@
       [
        "Adam Knauer",
        1
+      ],
+      [
+       "James Ward",
+       1
       ]
      ],
      "B": [
       [
-       "Sam Ovens",
+       "Bradley Padget",
+       1
+      ],
+      [
+       "Jack Sutton",
        1
       ],
       [
        "John Brassel",
-       1
+       2
       ],
       [
        "Harry Davies",
-       1
+       2
+      ],
+      [
+       "James Emerton",
+       2
       ]
      ]
     }
@@ -2672,19 +2612,19 @@
   }
  },
  "gw_captains": {
-  "gw": 13,
-  "status": "final",
-  "next_deadline": "2026-12-05T11:00:00Z",
+  "gw": 14,
+  "status": "live",
+  "next_deadline": null,
   "rows": [
    {
     "id": 4826712,
     "name": "Daniel Winters",
     "team": "A",
-    "captain": "Haaland",
-    "vice": "Isak",
+    "captain": "Tavernier",
+    "vice": "Haaland",
     "triple": false,
-    "pts": 8,
-    "total": 16,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
@@ -2692,10 +2632,10 @@
     "name": "Mark Smith",
     "team": "A",
     "captain": "Haaland",
-    "vice": "Marmoush",
+    "vice": "King",
     "triple": false,
-    "pts": 8,
-    "total": 16,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
@@ -2705,8 +2645,8 @@
     "captain": "Haaland",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 8,
-    "total": 16,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
@@ -2716,19 +2656,19 @@
     "captain": "Haaland",
     "vice": "Isak",
     "triple": false,
-    "pts": 8,
-    "total": 16,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
     "id": 408318,
     "name": "Ryan Skingle",
     "team": "A",
-    "captain": "Haaland",
-    "vice": "Palmer",
+    "captain": "B.Fernandes",
+    "vice": "Calvert-Lewin",
     "triple": false,
-    "pts": 8,
-    "total": 16,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
@@ -2738,19 +2678,19 @@
     "captain": "Haaland",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 8,
-    "total": 16,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
     "id": 6025190,
     "name": "James Ward",
     "team": "A",
-    "captain": "Haaland",
-    "vice": "Evanilson",
+    "captain": "Evanilson",
+    "vice": "Haaland",
     "triple": false,
-    "pts": 8,
-    "total": 16,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
@@ -2758,10 +2698,10 @@
     "name": "Sam Ovens",
     "team": "B",
     "captain": "Haaland",
-    "vice": "Wirtz",
+    "vice": "Silva",
     "triple": false,
-    "pts": 8,
-    "total": 16,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
@@ -2771,30 +2711,30 @@
     "captain": "Haaland",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 8,
-    "total": 16,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
     "id": 2746708,
     "name": "Bradley Padget",
     "team": "B",
-    "captain": "Haaland",
-    "vice": "Palmer",
+    "captain": "B.Fernandes",
+    "vice": "Haaland",
     "triple": false,
-    "pts": 8,
-    "total": 16,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
     "id": 2401215,
     "name": "Jack Sutton",
     "team": "B",
-    "captain": "Rogers",
+    "captain": "Tavernier",
     "vice": "Haaland",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
@@ -2804,15 +2744,15 @@
     "captain": "Isak",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
     "id": 4891707,
     "name": "Harry Davies",
     "team": "B",
-    "captain": "Van Hecke",
+    "captain": "Isak",
     "vice": "Haaland",
     "triple": false,
     "pts": 0,
@@ -2826,69 +2766,82 @@
     "captain": "Isak",
     "vice": "Enzo",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    }
   ],
   "totals": {
-   "A": 112,
-   "B": 60
+   "A": 0,
+   "B": 0
   },
   "players": [
    {
     "name": "Haaland",
     "club": "MCI",
-    "pts": 8,
-    "A": 7,
-    "B": 3,
+    "pts": 0,
+    "A": 4,
+    "B": 2,
     "fixtures": [
      {
-      "opp": "LEE",
-      "home": true
+      "opp": "BRE",
+      "home": false
      }
     ]
    },
    {
     "name": "Isak",
     "club": "LIV",
-    "pts": 2,
-    "A": 0,
-    "B": 2,
-    "fixtures": [
-     {
-      "opp": "SUN",
-      "home": true
-     }
-    ]
-   },
-   {
-    "name": "Rogers",
-    "club": "CHE",
-    "pts": 2,
-    "A": 0,
-    "B": 1,
-    "fixtures": [
-     {
-      "opp": "CRY",
-      "home": true
-     }
-    ]
-   },
-   {
-    "name": "Van Hecke",
-    "club": "TOT",
     "pts": 0,
     "A": 0,
+    "B": 3,
+    "fixtures": [
+     {
+      "opp": "CHE",
+      "home": false
+     }
+    ]
+   },
+   {
+    "name": "B.Fernandes",
+    "club": "MUN",
+    "pts": 0,
+    "A": 1,
     "B": 1,
     "fixtures": [
      {
-      "opp": "FUL",
+      "opp": "COV",
+      "home": true
+     }
+    ]
+   },
+   {
+    "name": "Tavernier",
+    "club": "BOU",
+    "pts": 0,
+    "A": 1,
+    "B": 1,
+    "fixtures": [
+     {
+      "opp": "HUL",
+      "home": true
+     }
+    ]
+   },
+   {
+    "name": "Evanilson",
+    "club": "BOU",
+    "pts": 0,
+    "A": 1,
+    "B": 0,
+    "fixtures": [
+     {
+      "opp": "HUL",
       "home": true
      }
     ]
    }
   ]
  },
- "generated": "2026-12-05T10:44:16Z"
+ "generated": "2026-12-05T11:45:53Z"
 }
