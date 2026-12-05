@@ -1207,8 +1207,9 @@
         <h2>${tvMode === 'worst' ? 'Worst' : 'Best'} transfers of the season</h2>
         <div class="tv-switches">${seg('tv', tvMode, [['worst', 'Worst'], ['best', 'Best']])}${seg('tvw', tvWeeks, Object.keys(all).map(k => [k, `${k} week${k === '1' ? '' : 's'}`]))}</div>
         <p class="lead">${T.weeks === 1
-          ? 'Each transfer judged on the gameweek it was made: what the player bought scored minus the player sold, less a share of any hit that week.'
-          : `Each transfer judged over ${T.weeks} gameweeks (the week it was made and the next ${T.weeks - 1}): what the player bought scored minus the player sold, less a share of any hit.${T.pending ? ` ${T.pending} recent transfer${T.pending > 1 ? 's' : ''} join once ${T.weeks} weeks have passed.` : ''}`} Only transfers where <b>both players played</b> in ${T.weeks === 1 ? 'that week' : `all ${T.weeks} weeks`} count, so forced moves like selling an injured player don’t.${T.didnt_play ? ` (${T.didnt_play} left out for that reason.)` : ''} Free Hit weeks and benched goalkeeper swaps aren’t counted either.</p>
+          ? 'Each transfer is judged on the gameweek it was made: what the player bought scored minus the player sold, less a share of any hit that week.'
+          : `Each transfer is judged over ${T.weeks} gameweeks (the week it was made and the next ${T.weeks - 1}): what the player bought scored minus the player sold, less a share of any hit.${T.pending ? ` ${T.pending} recent transfer${T.pending > 1 ? 's' : ''} join once ${T.weeks} weeks have passed.` : ''}`}</p>
+        <p class="lead"><b>Excludes injured players:</b> a transfer only counts if both players played at least one minute ${T.weeks === 1 ? 'that week' : `in all ${T.weeks} weeks`}, so selling an injured, suspended or dropped player isn’t judged as a bad (or good) transfer${T.didnt_play ? ` (${T.didnt_play} transfers left out)` : ''}. Free Hit weeks and goalkeeper swaps where the new keeper was benched are left out too.</p>
         ${list.length ? `<ol class="tv-list">${list.map(row).join('')}</ol>` : '<p class="empty">No transfers judged yet.</p>'}
       </div>`;
     }
