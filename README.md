@@ -49,9 +49,10 @@ Every page shows when the data was last refreshed.
   2 points or fewer. Missed = points lost against the best captain choice in their own team.
 - **Transfers**: the hits table (number of −4s taken, their cost, and the return: what the
   players brought in scored minus the players sold that week, after the hit), plus the
-  **worst and best transfers of the season**: each transfer judged on the gameweek it was made,
-  points of the player bought minus the player sold, less a share of any hit that week. Free Hit
-  weeks and goalkeeper swaps where the new keeper was benched aren't counted.
+  **worst and best transfers of the season**, in two views: **1 week** (the gameweek the
+  transfer was made) and **3 weeks** (that gameweek and the next two). Each is points of the
+  player bought minus the player sold over those weeks, less a share of any hit that week. Free
+  Hit weeks and goalkeeper swaps where the new keeper was benched aren't counted.
 - **Mavericks**: points from starters owned by under 10% of all FPL managers that gameweek
   (captain multiplier counts).
 - **Risk & opportunity**: each starter counts 1, captain 2, triple captain 3; a player is

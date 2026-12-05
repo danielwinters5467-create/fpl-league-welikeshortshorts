@@ -404,7 +404,8 @@
     /* Transfer verdicts */
     .tv { border-top: 1px solid var(--line); padding: 2px 16px 14px; }
     .tv > h2 { font-size: 15px; font-weight: 700; margin: 14px 0 8px; }
-    .tv-switch { margin: 0 0 8px; max-width: 220px; }
+    .tv-switches { display: flex; gap: 8px; margin: 0 0 8px; }
+    .tv-switch { margin: 0; flex: 1; }
     .tv .lead { margin: 0 0 8px; font-size: 12.5px; color: var(--muted); }
     .tv-list { list-style: none; margin: 0; padding: 0; }
     .tv-list li { padding: 8px 0; border-top: 1px solid var(--line); }
@@ -1191,22 +1192,23 @@
       </div>`;
     }
 
-    let tvMode = 'worst';
+    let tvMode = 'worst', tvWeeks = '1';
     function transfersHtml() {
-      const T = S.transfers;
-      if (!T) return '';
-      const list = T[tvMode];
+      const all = S.transfers;
+      if (!all || !all[tvWeeks]) return '';
+      const T = all[tvWeeks], list = T[tvMode];
       const row = x => `<li>
           <div class="tv-top"><span class="tv-who"><span class="tag ${tclass(x.team)}">${esc(team(x.team).short || x.team)}</span><b>${esc(x.name)}</b> · GW${x.gw}${x.wildcard ? ' (Wildcard)' : ''}</span><b class="tv-gain ${x.gain < 0 ? 'neg' : 'pos'}">${signed(x.gain)}</b></div>
-          <div class="tv-move">Sold <b>${esc(x.out)}</b> (${x.out_pts} pts) for <b>${esc(x.in)}</b> (${x.in_pts} pts)${x.hit ? ` · ${minus(x.hit)} hit share` : ''}</div>
+          <div class="tv-move">Sold <b>${esc(x.out)}</b> (${x.out_pts} pts) for <b>${esc(x.in)}</b> (${x.in_pts} pts)${T.weeks > 1 ? ` over GW${x.gw}–${x.gw + T.weeks - 1}` : ''}${x.hit ? ` · ${minus(x.hit)} hit share` : ''}</div>
         </li>`;
+      const seg = (attr, cur, opts) => `<div class="subtabs tv-switch" role="tablist">${opts.map(([v, label]) =>
+        `<button type="button" role="tab" data-${attr}="${v}" aria-selected="${v === cur}">${label}</button>`).join('')}</div>`;
       return `<div class="tv">
         <h2>${tvMode === 'worst' ? 'Worst' : 'Best'} transfers of the season</h2>
-        <div class="subtabs tv-switch" role="tablist" aria-label="Worst or best">
-          <button type="button" role="tab" data-tv="worst" aria-selected="${tvMode === 'worst'}">Worst</button>
-          <button type="button" role="tab" data-tv="best" aria-selected="${tvMode === 'best'}">Best</button>
-        </div>
-        <p class="lead">Each transfer is judged on the gameweek it was made: what the player bought scored minus the player sold, less a share of any hit that week. Free Hit weeks and benched goalkeeper swaps aren’t counted.</p>
+        <div class="tv-switches">${seg('tv', tvMode, [['worst', 'Worst'], ['best', 'Best']])}${seg('tvw', tvWeeks, Object.keys(all).map(k => [k, `${k} week${k === '1' ? '' : 's'}`]))}</div>
+        <p class="lead">${T.weeks === 1
+          ? 'Each transfer judged on the gameweek it was made: what the player bought scored minus the player sold, less a share of any hit that week.'
+          : `Each transfer judged over ${T.weeks} gameweeks (the week it was made and the next ${T.weeks - 1}): what the player bought scored minus the player sold, less a share of any hit.${T.pending ? ` ${T.pending} recent transfer${T.pending > 1 ? 's' : ''} join once ${T.weeks} weeks have passed.` : ''}`} Free Hit weeks and benched goalkeeper swaps aren’t counted.</p>
         ${list.length ? `<ol class="tv-list">${list.map(row).join('')}</ol>` : '<p class="empty">No transfers judged yet.</p>'}
       </div>`;
     }
@@ -1370,6 +1372,8 @@
     $('#stats-body').addEventListener('click', e => {
       const tv = e.target.closest('button[data-tv]');
       if (tv) { tvMode = tv.dataset.tv; renderStats(); return; }
+      const tvw = e.target.closest('button[data-tvw]');
+      if (tvw) { tvWeeks = tvw.dataset.tvw; renderStats(); return; }
       const sb = e.target.closest('button[data-ssort]');
       if (sb) {
         const k = sb.dataset.ssort, st = statSort[statsSub];

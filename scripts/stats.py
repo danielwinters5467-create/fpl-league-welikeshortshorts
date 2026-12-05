@@ -315,16 +315,21 @@ def build_to_play(data, pl, fixtures, gw, teams, lineups, live_pts):
 
 
 
-def build_transfer_verdicts(data, finals, pl):
-    """Every transfer judged on the gameweek it was made: what the player bought
-    scored minus the player sold, less a share of any hit taken that week.
+TRANSFER_WINDOWS = (1, 3)   # judge transfers over 1 gameweek and over 3
+
+
+def build_transfer_verdicts(data, finals, pl, windows=TRANSFER_WINDOWS):
+    """Every transfer judged over 1 gameweek (the week it was made) and over 3
+    (that week and the next two): what the player bought scored minus the
+    player sold over those weeks, less a share of any hit taken that week.
     Free Hit weeks, moves undone before the deadline (common on Wildcards) and
-    goalkeeper swaps where the new keeper went on the bench aren't counted."""
+    goalkeeper swaps where the new keeper went on the bench aren't counted. A
+    transfer joins a view once all of its weeks have finished."""
     name = lambda el: pl.get(el, {}).get("name", f"#{el}")
     is_gk = lambda el: pl.get(el, {}).get("pos") == 1
     pts = lambda el, g: int((finals[g].get("all_pts") or {}).get(str(el),
                             finals[g]["elements"].get(str(el), {}).get("pts", 0)))
-    items = []
+    moves = []
     for m in data["managers"]:
         for g in sorted(finals):
             team = finals[g]["managers"].get(str(m["id"]))
@@ -337,13 +342,21 @@ def build_transfer_verdicts(data, finals, pl):
                     continue  # undone before the deadline
                 if is_gk(el_in) and is_gk(el_out) and position[el_in] > 11:
                     continue  # benched goalkeeper swap
-                p_in, p_out = pts(el_in, g), pts(el_out, g)
-                items.append({
-                    "gw": g, "id": m["id"], "name": m["name"], "team": m["team"],
-                    "in": name(el_in), "out": name(el_out), "in_pts": p_in, "out_pts": p_out,
-                    "hit": round(hit, 1), "gain": round(p_in - p_out - hit),
-                    "wildcard": team.get("chip") == "wildcard",
-                })
-    worst = sorted(items, key=lambda x: (x["gain"], x["gw"]))[:10]
-    best = sorted(items, key=lambda x: (-x["gain"], x["gw"]))[:10]
-    return {"judged": len(items), "worst": worst, "best": best}
+                moves.append((m, g, el_in, el_out, hit, team.get("chip") == "wildcard"))
+    out = {}
+    for n in windows:
+        items, pending = [], 0
+        for m, g, el_in, el_out, hit, wildcard in moves:
+            weeks = [g + i for i in range(n)]
+            if not all(w in finals for w in weeks):
+                pending += 1
+                continue
+            p_in = sum(pts(el_in, w) for w in weeks)
+            p_out = sum(pts(el_out, w) for w in weeks)
+            items.append({"gw": g, "id": m["id"], "name": m["name"], "team": m["team"],
+                          "in": name(el_in), "out": name(el_out), "in_pts": p_in, "out_pts": p_out,
+                          "hit": round(hit, 1), "gain": round(p_in - p_out - hit), "wildcard": wildcard})
+        out[str(n)] = {"weeks": n, "judged": len(items), "pending": pending,
+                       "worst": sorted(items, key=lambda x: (x["gain"], x["gw"]))[:10],
+                       "best": sorted(items, key=lambda x: (-x["gain"], x["gw"]))[:10]}
+    return out
