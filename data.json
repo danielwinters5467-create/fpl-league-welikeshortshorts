@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-04T12:59:41Z",
+  "last_updated": "2026-12-05T10:26:26Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-05T00:00:51Z"
+  "last_checked": "2026-12-05T10:26:26Z"
  },
  "status": {
   "ok": true,
@@ -23,6 +23,7 @@
   "next_deadline": "2026-12-05T11:00:00Z",
   "next_stake": 5,
   "rollover_from": [],
+  "to_play": null,
   "last_kickoff": null,
   "report_due": null
  },
