@@ -2634,8 +2634,8 @@
     "captain": "Haaland",
     "vice": "King",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2645,8 +2645,8 @@
     "captain": "Haaland",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2656,8 +2656,8 @@
     "captain": "Haaland",
     "vice": "Isak",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2678,8 +2678,8 @@
     "captain": "Haaland",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2700,8 +2700,8 @@
     "captain": "Haaland",
     "vice": "Silva",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2711,8 +2711,8 @@
     "captain": "Haaland",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -2772,14 +2772,14 @@
    }
   ],
   "totals": {
-   "A": 48,
-   "B": 52
+   "A": 104,
+   "B": 80
   },
   "players": [
    {
     "name": "Haaland",
     "club": "MCI",
-    "pts": 1,
+    "pts": 8,
     "A": 4,
     "B": 2,
     "fixtures": [
@@ -2843,5 +2843,5 @@
    }
   ]
  },
- "generated": "2026-12-05T20:08:06Z"
+ "generated": "2026-12-05T20:58:26Z"
 }
