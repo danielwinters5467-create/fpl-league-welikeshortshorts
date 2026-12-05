@@ -245,6 +245,7 @@ def fetch_fixtures():
     return [
         {"event": f.get("event"), "h": int(f["team_h"]), "a": int(f["team_a"]),
          "kickoff": f.get("kickoff_time"), "finished": bool(f.get("finished")),
+         "started": bool(f.get("started")),
          "over": bool(f.get("finished") or f.get("finished_provisional"))}
         for f in get_json("/fixtures/")
     ]

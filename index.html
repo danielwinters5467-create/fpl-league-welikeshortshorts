@@ -372,6 +372,35 @@
     .hist th .lv { display: block; font-size: 9px; font-weight: 800; color: var(--live); letter-spacing: .04em; }
     .hist thead .c-name, .hist thead .c-tot { z-index: 3; }
 
+    /* Still to play */
+    #hero.tappable { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    #hero.tappable:focus-visible { outline: 2px solid var(--a); outline-offset: 2px; }
+    .tap-line {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      margin: 10px 0 0; padding: 9px 12px; border-radius: 10px; background: var(--sunk);
+      border: 1px solid var(--line); font-size: 13.5px; font-variant-numeric: tabular-nums;
+    }
+    .tap-cta { font-weight: 700; white-space: nowrap; }
+    .tp-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 14px 0 6px; }
+    .tp-card {
+      display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left;
+      border: 1px solid var(--line); background: var(--sunk); border-radius: 12px; padding: 10px 12px;
+      cursor: pointer; -webkit-tap-highlight-color: transparent;
+    }
+    .tp-card b { font-size: 24px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+    .tp-card > span:last-child { font-size: 12px; color: var(--muted); }
+    .tp-card.on.a { border-color: var(--a); box-shadow: inset 0 0 0 1px var(--a); }
+    .tp-card.on.b { border-color: var(--b); box-shadow: inset 0 0 0 1px var(--b); }
+    .tp-h { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; margin: 14px 0 4px; }
+    .tp-list { list-style: none; margin: 0; padding: 0; }
+    .tp-list li { padding: 8px 0; border-top: 1px solid var(--line); }
+    .tp-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+    .tp-name { min-width: 0; }
+    .tp-fx { font-size: 12.5px; color: var(--muted); }
+    .tp-when { font-size: 12.5px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .tp-who { font-size: 12.5px; color: var(--muted); margin-top: 2px; line-height: 1.4; }
+    .tp-cnt { font-weight: 700; color: var(--text); }
+
     /* Report card */
     .rep-eyebrow { display: flex; justify-content: space-between; gap: 8px; margin: 0 0 6px; font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
     .card > h2.rep-head { display: block; font-size: 18px; line-height: 1.3; margin: 0 0 8px; letter-spacing: -.01em; }
@@ -712,6 +741,14 @@
       if (live) lines.push('<li><span class="ico">ⓘ</span><span>Provisional: live points with captain, chips and auto-subs (made once a player’s match is over and he hasn’t played). Official points once FPL locks the gameweek, normally 9am the morning after the last match.</span></li>');
       if (r.status === 'finished') lines.push('<li><span class="ico">ⓘ</span><span>Gameweek finished; FPL hasn’t confirmed the final data yet.</span></li>');
       if (nextLine) lines.push(nextLine);
+      const tp = live && g.to_play;
+      el.classList.toggle('tappable', !!tp);
+      if (tp) {
+        el.setAttribute('role', 'button'); el.setAttribute('tabindex', '0');
+        el.setAttribute('aria-label', `Gameweek ${r.gw}: show who is still to play`);
+      } else { el.removeAttribute('role'); el.removeAttribute('tabindex'); el.removeAttribute('aria-label'); }
+      const left = k => tp[k].picks_left + tp[k].picks_playing;
+      const tapLine = tp ? `<p class="tap-line"><span>Players left: <b>${left('A')}</b> ${esc(team('A').short || 'A')} · <b>${left('B')}</b> ${esc(team('B').short || 'B')}</span><span class="tap-cta">See who ›</span></p>` : '';
       el.innerHTML = `
         <div class="hero-top"><h2>Gameweek ${r.gw}</h2>${badge}</div>
         <div class="score">${side('A')}<span class="vs">v</span>${side('B')}</div>
@@ -719,7 +756,47 @@
           <span class="a" style="flex:${total ? Math.max(A, 0) : 1}"></span><span class="b" style="flex:${total ? Math.max(B, 0) : 1}"></span>
         </div>
         <p class="verdict">${verdict}</p>
+        ${tapLine}
         <ul class="hero-lines">${lines.join('')}</ul>`;
+    }
+
+    /* ---------- Still to play (tap the live GW card) ---------- */
+    let tpTeam = 'A', sheetMode = null;
+    const ukKick = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'short', hour: '2-digit', minute: '2-digit' });
+    const kick = iso => (iso ? ukKick.format(new Date(iso)).replace(',', '') : 'TBC');
+    function openToPlay(refreshOnly = false) {
+      const tp = D.gameweek.to_play, g = D.gameweek.hero_gw;
+      if (!tp) return;
+      const T = tp[tpTeam];
+      const row = p => {
+        const fx = p.fixtures.map(f => `${f.opp} (${f.home ? 'H' : 'A'})`).join(', ');
+        const when = p.state === 'playing' ? `<b>${p.pts} pts so far</b>` : esc(kick(p.fixtures[0].kickoff));
+        const who = p.managers.map(([n, m]) => esc(n) + (m === 3 ? ' (TC)' : m === 2 ? ' (C)' : '')).join(', ');
+        return `<li>
+          <div class="tp-top"><span class="tp-name"><b>${esc(p.name)}</b> <span class="tp-fx">${esc(p.club)} v ${esc(fx)}</span></span><span class="tp-when">${when}</span></div>
+          <div class="tp-who"><span class="tp-cnt">${p.owners} own${p.captains ? ` · ${p.captains} captain${p.captains > 1 ? 's' : ''}` : ''}</span> ${who}</div>
+        </li>`;
+      };
+      const playing = T.players.filter(p => p.state === 'playing'), upcoming = T.players.filter(p => p.state === 'to_play');
+      const card = k => `<button type="button" class="tp-card ${tclass(k)}${k === tpTeam ? ' on' : ''}" data-tpteam="${k}" aria-pressed="${k === tpTeam}">
+          <span class="tname ${tclass(k)}"><i class="sw"></i><span>${esc(team(k).name)}</span></span>
+          <b>${tp[k].picks_left + tp[k].picks_playing}</b><span>players left: ${tp[k].picks_playing ? `${tp[k].picks_playing} playing now, ` : ''}${tp[k].picks_left} to kick off${tp[k].captains_left ? ` · ${tp[k].captains_left} captain${tp[k].captains_left > 1 ? 's' : ''}` : ''}</span>
+        </button>`;
+      $('#sheet-body').innerHTML = `
+        <div class="grab" aria-hidden="true"></div>
+        <div class="sheet-head">
+          <div><h2 id="sheet-title">GW${g}: still to play</h2>
+          <p>Counts are player picks (a captain counts twice) · refreshed every 30 minutes</p></div>
+          <button type="button" class="close" aria-label="Close">✕</button>
+        </div>
+        <div class="tp-cards">${card('A')}${card('B')}</div>
+        ${playing.length ? `<h3 class="tp-h">Playing now</h3><ol class="tp-list">${playing.map(row).join('')}</ol>` : ''}
+        ${upcoming.length ? `<h3 class="tp-h">Still to play</h3><ol class="tp-list">${upcoming.map(row).join('')}</ol>` : ''}
+        ${!playing.length && !upcoming.length ? `<p class="empty">Everyone in ${esc(team(tpTeam).name)} has played.</p>` : ''}`;
+      sheetMode = 'toplay';
+      const dlg = $('#sheet');
+      if (!refreshOnly) { if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', ''); }
+      $('.close', dlg).addEventListener('click', () => dlg.close ? dlg.close() : dlg.removeAttribute('open'));
     }
 
     /* ---------- Season total ---------- */
@@ -1170,6 +1247,7 @@
     function openManager(id) {
       const m = D.managers.find(x => x.id === id);
       if (!m) return;
+      sheetMode = 'manager';
       const maxNet = Math.max(1, ...D.managers.flatMap(x => x.history.map(h => h.net)));
       const res = new Map(D.results.map(r => [r.gw, r]));
       const rows = [...m.history].reverse().map(h => {
@@ -1298,7 +1376,16 @@
       const tr = e.target.closest('tbody tr');
       if (tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openManager(+tr.dataset.id); }
     });
-    $('#sheet').addEventListener('click', e => { if (e.target.id === 'sheet') e.target.close(); });
+    $('#sheet').addEventListener('click', e => {
+      if (e.target.id === 'sheet') { e.target.close(); return; }
+      const b = e.target.closest('button[data-tpteam]');
+      if (b) { tpTeam = b.dataset.tpteam; openToPlay(true); }
+    });
+    $('#sheet').addEventListener('close', () => { sheetMode = null; });
+    $('#hero').addEventListener('click', () => { if ($('#hero').classList.contains('tappable')) openToPlay(); });
+    $('#hero').addEventListener('keydown', e => {
+      if ((e.key === 'Enter' || e.key === ' ') && $('#hero').classList.contains('tappable')) { e.preventDefault(); openToPlay(); }
+    });
     window.addEventListener('hashchange', () => show(...route(), false));
     $('#season').addEventListener('click', e => {
       const b = e.target.closest('#race button[data-gw]');
@@ -1358,6 +1445,7 @@
       renderAlltime();
       renderH2H();
       if (!$('#view-stats').hidden) renderStats();
+      if (sheetMode === 'toplay' && $('#sheet').open) openToPlay(true);
     }
 
     async function load() {

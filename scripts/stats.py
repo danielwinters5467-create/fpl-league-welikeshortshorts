@@ -260,3 +260,54 @@ def build_risk(data, pl, fixtures, ctx):
     flagged.sort(key=lambda x: (-abs(x["net"]), x["name"]))
     return {"gw": gw, "basis": basis, "deadline": ctx.get("deadline"),
             "threshold": RISK_THRESHOLD, "players": flagged}
+
+
+def build_to_play(data, pl, fixtures, gw, teams, lineups, live_pts):
+    """Who is still to play in the live gameweek, for each team.
+
+    Uses the effective line-ups (auto-subs and armband applied). A player is
+    "playing" while one of his matches is in progress, "to_play" while he has
+    a match still to kick off, and drops off once all his matches are over.
+    """
+    club_name = {info["club_id"]: info["club"] for info in pl.values()}
+    by_club = defaultdict(list)
+    for f in fixtures:
+        if f["event"] == gw:
+            by_club[f["h"]].append((f, f["a"], True))
+            by_club[f["a"]].append((f, f["h"], False))
+    names = {m["id"]: m["name"] for m in data["managers"]}
+    out = {}
+    for key in ("A", "B"):
+        players_ = {}
+        for eid in data["teams"][key]["manager_ids"]:
+            team, lu = teams.get(str(eid)), lineups.get(str(eid))
+            if not team or not lu:
+                continue
+            for el, mult in lu["mult"].items():
+                if mult <= 0:
+                    continue
+                info = pl.get(el, {"name": f"#{el}", "club": "", "club_id": 0})
+                games = by_club.get(info["club_id"], [])
+                playing = [g for g in games if g[0]["started"] and not g[0]["over"]]
+                upcoming = [g for g in games if not g[0]["started"]]
+                if not playing and not upcoming:
+                    continue
+                row = players_.setdefault(el, {
+                    "name": info["name"], "club": info["club"],
+                    "state": "playing" if playing else "to_play",
+                    "fixtures": [{"opp": club_name.get(opp, "?"), "home": home, "kickoff": f["kickoff"]}
+                                 for f, opp, home in sorted(playing + upcoming, key=lambda g: g[0]["kickoff"] or "")],
+                    "pts": int(live_pts.get(el, 0)), "owners": 0, "captains": 0, "picks": 0, "managers": []})
+                row["owners"] += 1
+                row["picks"] += mult
+                row["captains"] += 1 if mult >= 2 else 0
+                row["managers"].append([names.get(eid, "?"), mult])
+        rows = sorted(players_.values(), key=lambda r: (r["state"] != "playing",
+                                                         r["fixtures"][0]["kickoff"] or "", -r["picks"], r["name"]))
+        out[key] = {
+            "players": rows,
+            "picks_left": sum(r["picks"] for r in rows if r["state"] == "to_play"),
+            "picks_playing": sum(r["picks"] for r in rows if r["state"] == "playing"),
+            "captains_left": sum(r["captains"] for r in rows),
+        }
+    return out

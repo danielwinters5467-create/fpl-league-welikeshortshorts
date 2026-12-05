@@ -741,6 +741,10 @@ def main() -> int:
 
     data = build_data(config, teams_cfg, league_name, members, bootstrap,
                       histories, provisional, live_gw, issues)
+    # Who's still to play in the live gameweek (the Battle page's live card).
+    data["gameweek"]["to_play"] = (
+        stats_mod.build_to_play(data, stats_mod.players(bootstrap), fixtures, live_gw,
+                                live_teams, lineups, live_pts) if live_gw else None)
     # Last kick-off of the live gameweek (the schedule uses it to know when the
     # matches are over and FPL's 9am lock is next).
     data["gameweek"]["last_kickoff"] = max((f["kickoff"] for f in gw_fixtures if f["kickoff"]),
