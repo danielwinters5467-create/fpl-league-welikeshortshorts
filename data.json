@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-05T14:18:45Z",
+  "last_updated": "2026-12-05T14:47:44Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-05T14:18:45Z"
+  "last_checked": "2026-12-05T14:47:44Z"
  },
  "status": {
   "ok": true,
@@ -26,158 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "Isak",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CHE",
-        "home": false,
-        "kickoff": "2026-12-05T12:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 5,
-      "captains": 0,
-      "picks": 5,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Wirtz",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CHE",
-        "home": false,
-        "kickoff": "2026-12-05T12:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Jacquet",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CHE",
-        "home": false,
-        "kickoff": "2026-12-05T12:30:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Rogers",
-      "club": "CHE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "LIV",
-        "home": true,
-        "kickoff": "2026-12-05T12:30:00Z"
-       }
-      ],
-      "pts": 3,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Szoboszlai",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CHE",
-        "home": false,
-        "kickoff": "2026-12-05T12:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Billy James",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Virgil",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CHE",
-        "home": false,
-        "kickoff": "2026-12-05T12:30:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Billy James",
-        1
-       ]
-      ]
-     },
      {
       "name": "Tavernier",
       "club": "BOU",
@@ -1002,157 +850,11 @@
      }
     ],
     "picks_left": 73,
-    "picks_playing": 11,
+    "picks_playing": 0,
     "captains_left": 7
    },
    "B": {
     "players": [
-     {
-      "name": "Isak",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CHE",
-        "home": false,
-        "kickoff": "2026-12-05T12:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 5,
-      "captains": 3,
-      "picks": 8,
-      "managers": [
-       [
-        "Bradley Padget",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "John Brassel",
-        2
-       ],
-       [
-        "Harry Davies",
-        2
-       ],
-       [
-        "James Emerton",
-        2
-       ]
-      ]
-     },
-     {
-      "name": "Jacquet",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CHE",
-        "home": false,
-        "kickoff": "2026-12-05T12:30:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 3,
-      "captains": 0,
-      "picks": 3,
-      "managers": [
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Rogers",
-      "club": "CHE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "LIV",
-        "home": true,
-        "kickoff": "2026-12-05T12:30:00Z"
-       }
-      ],
-      "pts": 3,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "John Brassel",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Szoboszlai",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CHE",
-        "home": false,
-        "kickoff": "2026-12-05T12:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Wirtz",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CHE",
-        "home": false,
-        "kickoff": "2026-12-05T12:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ]
-      ]
-     },
      {
       "name": "Tavernier",
       "club": "BOU",
@@ -1857,8 +1559,8 @@
      }
     ],
     "picks_left": 67,
-    "picks_playing": 17,
-    "captains_left": 7
+    "picks_playing": 0,
+    "captains_left": 4
    }
   },
   "last_kickoff": "2026-12-06T16:30:00Z",
