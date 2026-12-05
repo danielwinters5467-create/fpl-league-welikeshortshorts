@@ -12,6 +12,8 @@ The bar along the bottom has five sections:
 - **Battle**: the current gameweek (Live/Provisional, Finished or Confirmed), the latest
   gameweek report, the season-total race, the weekly head-to-head record, and every
   gameweek newest first. Tap a gameweek for each manager's points or that week's report.
+  While a gameweek is live, tap its card to see who's still to play (and playing now) for
+  each team, with kick-off times and how many own and captain each player.
 - **Tables**: the **Live table** (all 14 managers with this GW's points, season total, hits,
   rank and fines), **History** (every manager's points for every gameweek, weekly or as a
   running total) and **All-time** (average finish and average points over past seasons).
