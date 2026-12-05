@@ -2131,8 +2131,9 @@
  },
  "transfers": {
   "window": 3,
-  "judged": 241,
+  "judged": 207,
   "pending": 35,
+  "skipped_gk": 7,
   "worst": [
    {
     "gw": 11,
@@ -2143,6 +2144,7 @@
     "out": "Barnes",
     "in_pts": 6,
     "out_pts": 31,
+    "weeks": 3,
     "hit": 1.3,
     "gain": -26,
     "wildcard": false
@@ -2156,6 +2158,7 @@
     "out": "Barnes",
     "in_pts": 12,
     "out_pts": 31,
+    "weeks": 3,
     "hit": 0.0,
     "gain": -19,
     "wildcard": false
@@ -2169,35 +2172,10 @@
     "out": "Semenyo",
     "in_pts": 6,
     "out_pts": 23,
+    "weeks": 3,
     "hit": 0.0,
     "gain": -17,
     "wildcard": false
-   },
-   {
-    "gw": 6,
-    "id": 4826712,
-    "name": "Daniel Winters",
-    "team": "A",
-    "in": "Balcombe",
-    "out": "Verbruggen",
-    "in_pts": 0,
-    "out_pts": 17,
-    "hit": 0.0,
-    "gain": -17,
-    "wildcard": true
-   },
-   {
-    "gw": 6,
-    "id": 408318,
-    "name": "Ryan Skingle",
-    "team": "A",
-    "in": "Zetterer",
-    "out": "Verbruggen",
-    "in_pts": 0,
-    "out_pts": 17,
-    "hit": 0.0,
-    "gain": -17,
-    "wildcard": true
    },
    {
     "gw": 3,
@@ -2208,22 +2186,10 @@
     "out": "Semenyo",
     "in_pts": 12,
     "out_pts": 26,
+    "weeks": 3,
     "hit": 0.0,
     "gain": -14,
     "wildcard": true
-   },
-   {
-    "gw": 3,
-    "id": 408318,
-    "name": "Ryan Skingle",
-    "team": "A",
-    "in": "Foden",
-    "out": "Mbeumo",
-    "in_pts": -1,
-    "out_pts": 12,
-    "hit": 1.3,
-    "gain": -14,
-    "wildcard": false
    },
    {
     "gw": 10,
@@ -2234,64 +2200,83 @@
     "out": "Gibbs-White",
     "in_pts": 6,
     "out_pts": 20,
+    "weeks": 3,
     "hit": 0.0,
     "gain": -14,
     "wildcard": false
    },
    {
-    "gw": 3,
-    "id": 4826712,
-    "name": "Daniel Winters",
-    "team": "A",
-    "in": "Foden",
-    "out": "Mbeumo",
-    "in_pts": -1,
-    "out_pts": 12,
-    "hit": 0.0,
-    "gain": -13,
-    "wildcard": false
-   },
-   {
-    "gw": 3,
-    "id": 6415688,
-    "name": "Mark Smith",
-    "team": "A",
-    "in": "Foden",
-    "out": "Mbeumo",
-    "in_pts": -1,
-    "out_pts": 12,
-    "hit": 0.0,
-    "gain": -13,
-    "wildcard": false
-   }
-  ],
-  "best": [
-   {
     "gw": 6,
     "id": 408318,
     "name": "Ryan Skingle",
     "team": "A",
-    "in": "Konsa",
-    "out": "Shaw",
-    "in_pts": 27,
-    "out_pts": 3,
+    "in": "Davis",
+    "out": "Muharemović",
+    "in_pts": 3,
+    "out_pts": 16,
+    "weeks": 3,
     "hit": 0.0,
-    "gain": 24,
+    "gain": -13,
     "wildcard": true
    },
    {
-    "gw": 9,
-    "id": 5824053,
-    "name": "Harry James",
+    "gw": 3,
+    "id": 408318,
+    "name": "Ryan Skingle",
     "team": "A",
-    "in": "Evanilson",
-    "out": "João Pedro",
-    "in_pts": 24,
-    "out_pts": 0,
+    "in": "Foden",
+    "out": "Mbeumo",
+    "in_pts": -1,
+    "out_pts": 10,
+    "weeks": 2,
+    "hit": 1.3,
+    "gain": -12,
+    "wildcard": false
+   },
+   {
+    "gw": 6,
+    "id": 4826712,
+    "name": "Daniel Winters",
+    "team": "A",
+    "in": "Schade",
+    "out": "Gomez",
+    "in_pts": 3,
+    "out_pts": 15,
+    "weeks": 3,
     "hit": 0.0,
-    "gain": 24,
+    "gain": -12,
     "wildcard": true
    },
+   {
+    "gw": 6,
+    "id": 4826712,
+    "name": "Daniel Winters",
+    "team": "A",
+    "in": "Hall",
+    "out": "White",
+    "in_pts": 9,
+    "out_pts": 21,
+    "weeks": 3,
+    "hit": 0.0,
+    "gain": -12,
+    "wildcard": true
+   },
+   {
+    "gw": 6,
+    "id": 6587060,
+    "name": "John Brassel",
+    "team": "B",
+    "in": "Gonzalo",
+    "out": "Isak",
+    "in_pts": 6,
+    "out_pts": 18,
+    "weeks": 3,
+    "hit": 0.0,
+    "gain": -12,
+    "wildcard": true
+   }
+  ],
+  "best": [
    {
     "gw": 9,
     "id": 6025190,
@@ -2301,6 +2286,7 @@
     "out": "João Pedro",
     "in_pts": 24,
     "out_pts": 0,
+    "weeks": 3,
     "hit": 0.0,
     "gain": 24,
     "wildcard": false
@@ -2314,6 +2300,7 @@
     "out": "Ballard",
     "in_pts": 22,
     "out_pts": 0,
+    "weeks": 3,
     "hit": 0.0,
     "gain": 22,
     "wildcard": false
@@ -2327,6 +2314,7 @@
     "out": "João Pedro",
     "in_pts": 22,
     "out_pts": 0,
+    "weeks": 3,
     "hit": 0.0,
     "gain": 22,
     "wildcard": false
@@ -2340,6 +2328,7 @@
     "out": "João Pedro",
     "in_pts": 22,
     "out_pts": 0,
+    "weeks": 3,
     "hit": 0.0,
     "gain": 22,
     "wildcard": false
@@ -2353,6 +2342,7 @@
     "out": "Giles",
     "in_pts": 25,
     "out_pts": 3,
+    "weeks": 3,
     "hit": 0.0,
     "gain": 22,
     "wildcard": true
@@ -2366,6 +2356,7 @@
     "out": "João Pedro",
     "in_pts": 22,
     "out_pts": 0,
+    "weeks": 3,
     "hit": 0.0,
     "gain": 22,
     "wildcard": false
@@ -2379,6 +2370,7 @@
     "out": "João Pedro",
     "in_pts": 22,
     "out_pts": 0,
+    "weeks": 3,
     "hit": 0.0,
     "gain": 22,
     "wildcard": false
@@ -2392,6 +2384,35 @@
     "out": "João Pedro",
     "in_pts": 22,
     "out_pts": 0,
+    "weeks": 3,
+    "hit": 0.0,
+    "gain": 22,
+    "wildcard": false
+   },
+   {
+    "gw": 9,
+    "id": 2746708,
+    "name": "Bradley Padget",
+    "team": "B",
+    "in": "N.Jackson",
+    "out": "João Pedro",
+    "in_pts": 22,
+    "out_pts": 0,
+    "weeks": 3,
+    "hit": 0.0,
+    "gain": 22,
+    "wildcard": false
+   },
+   {
+    "gw": 9,
+    "id": 6587060,
+    "name": "John Brassel",
+    "team": "B",
+    "in": "N.Jackson",
+    "out": "João Pedro",
+    "in_pts": 22,
+    "out_pts": 0,
+    "weeks": 3,
     "hit": 0.0,
     "gain": 22,
     "wildcard": false
@@ -2617,5 +2638,5 @@
    }
   ]
  },
- "generated": "2026-12-05T10:33:44Z"
+ "generated": "2026-12-05T10:38:28Z"
 }
