@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-05T18:56:41Z",
+  "last_updated": "2026-12-05T19:25:37Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-05T18:56:41Z"
+  "last_checked": "2026-12-05T19:25:37Z"
  },
  "status": {
   "ok": true,
@@ -26,126 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "De Cuyper",
-      "club": "BHA",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NFO",
-        "home": false,
-        "kickoff": "2026-12-05T17:30:00Z"
-       }
-      ],
-      "pts": 6,
-      "owners": 5,
-      "captains": 0,
-      "picks": 5,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Groß",
-      "club": "BHA",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NFO",
-        "home": false,
-        "kickoff": "2026-12-05T17:30:00Z"
-       }
-      ],
-      "pts": 3,
-      "owners": 5,
-      "captains": 0,
-      "picks": 5,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Gibbs-White",
-      "club": "NFO",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BHA",
-        "home": true,
-        "kickoff": "2026-12-05T17:30:00Z"
-       }
-      ],
-      "pts": 3,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Billy James",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Verbruggen",
-      "club": "BHA",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NFO",
-        "home": false,
-        "kickoff": "2026-12-05T17:30:00Z"
-       }
-      ],
-      "pts": 9,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
      {
       "name": "Haaland",
       "club": "MCI",
@@ -482,123 +362,11 @@
      }
     ],
     "picks_left": 29,
-    "picks_playing": 12,
+    "picks_playing": 0,
     "captains_left": 4
    },
    "B": {
     "players": [
-     {
-      "name": "De Cuyper",
-      "club": "BHA",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NFO",
-        "home": false,
-        "kickoff": "2026-12-05T17:30:00Z"
-       }
-      ],
-      "pts": 6,
-      "owners": 5,
-      "captains": 0,
-      "picks": 5,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "John Brassel",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Gibbs-White",
-      "club": "NFO",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BHA",
-        "home": true,
-        "kickoff": "2026-12-05T17:30:00Z"
-       }
-      ],
-      "pts": 3,
-      "owners": 3,
-      "captains": 0,
-      "picks": 3,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Bradley Padget",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "F.Kadıoğlu",
-      "club": "BHA",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NFO",
-        "home": false,
-        "kickoff": "2026-12-05T17:30:00Z"
-       }
-      ],
-      "pts": 6,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Groß",
-      "club": "BHA",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NFO",
-        "home": false,
-        "kickoff": "2026-12-05T17:30:00Z"
-       }
-      ],
-      "pts": 3,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "John Brassel",
-        1
-       ]
-      ]
-     },
      {
       "name": "Haaland",
       "club": "MCI",
@@ -863,7 +631,7 @@
      }
     ],
     "picks_left": 27,
-    "picks_playing": 10,
+    "picks_playing": 0,
     "captains_left": 2
    }
   },
