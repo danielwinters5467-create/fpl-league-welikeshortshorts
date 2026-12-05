@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-05T15:55:22Z",
+  "last_updated": "2026-12-05T16:24:10Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-05T15:55:22Z"
+  "last_checked": "2026-12-05T16:24:10Z"
  },
  "status": {
   "ok": true,
@@ -37,7 +37,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 2,
       "owners": 6,
       "captains": 1,
       "picks": 7,
@@ -107,28 +107,6 @@
       ]
      },
      {
-      "name": "B.Fernandes",
-      "club": "MUN",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "COV",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 1,
-      "captains": 1,
-      "picks": 2,
-      "managers": [
-       [
-        "Ryan Skingle",
-        2
-       ]
-      ]
-     },
-     {
       "name": "Bogle",
       "club": "LEE",
       "state": "playing",
@@ -139,7 +117,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 6,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -165,7 +143,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 8,
+      "pts": 7,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -191,7 +169,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 2,
       "owners": 1,
       "captains": 1,
       "picks": 2,
@@ -213,7 +191,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 2,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -265,7 +243,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 2,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -291,7 +269,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 6,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -317,7 +295,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 5,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -339,7 +317,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 6,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -383,7 +361,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 2,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -391,6 +369,28 @@
        [
         "Mark Smith",
         1
+       ]
+      ]
+     },
+     {
+      "name": "B.Fernandes",
+      "club": "MUN",
+      "state": "to_play",
+      "fixtures": [
+       {
+        "opp": "COV",
+        "home": true,
+        "kickoff": "2026-12-05T16:35:00Z"
+       }
+      ],
+      "pts": 0,
+      "owners": 1,
+      "captains": 1,
+      "picks": 2,
+      "managers": [
+       [
+        "Ryan Skingle",
+        2
        ]
       ]
      },
@@ -849,8 +849,8 @@
       ]
      }
     ],
-    "picks_left": 41,
-    "picks_playing": 32,
+    "picks_left": 43,
+    "picks_playing": 30,
     "captains_left": 7
    },
    "B": {
@@ -866,7 +866,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 2,
       "owners": 6,
       "captains": 1,
       "picks": 7,
@@ -950,7 +950,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 8,
+      "pts": 7,
       "owners": 3,
       "captains": 0,
       "picks": 3,
@@ -980,7 +980,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 6,
       "owners": 3,
       "captains": 0,
       "picks": 3,
@@ -1010,7 +1010,7 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 2,
       "owners": 3,
       "captains": 0,
       "picks": 3,
@@ -1030,28 +1030,6 @@
       ]
      },
      {
-      "name": "B.Fernandes",
-      "club": "MUN",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "COV",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 1,
-      "captains": 1,
-      "picks": 2,
-      "managers": [
-       [
-        "Bradley Padget",
-        2
-       ]
-      ]
-     },
-     {
       "name": "Hill",
       "club": "BOU",
       "state": "playing",
@@ -1062,35 +1040,13 @@
         "kickoff": "2026-12-05T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 2,
       "owners": 1,
       "captains": 0,
       "picks": 1,
       "managers": [
        [
         "Bradley Padget",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Lammens",
-      "club": "MUN",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "COV",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Emerton",
         1
        ]
       ]
@@ -1118,14 +1074,80 @@
       ]
      },
      {
-      "name": "Mbeumo",
-      "club": "MUN",
+      "name": "Trafford",
+      "club": "LEE",
       "state": "playing",
+      "fixtures": [
+       {
+        "opp": "IPS",
+        "home": true,
+        "kickoff": "2026-12-05T15:00:00Z"
+       }
+      ],
+      "pts": 6,
+      "owners": 1,
+      "captains": 0,
+      "picks": 1,
+      "managers": [
+       [
+        "Bradley Padget",
+        1
+       ]
+      ]
+     },
+     {
+      "name": "B.Fernandes",
+      "club": "MUN",
+      "state": "to_play",
       "fixtures": [
        {
         "opp": "COV",
         "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
+        "kickoff": "2026-12-05T16:35:00Z"
+       }
+      ],
+      "pts": 0,
+      "owners": 1,
+      "captains": 1,
+      "picks": 2,
+      "managers": [
+       [
+        "Bradley Padget",
+        2
+       ]
+      ]
+     },
+     {
+      "name": "Lammens",
+      "club": "MUN",
+      "state": "to_play",
+      "fixtures": [
+       {
+        "opp": "COV",
+        "home": true,
+        "kickoff": "2026-12-05T16:35:00Z"
+       }
+      ],
+      "pts": 0,
+      "owners": 1,
+      "captains": 0,
+      "picks": 1,
+      "managers": [
+       [
+        "James Emerton",
+        1
+       ]
+      ]
+     },
+     {
+      "name": "Mbeumo",
+      "club": "MUN",
+      "state": "to_play",
+      "fixtures": [
+       {
+        "opp": "COV",
+        "home": true,
+        "kickoff": "2026-12-05T16:35:00Z"
        }
       ],
       "pts": 0,
@@ -1142,12 +1164,12 @@
      {
       "name": "Rudoni",
       "club": "COV",
-      "state": "playing",
+      "state": "to_play",
       "fixtures": [
        {
         "opp": "MUN",
         "home": false,
-        "kickoff": "2026-12-05T15:00:00Z"
+        "kickoff": "2026-12-05T16:35:00Z"
        }
       ],
       "pts": 0,
@@ -1157,28 +1179,6 @@
       "managers": [
        [
         "Jack Sutton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Trafford",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Bradley Padget",
         1
        ]
       ]
@@ -1558,8 +1558,8 @@
       ]
      }
     ],
-    "picks_left": 37,
-    "picks_playing": 30,
+    "picks_left": 42,
+    "picks_playing": 25,
     "captains_left": 4
    }
   },
@@ -1601,12 +1601,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 5466,
-    "B": 5488
+    "A": 5508,
+    "B": 5516
    },
    "leader": "B",
    "loser": "A",
-   "margin": 22,
+   "margin": 8,
    "through_gw": 14,
    "includes_live_gw": 14,
    "total_gws": 38,
@@ -1891,14 +1891,14 @@
    "gw": 14,
    "status": "live",
    "scores": {
-    "A": 64,
-    "B": 79
+    "A": 106,
+    "B": 107
    },
    "cumulative": {
-    "A": 5466,
-    "B": 5488
+    "A": 5508,
+    "B": 5516
    },
-   "margin": 15,
+   "margin": 1,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -1916,8 +1916,8 @@
    "entry_name": "Winters FC",
    "team": "A",
    "rank": 11,
-   "gw_net": 6,
-   "season_net": 738,
+   "gw_net": 8,
+   "season_net": 740,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2029,9 +2029,9 @@
     },
     {
      "gw": 14,
-     "points": 6,
+     "points": 8,
      "hits": 0,
-     "net": 6
+     "net": 8
     }
    ]
   },
@@ -2042,8 +2042,8 @@
    "entry_name": "Smiths Superstars",
    "team": "A",
    "rank": 14,
-   "gw_net": 5,
-   "season_net": 687,
+   "gw_net": 11,
+   "season_net": 693,
    "hits": 12,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2155,9 +2155,9 @@
     },
     {
      "gw": 14,
-     "points": 5,
+     "points": 11,
      "hits": 0,
-     "net": 5
+     "net": 11
     }
    ]
   },
@@ -2168,8 +2168,8 @@
    "entry_name": "We Got Taty",
    "team": "A",
    "rank": 3,
-   "gw_net": 14,
-   "season_net": 826,
+   "gw_net": 19,
+   "season_net": 831,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2281,9 +2281,9 @@
     },
     {
      "gw": 14,
-     "points": 14,
+     "points": 19,
      "hits": 0,
-     "net": 14
+     "net": 19
     }
    ]
   },
@@ -2294,8 +2294,8 @@
    "entry_name": "Fornaldinho",
    "team": "A",
    "rank": 2,
-   "gw_net": 8,
-   "season_net": 828,
+   "gw_net": 15,
+   "season_net": 835,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2407,9 +2407,9 @@
     },
     {
      "gw": 14,
-     "points": 8,
+     "points": 15,
      "hits": 0,
-     "net": 8
+     "net": 15
     }
    ]
   },
@@ -2419,9 +2419,9 @@
    "fpl_name": "Ryan Skingle",
    "entry_name": "Not Too Xabi",
    "team": "A",
-   "rank": 5,
-   "gw_net": 15,
-   "season_net": 817,
+   "rank": 4,
+   "gw_net": 27,
+   "season_net": 829,
    "hits": 8,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2533,9 +2533,9 @@
     },
     {
      "gw": 14,
-     "points": 15,
+     "points": 27,
      "hits": 0,
-     "net": 15
+     "net": 27
     }
    ]
   },
@@ -2546,8 +2546,8 @@
    "entry_name": "Hard Hat-trick",
    "team": "A",
    "rank": 9,
-   "gw_net": 8,
-   "season_net": 772,
+   "gw_net": 14,
+   "season_net": 778,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2659,9 +2659,9 @@
     },
     {
      "gw": 14,
-     "points": 8,
+     "points": 14,
      "hits": 0,
-     "net": 8
+     "net": 14
     }
    ]
   },
@@ -2672,8 +2672,8 @@
    "entry_name": "When's the deadline?",
    "team": "A",
    "rank": 7,
-   "gw_net": 8,
-   "season_net": 798,
+   "gw_net": 12,
+   "season_net": 802,
    "hits": 4,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2785,9 +2785,9 @@
     },
     {
      "gw": 14,
-     "points": 8,
+     "points": 12,
      "hits": 0,
-     "net": 8
+     "net": 12
     }
    ]
   },
@@ -2798,8 +2798,8 @@
    "entry_name": "The Differential",
    "team": "B",
    "rank": 1,
-   "gw_net": 14,
-   "season_net": 842,
+   "gw_net": 20,
+   "season_net": 848,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -2911,9 +2911,9 @@
     },
     {
      "gw": 14,
-     "points": 14,
+     "points": 20,
      "hits": 0,
-     "net": 14
+     "net": 20
     }
    ]
   },
@@ -2923,9 +2923,9 @@
    "fpl_name": "James Harvey",
    "entry_name": "Ha! Guéhi!",
    "team": "B",
-   "rank": 4,
-   "gw_net": 14,
-   "season_net": 818,
+   "rank": 6,
+   "gw_net": 15,
+   "season_net": 819,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -3037,9 +3037,9 @@
     },
     {
      "gw": 14,
-     "points": 14,
+     "points": 15,
      "hits": 0,
-     "net": 14
+     "net": 15
     }
    ]
   },
@@ -3049,9 +3049,9 @@
    "fpl_name": "Bradley Padget",
    "entry_name": "Red Djed Redemption",
    "team": "B",
-   "rank": 6,
-   "gw_net": 15,
-   "season_net": 816,
+   "rank": 5,
+   "gw_net": 27,
+   "season_net": 828,
    "hits": 4,
    "fines_total": 30,
    "fines_paid": 0,
@@ -3163,9 +3163,9 @@
     },
     {
      "gw": 14,
-     "points": 15,
+     "points": 27,
      "hits": 0,
-     "net": 15
+     "net": 27
     }
    ]
   },
@@ -3176,8 +3176,8 @@
    "entry_name": "TwitterGameNow",
    "team": "B",
    "rank": 8,
-   "gw_net": 9,
-   "season_net": 783,
+   "gw_net": 16,
+   "season_net": 790,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -3289,9 +3289,9 @@
     },
     {
      "gw": 14,
-     "points": 9,
+     "points": 16,
      "hits": 0,
-     "net": 9
+     "net": 16
     }
    ]
   },
@@ -3302,8 +3302,8 @@
    "entry_name": "John's Team",
    "team": "B",
    "rank": 10,
-   "gw_net": 10,
-   "season_net": 771,
+   "gw_net": 11,
+   "season_net": 772,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -3415,9 +3415,9 @@
     },
     {
      "gw": 14,
-     "points": 10,
+     "points": 11,
      "hits": 0,
-     "net": 10
+     "net": 11
     }
    ]
   },
@@ -3428,8 +3428,8 @@
    "entry_name": "Quantum of Tzolis",
    "team": "B",
    "rank": 12,
-   "gw_net": 9,
-   "season_net": 734,
+   "gw_net": 10,
+   "season_net": 735,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -3541,9 +3541,9 @@
     },
     {
      "gw": 14,
-     "points": 9,
+     "points": 10,
      "hits": 0,
-     "net": 9
+     "net": 10
     }
    ]
   },
@@ -3683,10 +3683,10 @@
     "a": 4633756,
     "b": 1927158,
     "totals": {
-     "a": 826,
-     "b": 842
+     "a": 831,
+     "b": 848
     },
-    "margin": 16,
+    "margin": 17,
     "leader": "b",
     "drinks": [
      "a"
@@ -3697,8 +3697,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 14,
-     "b": 14
+     "a": 19,
+     "b": 20
     }
    },
    {
@@ -3706,10 +3706,10 @@
     "a": 6025190,
     "b": 5623761,
     "totals": {
-     "a": 798,
-     "b": 818
+     "a": 802,
+     "b": 819
     },
-    "margin": 20,
+    "margin": 17,
     "leader": "b",
     "drinks": [
      "a"
@@ -3720,8 +3720,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 8,
-     "b": 14
+     "a": 12,
+     "b": 15
     }
    },
    {
@@ -3729,10 +3729,10 @@
     "a": 1682680,
     "b": 4891707,
     "totals": {
-     "a": 772,
-     "b": 734
+     "a": 778,
+     "b": 735
     },
-    "margin": 38,
+    "margin": 43,
     "leader": "a",
     "drinks": [
      "b"
@@ -3743,8 +3743,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 8,
-     "b": 9
+     "a": 14,
+     "b": 10
     }
    },
    {
@@ -3752,10 +3752,10 @@
     "a": 6415688,
     "b": 2401215,
     "totals": {
-     "a": 687,
-     "b": 783
+     "a": 693,
+     "b": 790
     },
-    "margin": 96,
+    "margin": 97,
     "leader": "b",
     "drinks": [
      "a"
@@ -3766,8 +3766,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 5,
-     "b": 9
+     "a": 11,
+     "b": 16
     }
    },
    {
@@ -3775,10 +3775,10 @@
     "a": 4826712,
     "b": 6587060,
     "totals": {
-     "a": 738,
-     "b": 771
+     "a": 740,
+     "b": 772
     },
-    "margin": 33,
+    "margin": 32,
     "leader": "b",
     "drinks": [
      "a"
@@ -3789,8 +3789,8 @@
      "draws": 3
     },
     "gw": {
-     "a": 6,
-     "b": 10
+     "a": 8,
+     "b": 11
     }
    },
    {
@@ -3798,10 +3798,10 @@
     "a": 5824053,
     "b": 734772,
     "totals": {
-     "a": 828,
+     "a": 835,
      "b": 724
     },
-    "margin": 104,
+    "margin": 111,
     "leader": "a",
     "drinks": [
      "b"
@@ -3812,7 +3812,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 8,
+     "a": 15,
      "b": 8
     }
    },
@@ -3821,8 +3821,8 @@
     "a": 408318,
     "b": 2746708,
     "totals": {
-     "a": 817,
-     "b": 816
+     "a": 829,
+     "b": 828
     },
     "margin": 1,
     "leader": "a",
@@ -3835,8 +3835,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 15,
-     "b": 15
+     "a": 27,
+     "b": 27
     }
    }
   ],
