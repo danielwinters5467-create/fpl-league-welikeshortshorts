@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-05T21:27:09Z",
+  "last_updated": "2026-12-05T22:26:23Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-05T21:57:34Z"
+  "last_checked": "2026-12-05T22:26:23Z"
  },
  "status": {
   "ok": true,
@@ -26,52 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "Haaland",
-      "club": "MCI",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BRE",
-        "home": false,
-        "kickoff": "2026-12-05T20:00:00Z"
-       }
-      ],
-      "pts": 6,
-      "owners": 7,
-      "captains": 4,
-      "picks": 11,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Mark Smith",
-        2
-       ],
-       [
-        "Billy James",
-        2
-       ],
-       [
-        "Harry James",
-        2
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ],
-       [
-        "Adam Knauer",
-        2
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
      {
       "name": "Barnes",
       "club": "NEW",
@@ -362,79 +316,11 @@
      }
     ],
     "picks_left": 18,
-    "picks_playing": 11,
-    "captains_left": 4
+    "picks_playing": 0,
+    "captains_left": 0
    },
    "B": {
     "players": [
-     {
-      "name": "Haaland",
-      "club": "MCI",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BRE",
-        "home": false,
-        "kickoff": "2026-12-05T20:00:00Z"
-       }
-      ],
-      "pts": 6,
-      "owners": 7,
-      "captains": 2,
-      "picks": 9,
-      "managers": [
-       [
-        "Sam Ovens",
-        2
-       ],
-       [
-        "James Harvey",
-        2
-       ],
-       [
-        "Bradley Padget",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "John Brassel",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Enzo",
-      "club": "MCI",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BRE",
-        "home": false,
-        "kickoff": "2026-12-05T20:00:00Z"
-       }
-      ],
-      "pts": 3,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
      {
       "name": "Barnes",
       "club": "NEW",
@@ -631,8 +517,8 @@
      }
     ],
     "picks_left": 17,
-    "picks_playing": 10,
-    "captains_left": 2
+    "picks_playing": 0,
+    "captains_left": 0
    }
   },
   "last_kickoff": "2026-12-06T16:30:00Z",
