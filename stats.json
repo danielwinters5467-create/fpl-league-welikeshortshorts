@@ -2667,8 +2667,8 @@
     "captain": "B.Fernandes",
     "vice": "Calvert-Lewin",
     "triple": false,
-    "pts": 7,
-    "total": 14,
+    "pts": 15,
+    "total": 30,
     "note": null
    },
    {
@@ -2722,8 +2722,8 @@
     "captain": "B.Fernandes",
     "vice": "Haaland",
     "triple": false,
-    "pts": 7,
-    "total": 14,
+    "pts": 15,
+    "total": 30,
     "note": null
    },
    {
@@ -2772,8 +2772,8 @@
    }
   ],
   "totals": {
-   "A": 22,
-   "B": 30
+   "A": 38,
+   "B": 46
   },
   "players": [
    {
@@ -2805,7 +2805,7 @@
    {
     "name": "B.Fernandes",
     "club": "MUN",
-    "pts": 7,
+    "pts": 15,
     "A": 1,
     "B": 1,
     "fixtures": [
@@ -2843,5 +2843,5 @@
    }
   ]
  },
- "generated": "2026-12-05T16:58:29Z"
+ "generated": "2026-12-05T17:27:14Z"
 }

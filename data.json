@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-05T16:58:29Z",
+  "last_updated": "2026-12-05T17:27:14Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-05T16:58:29Z"
+  "last_checked": "2026-12-05T17:27:14Z"
  },
  "status": {
   "ok": true,
@@ -27,352 +27,6 @@
    "A": {
     "players": [
      {
-      "name": "Tavernier",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 6,
-      "captains": 1,
-      "picks": 7,
-      "managers": [
-       [
-        "Daniel Winters",
-        2
-       ],
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "N.Jackson",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 5,
-      "captains": 0,
-      "picks": 5,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Mark Smith",
-        1
-       ],
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Bogle",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Calvert-Lewin",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 13,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Evanilson",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 1,
-      "picks": 2,
-      "managers": [
-       [
-        "James Ward",
-        2
-       ]
-      ]
-     },
-     {
-      "name": "Hill",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Ryan Skingle",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Manzambi",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ],
-       [
-        "Harry James",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Silva",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Trafford",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Justin",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Muharemović",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 4,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Ryan Skingle",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Okafor",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Harry James",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Rayan",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
-     {
       "name": "B.Fernandes",
       "club": "MUN",
       "state": "playing",
@@ -383,7 +37,7 @@
         "kickoff": "2026-12-05T16:35:00Z"
        }
       ],
-      "pts": 7,
+      "pts": 15,
       "owners": 1,
       "captains": 1,
       "picks": 2,
@@ -850,251 +504,11 @@
      }
     ],
     "picks_left": 41,
-    "picks_playing": 32,
-    "captains_left": 7
+    "picks_playing": 2,
+    "captains_left": 5
    },
    "B": {
     "players": [
-     {
-      "name": "Tavernier",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 6,
-      "captains": 1,
-      "picks": 7,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Bradley Padget",
-        1
-       ],
-       [
-        "Jack Sutton",
-        2
-       ],
-       [
-        "John Brassel",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "N.Jackson",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 6,
-      "captains": 0,
-      "picks": 6,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "John Brassel",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Calvert-Lewin",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 13,
-      "owners": 3,
-      "captains": 0,
-      "picks": 3,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Bradley Padget",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Muharemović",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 4,
-      "owners": 3,
-      "captains": 0,
-      "picks": 3,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "Bradley Padget",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Silva",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 3,
-      "captains": 0,
-      "picks": 3,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Bradley Padget",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Hill",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Bradley Padget",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Manzambi",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "John Brassel",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Trafford",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": true,
-        "kickoff": "2026-12-05T15:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Bradley Padget",
-        1
-       ]
-      ]
-     },
      {
       "name": "B.Fernandes",
       "club": "MUN",
@@ -1106,7 +520,7 @@
         "kickoff": "2026-12-05T16:35:00Z"
        }
       ],
-      "pts": 7,
+      "pts": 15,
       "owners": 1,
       "captains": 1,
       "picks": 2,
@@ -1559,8 +973,8 @@
      }
     ],
     "picks_left": 37,
-    "picks_playing": 30,
-    "captains_left": 4
+    "picks_playing": 5,
+    "captains_left": 3
    }
   },
   "last_kickoff": "2026-12-06T16:30:00Z",
@@ -1601,8 +1015,8 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 5508,
-    "B": 5537
+    "A": 5524,
+    "B": 5553
    },
    "leader": "B",
    "loser": "A",
@@ -1891,12 +1305,12 @@
    "gw": 14,
    "status": "live",
    "scores": {
-    "A": 106,
-    "B": 128
+    "A": 122,
+    "B": 144
    },
    "cumulative": {
-    "A": 5508,
-    "B": 5537
+    "A": 5524,
+    "B": 5553
    },
    "margin": 22,
    "winner": "B",
@@ -2419,9 +1833,9 @@
    "fpl_name": "Ryan Skingle",
    "entry_name": "Not Too Xabi",
    "team": "A",
-   "rank": 2,
-   "gw_net": 39,
-   "season_net": 841,
+   "rank": 1,
+   "gw_net": 55,
+   "season_net": 857,
    "hits": 8,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2533,9 +1947,9 @@
     },
     {
      "gw": 14,
-     "points": 39,
+     "points": 55,
      "hits": 0,
-     "net": 39
+     "net": 55
     }
    ]
   },
@@ -2797,7 +2211,7 @@
    "fpl_name": "Sam Ovens",
    "entry_name": "The Differential",
    "team": "B",
-   "rank": 1,
+   "rank": 3,
    "gw_net": 23,
    "season_net": 851,
    "hits": 0,
@@ -3049,9 +2463,9 @@
    "fpl_name": "Bradley Padget",
    "entry_name": "Red Djed Redemption",
    "team": "B",
-   "rank": 3,
-   "gw_net": 39,
-   "season_net": 840,
+   "rank": 2,
+   "gw_net": 55,
+   "season_net": 856,
    "hits": 4,
    "fines_total": 30,
    "fines_paid": 0,
@@ -3163,9 +2577,9 @@
     },
     {
      "gw": 14,
-     "points": 39,
+     "points": 55,
      "hits": 0,
-     "net": 39
+     "net": 55
     }
    ]
   },
@@ -3821,8 +3235,8 @@
     "a": 408318,
     "b": 2746708,
     "totals": {
-     "a": 841,
-     "b": 840
+     "a": 857,
+     "b": 856
     },
     "margin": 1,
     "leader": "a",
@@ -3835,8 +3249,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 39,
-     "b": 39
+     "a": 55,
+     "b": 55
     }
    }
   ],
