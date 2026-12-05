@@ -1198,7 +1198,7 @@
       const list = T[tvMode];
       const row = x => `<li>
           <div class="tv-top"><span class="tv-who"><span class="tag ${tclass(x.team)}">${esc(team(x.team).short || x.team)}</span><b>${esc(x.name)}</b> · GW${x.gw}${x.wildcard ? ' (Wildcard)' : ''}</span><b class="tv-gain ${x.gain < 0 ? 'neg' : 'pos'}">${signed(x.gain)}</b></div>
-          <div class="tv-move">Sold <b>${esc(x.out)}</b> (${x.out_pts} pts) for <b>${esc(x.in)}</b> (${x.in_pts} pts) over ${x.weeks} GW${x.weeks > 1 ? 's' : ''}${x.weeks < T.window ? ' (then sold)' : ''}${x.hit ? ` · ${minus(x.hit)} hit share` : ''}</div>
+          <div class="tv-move">Sold <b>${esc(x.out)}</b> (${x.out_pts} pts) for <b>${esc(x.in)}</b> (${x.in_pts} pts)${x.hit ? ` · ${minus(x.hit)} hit share` : ''}</div>
         </li>`;
       return `<div class="tv">
         <h2>${tvMode === 'worst' ? 'Worst' : 'Best'} transfers of the season</h2>
@@ -1206,7 +1206,7 @@
           <button type="button" role="tab" data-tv="worst" aria-selected="${tvMode === 'worst'}">Worst</button>
           <button type="button" role="tab" data-tv="best" aria-selected="${tvMode === 'best'}">Best</button>
         </div>
-        <p class="lead">Each transfer is judged for as long as the manager kept the player, up to ${T.window} gameweeks: what the player bought scored minus the player sold over those weeks, less a share of any hit. If he was sold again sooner, only the weeks he was kept count. Free Hit weeks and benched goalkeeper swaps aren’t counted.${T.pending ? ` ${T.pending} recent transfer${T.pending > 1 ? 's' : ''} will be judged once settled.` : ''}</p>
+        <p class="lead">Each transfer is judged on the gameweek it was made: what the player bought scored minus the player sold, less a share of any hit that week. Free Hit weeks and benched goalkeeper swaps aren’t counted.</p>
         ${list.length ? `<ol class="tv-list">${list.map(row).join('')}</ol>` : '<p class="empty">No transfers judged yet.</p>'}
       </div>`;
     }
