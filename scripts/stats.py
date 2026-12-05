@@ -322,9 +322,12 @@ def build_transfer_verdicts(data, finals, pl, windows=TRANSFER_WINDOWS):
     """Every transfer judged over 1 gameweek (the week it was made) and over 3
     (that week and the next two): what the player bought scored minus the
     player sold over those weeks, less a share of any hit taken that week.
-    Free Hit weeks, moves undone before the deadline (common on Wildcards) and
-    goalkeeper swaps where the new keeper went on the bench aren't counted. A
-    transfer joins a view once all of its weeks have finished."""
+    Only transfers where both players played at least a minute in every week
+    compared are judged, so forced moves (injured, suspended or dropped players
+    sold) and signings who didn't play don't count. Free Hit weeks, moves undone
+    before the deadline (common on Wildcards) and goalkeeper swaps where the new
+    keeper went on the bench aren't counted either. A transfer joins a view once
+    all of its weeks have finished."""
     name = lambda el: pl.get(el, {}).get("name", f"#{el}")
     is_gk = lambda el: pl.get(el, {}).get("pos") == 1
     pts = lambda el, g: int((finals[g].get("all_pts") or {}).get(str(el),
@@ -343,20 +346,24 @@ def build_transfer_verdicts(data, finals, pl, windows=TRANSFER_WINDOWS):
                 if is_gk(el_in) and is_gk(el_out) and position[el_in] > 11:
                     continue  # benched goalkeeper swap
                 moves.append((m, g, el_in, el_out, hit, team.get("chip") == "wildcard"))
+    played = {g: set(c.get("played") or []) for g, c in finals.items()}
     out = {}
     for n in windows:
-        items, pending = [], 0
+        items, pending, didnt_play = [], 0, 0
         for m, g, el_in, el_out, hit, wildcard in moves:
             weeks = [g + i for i in range(n)]
             if not all(w in finals for w in weeks):
                 pending += 1
+                continue
+            if not all(el_in in played[w] and el_out in played[w] for w in weeks):
+                didnt_play += 1
                 continue
             p_in = sum(pts(el_in, w) for w in weeks)
             p_out = sum(pts(el_out, w) for w in weeks)
             items.append({"gw": g, "id": m["id"], "name": m["name"], "team": m["team"],
                           "in": name(el_in), "out": name(el_out), "in_pts": p_in, "out_pts": p_out,
                           "hit": round(hit, 1), "gain": round(p_in - p_out - hit), "wildcard": wildcard})
-        out[str(n)] = {"weeks": n, "judged": len(items), "pending": pending,
+        out[str(n)] = {"weeks": n, "judged": len(items), "pending": pending, "didnt_play": didnt_play,
                        "worst": sorted(items, key=lambda x: (x["gain"], x["gw"]))[:10],
                        "best": sorted(items, key=lambda x: (-x["gain"], x["gw"]))[:10]}
     return out

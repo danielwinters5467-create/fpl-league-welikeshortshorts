@@ -83,8 +83,11 @@ def ensure_final(events, entry_ids, fixtures) -> list[int]:
         time.sleep(fpl.PAUSE)
     live = {}
     teams = {}
+    played = {}
     for g in todo:
-        live[g] = fpl.fetch_live_points(g)
+        stats_g = fpl.fetch_live(g)
+        live[g] = {el: v[0] for el, v in stats_g.items()}
+        played[g] = sorted(el for el, v in stats_g.items() if v[1] > 0)
         teams[g] = {}
         for eid in entry_ids:
             teams[g][eid] = fpl.fetch_picks(eid, g)
@@ -130,17 +133,21 @@ def ensure_final(events, entry_ids, fixtures) -> list[int]:
             "elements": elements,
             # Every player's points that week (non-zero only), for transfer verdicts.
             "all_pts": {str(el): p for el, p in sorted(live[g].items()) if p},
+            # Players who played at least a minute that week.
+            "played": played[g],
         })
     return todo
 
 
 def backfill_all_points() -> list[int]:
-    """Add every player's points to final caches saved before that was recorded."""
+    """Add every player's points, and who played, to final caches saved before
+    those were recorded."""
     done = []
     for g, c in load_all_final().items():
-        if "all_pts" not in c:
-            pts = fpl.fetch_live_points(g)
-            c["all_pts"] = {str(el): p for el, p in sorted(pts.items()) if p}
+        if "all_pts" not in c or "played" not in c:
+            stats_g = fpl.fetch_live(g)
+            c["all_pts"] = {str(el): v[0] for el, v in sorted(stats_g.items()) if v[0]}
+            c["played"] = sorted(el for el, v in stats_g.items() if v[1] > 0)
             save(g, c)
             done.append(g)
             time.sleep(fpl.PAUSE)
