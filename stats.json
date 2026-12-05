@@ -2744,8 +2744,8 @@
     "captain": "Isak",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 2,
+    "total": 4,
     "note": null
    },
    {
@@ -2755,8 +2755,8 @@
     "captain": "Isak",
     "vice": "Haaland",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 2,
+    "total": 4,
     "note": null
    },
    {
@@ -2766,14 +2766,14 @@
     "captain": "Isak",
     "vice": "Enzo",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 2,
+    "total": 4,
     "note": null
    }
   ],
   "totals": {
    "A": 0,
-   "B": 0
+   "B": 12
   },
   "players": [
    {
@@ -2792,7 +2792,7 @@
    {
     "name": "Isak",
     "club": "LIV",
-    "pts": 0,
+    "pts": 2,
     "A": 0,
     "B": 3,
     "fixtures": [
@@ -2843,5 +2843,5 @@
    }
   ]
  },
- "generated": "2026-12-05T11:45:53Z"
+ "generated": "2026-12-05T12:57:08Z"
 }
