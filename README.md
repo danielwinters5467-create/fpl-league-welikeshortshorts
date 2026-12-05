@@ -20,7 +20,7 @@ The bar along the bottom has five sections:
   Tap a column to sort, or a manager for more detail.
 - **H2H**: the seven season-long individual match-ups. Whoever is behind at the end of the
   season does a shot of tequila.
-- **Stats**: **Risk** (players one team is much more exposed to), **Captains**, **Hits**
+- **Stats**: **Risk** (players one team is much more exposed to), **Captains**, **Transfers**
   and **Mavericks**.
 - **Fines**: the fines tracker (who's paid, who owes). Under construction.
 
@@ -47,8 +47,11 @@ Every page shows when the data was last refreshed.
 
 - **Captains**: points from the armband (captain ×2, triple captain ×3). Blanks = captain on
   2 points or fewer. Missed = points lost against the best captain choice in their own team.
-- **Hits**: number of −4s taken, their cost, and the return: what the players brought in
-  scored minus the players sold, after the hit.
+- **Transfers**: the hits table (number of −4s taken, their cost, and the return: what the
+  players brought in scored minus the players sold that week, after the hit), plus the
+  **worst and best transfers of the season**: each transfer judged over 3 gameweeks (the week
+  it was made and the next two), points of the player bought minus the player sold, less a share
+  of any hit that week. Free Hit weeks aren't counted; a transfer appears once its 3 weeks are over.
 - **Mavericks**: points from starters owned by under 10% of all FPL managers that gameweek
   (captain multiplier counts).
 - **Risk & opportunity**: each starter counts 1, captain 2, triple captain 3; a player is

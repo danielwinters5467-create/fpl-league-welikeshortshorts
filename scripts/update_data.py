@@ -704,6 +704,7 @@ def main() -> int:
         histories, past = fetch_histories(list(members))
         fixtures = fetch_fixtures()
         new_finals = gw_cache.ensure_final(events, list(members), fixtures)
+        gw_cache.backfill_all_points()
         live_teams = gw_cache.live_teams(live_gw, list(members)) if live_gw else {}
         live = fetch_live(live_gw) if live_gw else {}
     except FetchError as exc:

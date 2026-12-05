@@ -14,6 +14,7 @@ from fpl import pick_multiplier
 
 MAVERICK_OWNERSHIP = 0.10   # under 10% of all FPL managers that gameweek
 RISK_THRESHOLD = 3          # flag a net exposure difference of 3 or more
+TRANSFER_WINDOW = 3         # judge a transfer over its gameweek and the next two
 CAPTAIN_BLANK = 2           # a captain on 2 points or fewer has blanked
 
 
@@ -143,6 +144,7 @@ def build_stats(data, finals, bootstrap, fixtures, risk_ctx, captain_ctx=None):
         "hits": hits,
         "mavericks": mavericks,
         "risk": build_risk(data, pl, fixtures, risk_ctx),
+        "transfers": build_transfer_verdicts(data, finals, pl),
         "gw_captains": build_gw_captains(data, pl, fixtures, captain_ctx),
     }
 
@@ -311,3 +313,39 @@ def build_to_play(data, pl, fixtures, gw, teams, lineups, live_pts):
             "captains_left": sum(r["captains"] for r in rows),
         }
     return out
+
+
+
+def build_transfer_verdicts(data, finals, pl):
+    """Every transfer judged over its gameweek and the next two: points the
+    player brought in scored minus the player sold, less a share of any hit
+    taken that week. Free Hit weeks are left out (the team reverts). A
+    transfer is only judged once all three gameweeks have finished."""
+    name = lambda el: pl.get(el, {}).get("name", f"#{el}")
+    gws = sorted(finals)
+    pts = lambda el, g: int((finals[g].get("all_pts") or {}).get(str(el),
+                            finals[g]["elements"].get(str(el), {}).get("pts", 0)))
+    items, pending = [], 0
+    for m in data["managers"]:
+        for g in gws:
+            team = finals[g]["managers"].get(str(m["id"]))
+            if not team or not team.get("transfers") or team.get("chip") == "freehit":
+                continue
+            window = [g + i for i in range(TRANSFER_WINDOW)]
+            if not all(w in finals for w in window):
+                pending += len(team["transfers"])
+                continue
+            hit = team.get("hits", 0) / len(team["transfers"])
+            for el_in, el_out in team["transfers"]:
+                p_in = sum(pts(el_in, w) for w in window)
+                p_out = sum(pts(el_out, w) for w in window)
+                items.append({
+                    "gw": g, "id": m["id"], "name": m["name"], "team": m["team"],
+                    "in": name(el_in), "out": name(el_out), "in_pts": p_in, "out_pts": p_out,
+                    "hit": round(hit, 1), "gain": round(p_in - p_out - hit),
+                    "wildcard": team.get("chip") == "wildcard",
+                })
+    worst = sorted(items, key=lambda x: (x["gain"], x["gw"]))[:10]
+    best = sorted(items, key=lambda x: (-x["gain"], x["gw"]))[:10]
+    return {"window": TRANSFER_WINDOW, "judged": len(items), "pending": pending,
+            "worst": worst, "best": best}

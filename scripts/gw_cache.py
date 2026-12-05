@@ -128,8 +128,23 @@ def ensure_final(events, entry_ids, fixtures) -> list[int]:
             "last_kickoff": max(kickoffs.get(g, [""])) or None,
             "managers": managers,
             "elements": elements,
+            # Every player's points that week (non-zero only), for transfer verdicts.
+            "all_pts": {str(el): p for el, p in sorted(live[g].items()) if p},
         })
     return todo
+
+
+def backfill_all_points() -> list[int]:
+    """Add every player's points to final caches saved before that was recorded."""
+    done = []
+    for g, c in load_all_final().items():
+        if "all_pts" not in c:
+            pts = fpl.fetch_live_points(g)
+            c["all_pts"] = {str(el): p for el, p in sorted(pts.items()) if p}
+            save(g, c)
+            done.append(g)
+            time.sleep(fpl.PAUSE)
+    return done
 
 
 def draft(gw, entry_ids, teams, live, lineups, event, fixtures, total_players):

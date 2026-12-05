@@ -401,6 +401,21 @@
     .tp-who { font-size: 12.5px; color: var(--muted); margin-top: 2px; line-height: 1.4; }
     .tp-cnt { font-weight: 700; color: var(--text); }
 
+    /* Transfer verdicts */
+    .tv { border-top: 1px solid var(--line); padding: 2px 16px 14px; }
+    .tv > h2 { font-size: 15px; font-weight: 700; margin: 14px 0 8px; }
+    .tv-switch { margin: 0 0 8px; max-width: 220px; }
+    .tv .lead { margin: 0 0 8px; font-size: 12.5px; color: var(--muted); }
+    .tv-list { list-style: none; margin: 0; padding: 0; }
+    .tv-list li { padding: 8px 0; border-top: 1px solid var(--line); }
+    .tv-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+    .tv-who { font-size: 13.5px; min-width: 0; }
+    .tv-who .tag { margin-right: 6px; }
+    .tv-gain { font-size: 16px; font-variant-numeric: tabular-nums; }
+    .tv-gain.neg { color: var(--live); }
+    .tv-gain.pos { color: var(--good); }
+    .tv-move { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+
     /* Report card */
     .rep-eyebrow { display: flex; justify-content: space-between; gap: 8px; margin: 0 0 6px; font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
     .card > h2.rep-head { display: block; font-size: 18px; line-height: 1.3; margin: 0 0 8px; letter-spacing: -.01em; }
@@ -601,7 +616,7 @@
       <div class="subtabs" role="tablist" aria-label="Stats" data-group="stats">
         <button type="button" role="tab" data-sub="risk" aria-selected="true">Risk</button>
         <button type="button" role="tab" data-sub="captains" aria-selected="false">Captains</button>
-        <button type="button" role="tab" data-sub="hits" aria-selected="false">Hits</button>
+        <button type="button" role="tab" data-sub="hits" aria-selected="false">Transfers</button>
         <button type="button" role="tab" data-sub="mavericks" aria-selected="false">Mavericks</button>
       </div>
       <article class="card tbl-card" id="stats-body"></article>
@@ -1148,7 +1163,7 @@
       el.innerHTML = `${statsSub === 'captains' ? gwCaptainsHtml() : ''}<h2>${def.title} <span class="sub">${span([S.gws[0], S.gws[S.gws.length - 1]])}</span></h2>
         <p class="lead">${esc(def.lead(S))}</p>
         <div class="table-wrap"><table class="stat-tbl"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>
-        <p class="tbl-foot">Tap a column to sort; tap a manager for their gameweeks.</p>`;
+        <p class="tbl-foot">Tap a column to sort; tap a manager for their gameweeks.</p>${statsSub === 'hits' ? transfersHtml() : ''}`;
     }
 
     function gwCaptainsHtml() {
@@ -1173,6 +1188,26 @@
         <p class="lead">${lead}</p>
         <ul class="gwc-sum">${summary}</ul>
         <div class="gwc-teams">${col('A')}${col('B')}</div>
+      </div>`;
+    }
+
+    let tvMode = 'worst';
+    function transfersHtml() {
+      const T = S.transfers;
+      if (!T) return '';
+      const list = T[tvMode];
+      const row = x => `<li>
+          <div class="tv-top"><span class="tv-who"><span class="tag ${tclass(x.team)}">${esc(team(x.team).short || x.team)}</span><b>${esc(x.name)}</b> · GW${x.gw}${x.wildcard ? ' (Wildcard)' : ''}</span><b class="tv-gain ${x.gain < 0 ? 'neg' : 'pos'}">${signed(x.gain)}</b></div>
+          <div class="tv-move">Sold <b>${esc(x.out)}</b> (${x.out_pts} pts) for <b>${esc(x.in)}</b> (${x.in_pts} pts)${x.hit ? ` · ${minus(x.hit)} hit share` : ''}</div>
+        </li>`;
+      return `<div class="tv">
+        <h2>${tvMode === 'worst' ? 'Worst' : 'Best'} transfers of the season</h2>
+        <div class="subtabs tv-switch" role="tablist" aria-label="Worst or best">
+          <button type="button" role="tab" data-tv="worst" aria-selected="${tvMode === 'worst'}">Worst</button>
+          <button type="button" role="tab" data-tv="best" aria-selected="${tvMode === 'best'}">Best</button>
+        </div>
+        <p class="lead">Each transfer is judged over ${T.window} gameweeks, the week it was made and the next ${T.window - 1}: what the player bought scored minus the player sold, less a share of any hit that week. Free Hit weeks aren’t counted.${T.pending ? ` ${T.pending} recent transfer${T.pending > 1 ? 's' : ''} will be judged once ${T.window} gameweeks have passed.` : ''}</p>
+        ${list.length ? `<ol class="tv-list">${list.map(row).join('')}</ol>` : '<p class="empty">No transfers judged yet.</p>'}
       </div>`;
     }
 
@@ -1298,7 +1333,7 @@
       if (a === 'tables') return ['tables', TABLE_SUBS.includes(b) ? b : 'live'];
       if (a === 'h2h') return ['h2h'];
       if (a === 'fines') return ['fines'];
-      if (a === 'stats') return ['stats', STATS_SUBS.includes(b) ? b : statsSub];
+      if (a === 'stats') return ['stats', b === 'transfers' ? 'hits' : STATS_SUBS.includes(b) ? b : statsSub];
       return ['battle'];
     }
     function show(section, sub, push = true) {
@@ -1333,6 +1368,8 @@
       if (b) show(b.closest('[data-group]').dataset.group, b.dataset.sub);
     });
     $('#stats-body').addEventListener('click', e => {
+      const tv = e.target.closest('button[data-tv]');
+      if (tv) { tvMode = tv.dataset.tv; renderStats(); return; }
       const sb = e.target.closest('button[data-ssort]');
       if (sb) {
         const k = sb.dataset.ssort, st = statSort[statsSub];
