@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-06T16:58:10Z",
+  "last_updated": "2026-12-06T17:27:57Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-06T16:58:10Z"
+  "last_checked": "2026-12-06T17:27:57Z"
  },
  "status": {
   "ok": true,
@@ -67,7 +67,7 @@
         "kickoff": "2026-12-06T16:30:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 0,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -93,7 +93,7 @@
         "kickoff": "2026-12-06T16:30:00Z"
        }
       ],
-      "pts": 4,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -115,7 +115,7 @@
         "kickoff": "2026-12-06T16:30:00Z"
        }
       ],
-      "pts": 4,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -188,7 +188,7 @@
         "kickoff": "2026-12-06T16:30:00Z"
        }
       ],
-      "pts": 4,
+      "pts": 1,
       "owners": 3,
       "captains": 0,
       "picks": 3,
@@ -326,7 +326,7 @@
         "kickoff": "2026-12-06T16:30:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 9,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -381,12 +381,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 5679,
-    "B": 5701
+    "A": 5671,
+    "B": 5700
    },
    "leader": "B",
    "loser": "A",
-   "margin": 22,
+   "margin": 29,
    "through_gw": 14,
    "includes_live_gw": 14,
    "total_gws": 38,
@@ -671,14 +671,14 @@
    "gw": 14,
    "status": "live",
    "scores": {
-    "A": 277,
-    "B": 292
+    "A": 269,
+    "B": 291
    },
    "cumulative": {
-    "A": 5679,
-    "B": 5701
+    "A": 5671,
+    "B": 5700
    },
-   "margin": 15,
+   "margin": 22,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -1074,8 +1074,8 @@
    "entry_name": "Fornaldinho",
    "team": "A",
    "rank": 5,
-   "gw_net": 32,
-   "season_net": 852,
+   "gw_net": 31,
+   "season_net": 851,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -1187,9 +1187,9 @@
     },
     {
      "gw": 14,
-     "points": 32,
+     "points": 31,
      "hits": 0,
-     "net": 32
+     "net": 31
     }
    ]
   },
@@ -1199,9 +1199,9 @@
    "fpl_name": "Ryan Skingle",
    "entry_name": "Not Too Xabi",
    "team": "A",
-   "rank": 2,
-   "gw_net": 69,
-   "season_net": 871,
+   "rank": 3,
+   "gw_net": 66,
+   "season_net": 868,
    "hits": 8,
    "fines_total": 35,
    "fines_paid": 0,
@@ -1313,9 +1313,9 @@
     },
     {
      "gw": 14,
-     "points": 69,
+     "points": 66,
      "hits": 0,
-     "net": 69
+     "net": 66
     }
    ]
   },
@@ -1326,8 +1326,8 @@
    "entry_name": "Hard Hat-trick",
    "team": "A",
    "rank": 9,
-   "gw_net": 38,
-   "season_net": 802,
+   "gw_net": 35,
+   "season_net": 799,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -1439,9 +1439,9 @@
     },
     {
      "gw": 14,
-     "points": 38,
+     "points": 35,
      "hits": 0,
-     "net": 38
+     "net": 35
     }
    ]
   },
@@ -1452,8 +1452,8 @@
    "entry_name": "When's the deadline?",
    "team": "A",
    "rank": 7,
-   "gw_net": 37,
-   "season_net": 827,
+   "gw_net": 36,
+   "season_net": 826,
    "hits": 4,
    "fines_total": 35,
    "fines_paid": 0,
@@ -1565,9 +1565,9 @@
     },
     {
      "gw": 14,
-     "points": 37,
+     "points": 36,
      "hits": 0,
-     "net": 37
+     "net": 36
     }
    ]
   },
@@ -1829,7 +1829,7 @@
    "fpl_name": "Bradley Padget",
    "entry_name": "Red Djed Redemption",
    "team": "B",
-   "rank": 3,
+   "rank": 2,
    "gw_net": 68,
    "season_net": 869,
    "hits": 4,
@@ -2082,8 +2082,8 @@
    "entry_name": "John's Team",
    "team": "B",
    "rank": 10,
-   "gw_net": 32,
-   "season_net": 793,
+   "gw_net": 29,
+   "season_net": 790,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -2195,9 +2195,9 @@
     },
     {
      "gw": 14,
-     "points": 32,
+     "points": 29,
      "hits": 0,
-     "net": 32
+     "net": 29
     }
    ]
   },
@@ -2207,9 +2207,9 @@
    "fpl_name": "Harry Davies",
    "entry_name": "Quantum of Tzolis",
    "team": "B",
-   "rank": 11,
-   "gw_net": 36,
-   "season_net": 761,
+   "rank": 12,
+   "gw_net": 33,
+   "season_net": 758,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -2321,9 +2321,9 @@
     },
     {
      "gw": 14,
-     "points": 36,
+     "points": 33,
      "hits": 0,
-     "net": 36
+     "net": 33
     }
    ]
   },
@@ -2334,8 +2334,8 @@
    "entry_name": "Levels Redux",
    "team": "B",
    "rank": 13,
-   "gw_net": 28,
-   "season_net": 744,
+   "gw_net": 33,
+   "season_net": 749,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -2447,9 +2447,9 @@
     },
     {
      "gw": 14,
-     "points": 28,
+     "points": 33,
      "hits": 0,
-     "net": 28
+     "net": 33
     }
    ]
   }
@@ -2486,10 +2486,10 @@
     "a": 6025190,
     "b": 5623761,
     "totals": {
-     "a": 827,
+     "a": 826,
      "b": 848
     },
-    "margin": 21,
+    "margin": 22,
     "leader": "b",
     "drinks": [
      "a"
@@ -2500,7 +2500,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 37,
+     "a": 36,
      "b": 44
     }
    },
@@ -2509,8 +2509,8 @@
     "a": 1682680,
     "b": 4891707,
     "totals": {
-     "a": 802,
-     "b": 761
+     "a": 799,
+     "b": 758
     },
     "margin": 41,
     "leader": "a",
@@ -2523,8 +2523,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 38,
-     "b": 36
+     "a": 35,
+     "b": 33
     }
    },
    {
@@ -2556,9 +2556,9 @@
     "b": 6587060,
     "totals": {
      "a": 761,
-     "b": 793
+     "b": 790
     },
-    "margin": 32,
+    "margin": 29,
     "leader": "b",
     "drinks": [
      "a"
@@ -2570,7 +2570,7 @@
     },
     "gw": {
      "a": 29,
-     "b": 32
+     "b": 29
     }
    },
    {
@@ -2578,10 +2578,10 @@
     "a": 5824053,
     "b": 734772,
     "totals": {
-     "a": 852,
-     "b": 744
+     "a": 851,
+     "b": 749
     },
-    "margin": 108,
+    "margin": 102,
     "leader": "a",
     "drinks": [
      "b"
@@ -2592,8 +2592,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 32,
-     "b": 28
+     "a": 31,
+     "b": 33
     }
    },
    {
@@ -2601,13 +2601,13 @@
     "a": 408318,
     "b": 2746708,
     "totals": {
-     "a": 871,
+     "a": 868,
      "b": 869
     },
-    "margin": 2,
-    "leader": "a",
+    "margin": 1,
+    "leader": "b",
     "drinks": [
-     "b"
+     "a"
     ],
     "wins": {
      "a": 5,
@@ -2615,14 +2615,14 @@
      "draws": 0
     },
     "gw": {
-     "a": 69,
+     "a": 66,
      "b": 68
     }
    }
   ],
   "summary": {
-   "A": 3,
-   "B": 4,
+   "A": 2,
+   "B": 5,
    "level": 0
   }
  },
