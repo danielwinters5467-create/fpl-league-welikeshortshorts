@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-06T15:27:47Z",
+  "last_updated": "2026-12-06T15:57:11Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-06T15:28:06Z"
+  "last_checked": "2026-12-06T15:57:11Z"
  },
  "status": {
   "ok": true,
@@ -93,7 +93,7 @@
         "kickoff": "2026-12-06T14:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 0,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -159,7 +159,7 @@
         "kickoff": "2026-12-06T14:00:00Z"
        }
       ],
-      "pts": 3,
+      "pts": 2,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -559,12 +559,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 5666,
+    "A": 5664,
     "B": 5679
    },
    "leader": "B",
    "loser": "A",
-   "margin": 13,
+   "margin": 15,
    "through_gw": 14,
    "includes_live_gw": 14,
    "total_gws": 38,
@@ -849,14 +849,14 @@
    "gw": 14,
    "status": "live",
    "scores": {
-    "A": 264,
+    "A": 262,
     "B": 270
    },
    "cumulative": {
-    "A": 5666,
+    "A": 5664,
     "B": 5679
    },
-   "margin": 6,
+   "margin": 8,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -1000,8 +1000,8 @@
    "entry_name": "Smiths Superstars",
    "team": "A",
    "rank": 14,
-   "gw_net": 28,
-   "season_net": 710,
+   "gw_net": 26,
+   "season_net": 708,
    "hits": 12,
    "fines_total": 35,
    "fines_paid": 0,
@@ -1113,9 +1113,9 @@
     },
     {
      "gw": 14,
-     "points": 28,
+     "points": 26,
      "hits": 0,
-     "net": 28
+     "net": 26
     }
    ]
   },
@@ -2710,10 +2710,10 @@
     "a": 6415688,
     "b": 2401215,
     "totals": {
-     "a": 710,
+     "a": 708,
      "b": 810
     },
-    "margin": 100,
+    "margin": 102,
     "leader": "b",
     "drinks": [
      "a"
@@ -2724,7 +2724,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 28,
+     "a": 26,
      "b": 36
     }
    },
