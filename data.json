@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-06T17:58:29Z",
+  "last_updated": "2026-12-06T18:25:43Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-06T17:58:29Z"
+  "last_checked": "2026-12-06T18:25:43Z"
  },
  "status": {
   "ok": true,
@@ -25,321 +25,15 @@
   "rollover_from": [],
   "to_play": {
    "A": {
-    "players": [
-     {
-      "name": "Raya",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "TOT",
-        "home": false,
-        "kickoff": "2026-12-06T16:30:00Z"
-       }
-      ],
-      "pts": 3,
-      "owners": 3,
-      "captains": 0,
-      "picks": 3,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Konsa",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "TOT",
-        "home": false,
-        "kickoff": "2026-12-06T16:30:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Calafiori",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "TOT",
-        "home": false,
-        "kickoff": "2026-12-06T16:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Gabriel",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "TOT",
-        "home": false,
-        "kickoff": "2026-12-06T16:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Ryan Skingle",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Madueke",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "TOT",
-        "home": false,
-        "kickoff": "2026-12-06T16:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Ødegaard",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "TOT",
-        "home": false,
-        "kickoff": "2026-12-06T16:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     }
-    ],
+    "players": [],
     "picks_left": 0,
-    "picks_playing": 9,
+    "picks_playing": 0,
     "captains_left": 0
    },
    "B": {
-    "players": [
-     {
-      "name": "Calafiori",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "TOT",
-        "home": false,
-        "kickoff": "2026-12-06T16:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 3,
-      "captains": 0,
-      "picks": 3,
-      "managers": [
-       [
-        "John Brassel",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Raya",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "TOT",
-        "home": false,
-        "kickoff": "2026-12-06T16:30:00Z"
-       }
-      ],
-      "pts": 3,
-      "owners": 3,
-      "captains": 0,
-      "picks": 3,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "John Brassel",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Kinsky",
-      "club": "TOT",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "ARS",
-        "home": true,
-        "kickoff": "2026-12-06T16:30:00Z"
-       }
-      ],
-      "pts": 6,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Van Hecke",
-      "club": "TOT",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "ARS",
-        "home": true,
-        "kickoff": "2026-12-06T16:30:00Z"
-       }
-      ],
-      "pts": 6,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "John Brassel",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Ødegaard",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "TOT",
-        "home": false,
-        "kickoff": "2026-12-06T16:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Harry Davies",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Kudus",
-      "club": "TOT",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "ARS",
-        "home": true,
-        "kickoff": "2026-12-06T16:30:00Z"
-       }
-      ],
-      "pts": 10,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     }
-    ],
+    "players": [],
     "picks_left": 0,
-    "picks_playing": 13,
+    "picks_playing": 0,
     "captains_left": 0
    }
   },
@@ -381,12 +75,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 5683,
-    "B": 5732
+    "A": 5695,
+    "B": 5718
    },
    "leader": "B",
    "loser": "A",
-   "margin": 49,
+   "margin": 23,
    "through_gw": 14,
    "includes_live_gw": 14,
    "total_gws": 38,
@@ -671,14 +365,14 @@
    "gw": 14,
    "status": "live",
    "scores": {
-    "A": 281,
-    "B": 323
+    "A": 293,
+    "B": 309
    },
    "cumulative": {
-    "A": 5683,
-    "B": 5732
+    "A": 5695,
+    "B": 5718
    },
-   "margin": 42,
+   "margin": 16,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -1073,9 +767,9 @@
    "fpl_name": "Harry James",
    "entry_name": "Fornaldinho",
    "team": "A",
-   "rank": 6,
-   "gw_net": 32,
-   "season_net": 852,
+   "rank": 5,
+   "gw_net": 34,
+   "season_net": 854,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -1187,9 +881,9 @@
     },
     {
      "gw": 14,
-     "points": 32,
+     "points": 34,
      "hits": 0,
-     "net": 32
+     "net": 34
     }
    ]
   },
@@ -1199,9 +893,9 @@
    "fpl_name": "Ryan Skingle",
    "entry_name": "Not Too Xabi",
    "team": "A",
-   "rank": 2,
-   "gw_net": 67,
-   "season_net": 869,
+   "rank": 1,
+   "gw_net": 75,
+   "season_net": 877,
    "hits": 8,
    "fines_total": 35,
    "fines_paid": 0,
@@ -1313,9 +1007,9 @@
     },
     {
      "gw": 14,
-     "points": 67,
+     "points": 75,
      "hits": 0,
-     "net": 67
+     "net": 75
     }
    ]
   },
@@ -1452,8 +1146,8 @@
    "entry_name": "When's the deadline?",
    "team": "A",
    "rank": 7,
-   "gw_net": 38,
-   "season_net": 828,
+   "gw_net": 40,
+   "season_net": 830,
    "hits": 4,
    "fines_total": 35,
    "fines_paid": 0,
@@ -1565,9 +1259,9 @@
     },
     {
      "gw": 14,
-     "points": 38,
+     "points": 40,
      "hits": 0,
-     "net": 38
+     "net": 40
     }
    ]
   },
@@ -1703,9 +1397,9 @@
    "fpl_name": "James Harvey",
    "entry_name": "Ha! Guéhi!",
    "team": "B",
-   "rank": 5,
-   "gw_net": 49,
-   "season_net": 853,
+   "rank": 6,
+   "gw_net": 46,
+   "season_net": 850,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -1817,9 +1511,9 @@
     },
     {
      "gw": 14,
-     "points": 49,
+     "points": 46,
      "hits": 0,
-     "net": 49
+     "net": 46
     }
    ]
   },
@@ -1829,7 +1523,7 @@
    "fpl_name": "Bradley Padget",
    "entry_name": "Red Djed Redemption",
    "team": "B",
-   "rank": 2,
+   "rank": 3,
    "gw_net": 68,
    "season_net": 869,
    "hits": 4,
@@ -1956,8 +1650,8 @@
    "entry_name": "TwitterGameNow",
    "team": "B",
    "rank": 8,
-   "gw_net": 42,
-   "season_net": 816,
+   "gw_net": 39,
+   "season_net": 813,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -2069,9 +1763,9 @@
     },
     {
      "gw": 14,
-     "points": 42,
+     "points": 39,
      "hits": 0,
-     "net": 42
+     "net": 39
     }
    ]
   },
@@ -2082,8 +1776,8 @@
    "entry_name": "John's Team",
    "team": "B",
    "rank": 10,
-   "gw_net": 37,
-   "season_net": 798,
+   "gw_net": 33,
+   "season_net": 794,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -2195,9 +1889,9 @@
     },
     {
      "gw": 14,
-     "points": 37,
+     "points": 33,
      "hits": 0,
-     "net": 37
+     "net": 33
     }
    ]
   },
@@ -2334,8 +2028,8 @@
    "entry_name": "Levels Redux",
    "team": "B",
    "rank": 13,
-   "gw_net": 41,
-   "season_net": 757,
+   "gw_net": 37,
+   "season_net": 753,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -2447,9 +2141,9 @@
     },
     {
      "gw": 14,
-     "points": 41,
+     "points": 37,
      "hits": 0,
-     "net": 41
+     "net": 37
     }
    ]
   }
@@ -2486,10 +2180,10 @@
     "a": 6025190,
     "b": 5623761,
     "totals": {
-     "a": 828,
-     "b": 853
+     "a": 830,
+     "b": 850
     },
-    "margin": 25,
+    "margin": 20,
     "leader": "b",
     "drinks": [
      "a"
@@ -2500,8 +2194,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 38,
-     "b": 49
+     "a": 40,
+     "b": 46
     }
    },
    {
@@ -2533,9 +2227,9 @@
     "b": 2401215,
     "totals": {
      "a": 708,
-     "b": 816
+     "b": 813
     },
-    "margin": 108,
+    "margin": 105,
     "leader": "b",
     "drinks": [
      "a"
@@ -2547,7 +2241,7 @@
     },
     "gw": {
      "a": 26,
-     "b": 42
+     "b": 39
     }
    },
    {
@@ -2556,9 +2250,9 @@
     "b": 6587060,
     "totals": {
      "a": 764,
-     "b": 798
+     "b": 794
     },
-    "margin": 34,
+    "margin": 30,
     "leader": "b",
     "drinks": [
      "a"
@@ -2570,7 +2264,7 @@
     },
     "gw": {
      "a": 32,
-     "b": 37
+     "b": 33
     }
    },
    {
@@ -2578,10 +2272,10 @@
     "a": 5824053,
     "b": 734772,
     "totals": {
-     "a": 852,
-     "b": 757
+     "a": 854,
+     "b": 753
     },
-    "margin": 95,
+    "margin": 101,
     "leader": "a",
     "drinks": [
      "b"
@@ -2592,8 +2286,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 32,
-     "b": 41
+     "a": 34,
+     "b": 37
     }
    },
    {
@@ -2601,13 +2295,12 @@
     "a": 408318,
     "b": 2746708,
     "totals": {
-     "a": 869,
+     "a": 877,
      "b": 869
     },
-    "margin": 0,
-    "leader": "tie",
+    "margin": 8,
+    "leader": "a",
     "drinks": [
-     "a",
      "b"
     ],
     "wins": {
@@ -2616,15 +2309,15 @@
      "draws": 0
     },
     "gw": {
-     "a": 67,
+     "a": 75,
      "b": 68
     }
    }
   ],
   "summary": {
-   "A": 2,
+   "A": 3,
    "B": 4,
-   "level": 1
+   "level": 0
   }
  },
  "alltime": {
