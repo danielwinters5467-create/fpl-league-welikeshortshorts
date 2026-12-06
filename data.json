@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-06T15:57:11Z",
+  "last_updated": "2026-12-06T16:25:53Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-06T15:57:11Z"
+  "last_checked": "2026-12-06T16:25:53Z"
  },
  "status": {
   "ok": true,
@@ -26,150 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "Barnes",
-      "club": "NEW",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "SUN",
-        "home": true,
-        "kickoff": "2026-12-06T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 3,
-      "captains": 0,
-      "picks": 3,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Hall",
-      "club": "NEW",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "SUN",
-        "home": true,
-        "kickoff": "2026-12-06T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Bassey",
-      "club": "FUL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": false,
-        "kickoff": "2026-12-06T14:00:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Elanga",
-      "club": "NEW",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "SUN",
-        "home": true,
-        "kickoff": "2026-12-06T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "King",
-      "club": "FUL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": false,
-        "kickoff": "2026-12-06T14:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Leno",
-      "club": "FUL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": false,
-        "kickoff": "2026-12-06T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
      {
       "name": "Raya",
       "club": "ARS",
@@ -316,45 +172,11 @@
      }
     ],
     "picks_left": 9,
-    "picks_playing": 9,
+    "picks_playing": 0,
     "captains_left": 0
    },
    "B": {
     "players": [
-     {
-      "name": "Barnes",
-      "club": "NEW",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "SUN",
-        "home": true,
-        "kickoff": "2026-12-06T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 4,
-      "captains": 0,
-      "picks": 4,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "Bradley Padget",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
      {
       "name": "Calafiori",
       "club": "ARS",
@@ -517,7 +339,7 @@
      }
     ],
     "picks_left": 13,
-    "picks_playing": 4,
+    "picks_playing": 0,
     "captains_left": 0
    }
   },
