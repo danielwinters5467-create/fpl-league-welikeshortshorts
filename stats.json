@@ -12,7 +12,8 @@
   10,
   11,
   12,
-  13
+  13,
+  14
  ],
  "rules": {
   "maverick_ownership_pct": 10,
@@ -24,10 +25,10 @@
    "id": 4826712,
    "name": "Daniel Winters",
    "team": "A",
-   "total": 148,
-   "avg": 11.4,
-   "blanks": 6,
-   "missed": 156,
+   "total": 152,
+   "avg": 10.9,
+   "blanks": 7,
+   "missed": 164,
    "best": {
     "gw": 2,
     "player": "Haaland",
@@ -124,6 +125,13 @@
      "pts": 16,
      "mult": 2,
      "missed": 0
+    },
+    {
+     "gw": 14,
+     "player": "Tavernier",
+     "pts": 4,
+     "mult": 2,
+     "missed": 8
     }
    ]
   },
@@ -131,8 +139,8 @@
    "id": 6415688,
    "name": "Mark Smith",
    "team": "A",
-   "total": 140,
-   "avg": 10.8,
+   "total": 152,
+   "avg": 10.9,
    "blanks": 6,
    "missed": 178,
    "best": {
@@ -231,6 +239,13 @@
      "pts": 16,
      "mult": 2,
      "missed": 4
+    },
+    {
+     "gw": 14,
+     "player": "Haaland",
+     "pts": 12,
+     "mult": 2,
+     "missed": 0
     }
    ]
   },
@@ -238,10 +253,10 @@
    "id": 4633756,
    "name": "Billy James",
    "team": "A",
-   "total": 189,
-   "avg": 14.5,
+   "total": 201,
+   "avg": 14.4,
    "blanks": 5,
-   "missed": 144,
+   "missed": 158,
    "best": {
     "gw": 2,
     "player": "B.Fernandes",
@@ -338,6 +353,13 @@
      "pts": 16,
      "mult": 2,
      "missed": 0
+    },
+    {
+     "gw": 14,
+     "player": "Haaland",
+     "pts": 12,
+     "mult": 2,
+     "missed": 14
     }
    ]
   },
@@ -345,8 +367,8 @@
    "id": 5824053,
    "name": "Harry James",
    "team": "A",
-   "total": 195,
-   "avg": 15.0,
+   "total": 207,
+   "avg": 14.8,
    "blanks": 6,
    "missed": 138,
    "best": {
@@ -445,6 +467,13 @@
      "pts": 16,
      "mult": 2,
      "missed": 2
+    },
+    {
+     "gw": 14,
+     "player": "Haaland",
+     "pts": 12,
+     "mult": 2,
+     "missed": 0
     }
    ]
   },
@@ -452,14 +481,14 @@
    "id": 408318,
    "name": "Ryan Skingle",
    "team": "A",
-   "total": 165,
-   "avg": 12.7,
+   "total": 197,
+   "avg": 14.1,
    "blanks": 5,
    "missed": 176,
    "best": {
-    "gw": 3,
-    "player": "Haaland",
-    "pts": 27
+    "gw": 14,
+    "player": "B.Fernandes",
+    "pts": 32
    },
    "weeks": [
     {
@@ -552,6 +581,13 @@
      "pts": 16,
      "mult": 2,
      "missed": 4
+    },
+    {
+     "gw": 14,
+     "player": "B.Fernandes",
+     "pts": 32,
+     "mult": 2,
+     "missed": 0
     }
    ]
   },
@@ -559,7 +595,7 @@
    "id": 1682680,
    "name": "Adam Knauer",
    "team": "A",
-   "total": 149,
+   "total": 161,
    "avg": 11.5,
    "blanks": 7,
    "missed": 190,
@@ -659,6 +695,13 @@
      "pts": 16,
      "mult": 2,
      "missed": 14
+    },
+    {
+     "gw": 14,
+     "player": "Haaland",
+     "pts": 12,
+     "mult": 2,
+     "missed": 0
     }
    ]
   },
@@ -666,10 +709,10 @@
    "id": 6025190,
    "name": "James Ward",
    "team": "A",
-   "total": 183,
-   "avg": 14.1,
-   "blanks": 4,
-   "missed": 154,
+   "total": 187,
+   "avg": 13.4,
+   "blanks": 5,
+   "missed": 168,
    "best": {
     "gw": 3,
     "player": "Haaland",
@@ -766,6 +809,13 @@
      "pts": 16,
      "mult": 2,
      "missed": 4
+    },
+    {
+     "gw": 14,
+     "player": "Evanilson",
+     "pts": 4,
+     "mult": 2,
+     "missed": 14
     }
    ]
   },
@@ -773,10 +823,10 @@
    "id": 1927158,
    "name": "Sam Ovens",
    "team": "B",
-   "total": 192,
-   "avg": 14.8,
+   "total": 204,
+   "avg": 14.6,
    "blanks": 5,
-   "missed": 138,
+   "missed": 152,
    "best": {
     "gw": 2,
     "player": "B.Fernandes",
@@ -873,6 +923,13 @@
      "pts": 16,
      "mult": 2,
      "missed": 4
+    },
+    {
+     "gw": 14,
+     "player": "Haaland",
+     "pts": 12,
+     "mult": 2,
+     "missed": 14
     }
    ]
   },
@@ -880,10 +937,10 @@
    "id": 5623761,
    "name": "James Harvey",
    "team": "B",
-   "total": 177,
-   "avg": 13.6,
+   "total": 189,
+   "avg": 13.5,
    "blanks": 5,
-   "missed": 116,
+   "missed": 130,
    "best": {
     "gw": 3,
     "player": "Haaland",
@@ -980,6 +1037,13 @@
      "pts": 16,
      "mult": 2,
      "missed": 4
+    },
+    {
+     "gw": 14,
+     "player": "Haaland",
+     "pts": 12,
+     "mult": 2,
+     "missed": 14
     }
    ]
   },
@@ -987,8 +1051,8 @@
    "id": 2746708,
    "name": "Bradley Padget",
    "team": "B",
-   "total": 199,
-   "avg": 15.3,
+   "total": 231,
+   "avg": 16.5,
    "blanks": 4,
    "missed": 118,
    "best": {
@@ -1087,6 +1151,13 @@
      "pts": 16,
      "mult": 2,
      "missed": 4
+    },
+    {
+     "gw": 14,
+     "player": "B.Fernandes",
+     "pts": 32,
+     "mult": 2,
+     "missed": 0
     }
    ]
   },
@@ -1094,10 +1165,10 @@
    "id": 2401215,
    "name": "Jack Sutton",
    "team": "B",
-   "total": 157,
-   "avg": 12.1,
-   "blanks": 7,
-   "missed": 162,
+   "total": 161,
+   "avg": 11.5,
+   "blanks": 8,
+   "missed": 174,
    "best": {
     "gw": 2,
     "player": "B.Fernandes",
@@ -1194,6 +1265,13 @@
      "pts": 4,
      "mult": 2,
      "missed": 16
+    },
+    {
+     "gw": 14,
+     "player": "Tavernier",
+     "pts": 4,
+     "mult": 2,
+     "missed": 12
     }
    ]
   },
@@ -1201,10 +1279,10 @@
    "id": 6587060,
    "name": "John Brassel",
    "team": "B",
-   "total": 136,
-   "avg": 10.5,
-   "blanks": 7,
-   "missed": 168,
+   "total": 140,
+   "avg": 10.0,
+   "blanks": 8,
+   "missed": 176,
    "best": {
     "gw": 2,
     "player": "Haaland",
@@ -1301,6 +1379,13 @@
      "pts": 4,
      "mult": 2,
      "missed": 12
+    },
+    {
+     "gw": 14,
+     "player": "Isak",
+     "pts": 4,
+     "mult": 2,
+     "missed": 8
     }
    ]
   },
@@ -1308,10 +1393,10 @@
    "id": 4891707,
    "name": "Harry Davies",
    "team": "B",
-   "total": 136,
-   "avg": 10.5,
-   "blanks": 7,
-   "missed": 158,
+   "total": 140,
+   "avg": 10.0,
+   "blanks": 8,
+   "missed": 166,
    "best": {
     "gw": 2,
     "player": "Haaland",
@@ -1408,6 +1493,13 @@
      "pts": 0,
      "mult": 2,
      "missed": 30
+    },
+    {
+     "gw": 14,
+     "player": "Isak",
+     "pts": 4,
+     "mult": 2,
+     "missed": 8
     }
    ]
   },
@@ -1415,10 +1507,10 @@
    "id": 734772,
    "name": "James Emerton",
    "team": "B",
-   "total": 155,
-   "avg": 11.9,
-   "blanks": 6,
-   "missed": 140,
+   "total": 159,
+   "avg": 11.4,
+   "blanks": 7,
+   "missed": 156,
    "best": {
     "gw": 3,
     "player": "Haaland",
@@ -1515,6 +1607,13 @@
      "pts": 4,
      "mult": 2,
      "missed": 18
+    },
+    {
+     "gw": 14,
+     "player": "Isak",
+     "pts": 4,
+     "mult": 2,
+     "missed": 16
     }
    ]
   }
@@ -1526,7 +1625,7 @@
    "team": "A",
    "hits": 0,
    "hit_points": 0,
-   "transfers": 11,
+   "transfers": 12,
    "hit_return": 0,
    "worst": null,
    "weeks": []
@@ -1537,7 +1636,7 @@
    "team": "A",
    "hits": 3,
    "hit_points": 12,
-   "transfers": 14,
+   "transfers": 15,
    "hit_return": 18,
    "worst": {
     "gw": 12,
@@ -1577,7 +1676,7 @@
    "team": "A",
    "hits": 0,
    "hit_points": 0,
-   "transfers": 10,
+   "transfers": 12,
    "hit_return": 0,
    "worst": null,
    "weeks": []
@@ -1652,7 +1751,7 @@
    "team": "A",
    "hits": 1,
    "hit_points": 4,
-   "transfers": 12,
+   "transfers": 14,
    "hit_return": -4,
    "worst": {
     "gw": 7,
@@ -1681,7 +1780,7 @@
    "team": "B",
    "hits": 0,
    "hit_points": 0,
-   "transfers": 9,
+   "transfers": 10,
    "hit_return": 0,
    "worst": null,
    "weeks": []
@@ -1692,7 +1791,7 @@
    "team": "B",
    "hits": 0,
    "hit_points": 0,
-   "transfers": 11,
+   "transfers": 13,
    "hit_return": 0,
    "worst": null,
    "weeks": []
@@ -1732,7 +1831,7 @@
    "team": "B",
    "hits": 0,
    "hit_points": 0,
-   "transfers": 10,
+   "transfers": 11,
    "hit_return": 0,
    "worst": null,
    "weeks": []
@@ -1776,8 +1875,8 @@
    "id": 4826712,
    "name": "Daniel Winters",
    "team": "A",
-   "points": 82,
-   "picks": 21,
+   "points": 85,
+   "picks": 23,
    "best": {
     "gw": 12,
     "player": "Ajer",
@@ -1789,8 +1888,8 @@
    "id": 6415688,
    "name": "Mark Smith",
    "team": "A",
-   "points": 199,
-   "picks": 61,
+   "points": 208,
+   "picks": 68,
    "best": {
     "gw": 3,
     "player": "Mitchell",
@@ -1815,8 +1914,8 @@
    "id": 5824053,
    "name": "Harry James",
    "team": "A",
-   "points": 120,
-   "picks": 27,
+   "points": 123,
+   "picks": 30,
    "best": {
     "gw": 12,
     "player": "Manzambi",
@@ -1828,8 +1927,8 @@
    "id": 408318,
    "name": "Ryan Skingle",
    "team": "A",
-   "points": 97,
-   "picks": 21,
+   "points": 98,
+   "picks": 22,
    "best": {
     "gw": 1,
     "player": "De Cuyper",
@@ -1867,8 +1966,8 @@
    "id": 1927158,
    "name": "Sam Ovens",
    "team": "B",
-   "points": 120,
-   "picks": 26,
+   "points": 121,
+   "picks": 27,
    "best": {
     "gw": 12,
     "player": "Gibbs-White",
@@ -1880,8 +1979,8 @@
    "id": 5623761,
    "name": "James Harvey",
    "team": "B",
-   "points": 37,
-   "picks": 7,
+   "points": 39,
+   "picks": 9,
    "best": {
     "gw": 6,
     "player": "O'Shea",
@@ -1893,8 +1992,8 @@
    "id": 2746708,
    "name": "Bradley Padget",
    "team": "B",
-   "points": 29,
-   "picks": 10,
+   "points": 30,
+   "picks": 11,
    "best": {
     "gw": 7,
     "player": "Tavernier",
@@ -1906,8 +2005,8 @@
    "id": 2401215,
    "name": "Jack Sutton",
    "team": "B",
-   "points": 101,
-   "picks": 24,
+   "points": 110,
+   "picks": 26,
    "best": {
     "gw": 10,
     "player": "Barry",
@@ -1919,8 +2018,8 @@
    "id": 6587060,
    "name": "John Brassel",
    "team": "B",
-   "points": 105,
-   "picks": 22,
+   "points": 106,
+   "picks": 23,
    "best": {
     "gw": 3,
     "player": "Suzuki",
@@ -1932,8 +2031,8 @@
    "id": 4891707,
    "name": "Harry Davies",
    "team": "B",
-   "points": 125,
-   "picks": 29,
+   "points": 131,
+   "picks": 30,
    "best": {
     "gw": 13,
     "player": "Barnes",
@@ -1945,8 +2044,8 @@
    "id": 734772,
    "name": "James Emerton",
    "team": "B",
-   "points": 208,
-   "picks": 50,
+   "points": 226,
+   "picks": 54,
    "best": {
     "gw": 3,
     "player": "Gakpo",
@@ -1956,9 +2055,9 @@
   }
  ],
  "risk": {
-  "gw": 14,
-  "basis": "confirmed",
-  "deadline": "2026-12-05T11:00:00Z",
+  "gw": 15,
+  "basis": "projected",
+  "deadline": "2026-12-12T13:30:00Z",
   "threshold": 3,
   "players": [
    {
@@ -1967,14 +2066,14 @@
     "club": "BHA",
     "fixtures": [
      {
-      "opp": "NFO",
-      "home": false,
-      "kickoff": "2026-12-05T17:30:00Z"
+      "opp": "EVE",
+      "home": true,
+      "kickoff": "2026-12-13T14:00:00Z"
      }
     ],
     "A": 5,
-    "B": 1,
-    "net": 4,
+    "B": 2,
+    "net": 3,
     "owners": {
      "A": [
       [
@@ -2000,69 +2099,12 @@
      ],
      "B": [
       [
-       "John Brassel",
-       1
-      ]
-     ]
-    }
-   },
-   {
-    "el": 379,
-    "name": "Isak",
-    "club": "LIV",
-    "fixtures": [
-     {
-      "opp": "CHE",
-      "home": false,
-      "kickoff": "2026-12-05T12:30:00Z"
-     }
-    ],
-    "A": 5,
-    "B": 8,
-    "net": -3,
-    "owners": {
-     "A": [
-      [
-       "Daniel Winters",
-       1
-      ],
-      [
-       "Harry James",
-       1
-      ],
-      [
-       "Ryan Skingle",
-       1
-      ],
-      [
-       "Adam Knauer",
-       1
-      ],
-      [
-       "James Ward",
-       1
-      ]
-     ],
-     "B": [
-      [
        "Bradley Padget",
        1
       ],
       [
-       "Jack Sutton",
-       1
-      ],
-      [
        "John Brassel",
-       2
-      ],
-      [
-       "Harry Davies",
-       2
-      ],
-      [
-       "James Emerton",
-       2
+       1
       ]
      ]
     }
@@ -2072,7 +2114,7 @@
  "transfers": {
   "1": {
    "weeks": 1,
-   "judged": 177,
+   "judged": 187,
    "pending": 0,
    "didnt_play": 65,
    "worst": [
@@ -2181,6 +2223,19 @@
      "wildcard": false
     },
     {
+     "gw": 14,
+     "id": 4633756,
+     "name": "Billy James",
+     "team": "A",
+     "in": "Bogle",
+     "out": "Vuskovic",
+     "in_pts": 2,
+     "out_pts": 9,
+     "hit": 0.0,
+     "gain": -7,
+     "wildcard": false
+    },
+    {
      "gw": 3,
      "id": 408318,
      "name": "Ryan Skingle",
@@ -2192,19 +2247,6 @@
      "hit": 1.3,
      "gain": -6,
      "wildcard": false
-    },
-    {
-     "gw": 6,
-     "id": 408318,
-     "name": "Ryan Skingle",
-     "team": "A",
-     "in": "Saka",
-     "out": "Palmer",
-     "in_pts": 2,
-     "out_pts": 8,
-     "hit": 0.0,
-     "gain": -6,
-     "wildcard": true
     }
    ],
    "best": [
@@ -2342,9 +2384,9 @@
   },
   "3": {
    "weeks": 3,
-   "judged": 107,
-   "pending": 35,
-   "didnt_play": 100,
+   "judged": 118,
+   "pending": 24,
+   "didnt_play": 110,
    "worst": [
     {
      "gw": 11,
@@ -2518,6 +2560,19 @@
      "wildcard": false
     },
     {
+     "gw": 12,
+     "id": 1927158,
+     "name": "Sam Ovens",
+     "team": "B",
+     "in": "Calvert-Lewin",
+     "out": "Kostoulas",
+     "in_pts": 22,
+     "out_pts": 3,
+     "hit": 0.0,
+     "gain": 19,
+     "wildcard": false
+    },
+    {
      "gw": 9,
      "id": 408318,
      "name": "Ryan Skingle",
@@ -2594,27 +2649,14 @@
      "hit": 0.0,
      "gain": 14,
      "wildcard": false
-    },
-    {
-     "gw": 7,
-     "id": 6415688,
-     "name": "Mark Smith",
-     "team": "A",
-     "in": "Haaland",
-     "out": "Gyökeres",
-     "in_pts": 23,
-     "out_pts": 7,
-     "hit": 2.7,
-     "gain": 13,
-     "wildcard": false
     }
    ]
   }
  },
  "gw_captains": {
   "gw": 14,
-  "status": "live",
-  "next_deadline": null,
+  "status": "final",
+  "next_deadline": "2026-12-12T13:30:00Z",
   "rows": [
    {
     "id": 4826712,
@@ -2843,5 +2885,5 @@
    }
   ]
  },
- "generated": "2026-12-05T21:27:09Z"
+ "generated": "2026-12-07T12:09:45Z"
 }
