@@ -1,0 +1,57 @@
+{
+ "gw": 14,
+ "generated_at": "2026-12-07T09:23:42Z",
+ "source": "ai",
+ "status": "draft",
+ "basis": {
+  "scores": {
+   "A": 293,
+   "B": 309
+  },
+  "nets": {
+   "4826712": 32,
+   "6415688": 26,
+   "4633756": 48,
+   "5824053": 34,
+   "408318": 75,
+   "1682680": 38,
+   "6025190": 40,
+   "1927158": 49,
+   "5623761": 46,
+   "2746708": 68,
+   "2401215": 39,
+   "6587060": 33,
+   "4891707": 37,
+   "734772": 37
+  }
+ },
+ "headline": "Team B edge it by 16 as Skingle's Free Hit can't save Team A",
+ "whatsapp": "*GW14: Team B 309-293 Team A* ⚽\nTeam B take it by 16 (provisional until FPL confirms). *Team A pay £5 each*: Daniel, Mark, Billy, Harry J, Ryan, Adam and James W. That's £35 in the pot 💸\n\n⭐ *Star:* Ryan Skingle with 75 off a Free Hit, captain Bruno on 32 and +15 from his transfers. Carried Team A on his back and still lost.\n\n🥄 *Flop:* Mark Smith with 26. Haaland (C) only gave 12 and Elanga in for Rogers went -1.\n\n🧢 *Captain moment:* James Ward captained Evanilson for 4 points, missed 14 on the best option and left 17 on the bench. _Bold strategy._\n\nSeason race: Team B lead 5718 to 5695. Weekly record: B 8, A 6.",
+ "sections": [
+  {
+   "title": "The Result: Team B Nick It",
+   "text": "Team B take Gameweek 14 by 309 to 293, a 16-point margin, although FPL hasn't confirmed the numbers yet so nobody pop the champagne just yet. On these figures it's Team A paying up: £5 each for Daniel Winters, Mark Smith, Billy James, Harry James, Ryan Skingle, Adam Knauer and James Ward, £35 in total.\n\nThat moves the weekly head-to-head record to 8 wins for Team B and 6 for Team A, with no ties so far."
+  },
+  {
+   "title": "Star Man and Wooden Spoon",
+   "text": "Ryan Skingle tops the pile with 75, on a week where the FPL average was 45. He played his Free Hit, armbanded Bruno Fernandes for 32 and banked +15 from his transfers, with Calvert-Lewin (13) and Gabriel (10) both delivering. The only thing he couldn't fix was the rest of Team A.\n\nBradley Padget also went Free Hit and also captained Bruno for 32, finishing second on 68. But his transfers came out at -4. Swapping Verbruggen (9) for Trafford (2) is the one that stings.\n\nThe wooden spoon goes to Mark Smith on 26. He had Haaland (C) for 12, and a squad packed with differentials (Leno, Bassey, Justin, Rayan, Elanga, Manzambi, King) that returned a grand total of 9 between them. Elanga in for Rogers went -1 as well."
+  },
+  {
+   "title": "Captaincy Corner",
+   "text": "Bruno Fernandes was the armband of the week, with 16 base points doubled to 32 for Ryan and Bradley. Haaland managed 6 for anyone who backed him. That covered Sam Ovens, Billy James, James Harvey, Adam Knauer, Harry James and Mark Smith.\n\nThe blanks were where it got ugly. James Ward's Evanilson armband returned 4 and left him 14 short of the best option. Jack Sutton and Daniel Winters both went Tavernier for 4.\n\nTeam B had a full Isak cluster as well. Harry Davies, John Brassel and James Emerton all got 4 off him, and Emerton missed 16 compared with his best option. Team B won anyway, which will annoy Team A even more."
+  },
+  {
+   "title": "Transfers, Hits and the Bench of Shame",
+   "text": "Good news first: nobody took a hit this week. Billy James will still want his first move back, though. He sold Vuskovic (9) to bring in Bogle (2), and Calvert-Lewin (13) in for Barry (8) only partly rescued it, leaving him at -2 overall. Daniel Winters was the only other manager in the green, at +1 for Barnes in for Schade.\n\nBench points were the real crime scene. James Ward left 17 on the pine, while Jack Sutton and Daniel Winters each left 15. James Emerton parked 12, with Kudus (10) at least doing his bit among his differentials."
+  },
+  {
+   "title": "The Tequila Watch",
+   "text": "Billy James lost to Sam Ovens by a single point (48 v 49) and trails 860 to 877. James Ward fell to James Harvey 40-46 and is 20 behind at 830 v 850. Adam Knauer edged Harry Davies 38-37 and leads 802 to 762, so Davies is on the shot for now.\n\nMark Smith lost 26-39 to Jack Sutton and is a hefty 105 behind (708 v 813). Start practising the lime and salt. Daniel Winters lost by one to John Brassel (32 v 33) and trails 764 to 794.\n\nJames Emerton beat Harry James 37-34 but is still 101 adrift (753 v 854). Ryan Skingle beat Bradley Padget 75-68 in the Free Hit derby and now leads 877 to 869, which leaves Padget holding the tequila for now."
+  },
+  {
+   "title": "The Season Race",
+   "text": "Team B lead the overall race 5718 to 5695, a 23-point gap. That's tight enough that one good week could flip it, but if it stays this way it's £50 a head from Team A at the end of the season. Plenty of football left, but Team A would do well to stop captaining blanks."
+  }
+ ],
+ "model": "claude-opus-5-5"
+}

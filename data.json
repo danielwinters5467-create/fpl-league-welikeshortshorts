@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-06T18:25:43Z",
+  "last_updated": "2026-12-07T09:23:02Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-07T09:13:01Z"
+  "last_checked": "2026-12-07T09:23:02Z"
  },
  "status": {
   "ok": true,
@@ -4236,6 +4236,13 @@
   ]
  },
  "reports": [
+  {
+   "gw": 14,
+   "headline": "Team B edge it by 16 as Skingle's Free Hit can't save Team A",
+   "source": "ai",
+   "status": "draft",
+   "teaser": "Team B take Gameweek 14 by 309 to 293, a 16-point margin, although FPL hasn't confirmed the numbers yet so nobody pop the champagne just yet. On these figures it's Team A paying up: £5 each for Daniel Winters, Mark Smith, Billy James,…"
+  },
   {
    "gw": 13,
    "headline": "One Point! Team B Edge It 337-336 as Winters' 22-Point Bench Haunts Team A",
