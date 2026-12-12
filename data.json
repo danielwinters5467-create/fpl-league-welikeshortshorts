@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-12T15:12:05Z",
+  "last_updated": "2026-12-12T15:43:21Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-12T15:14:16Z"
+  "last_checked": "2026-12-12T15:43:21Z"
  },
  "status": {
   "ok": true,
@@ -101,7 +101,7 @@
         "kickoff": "2026-12-12T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 2,
       "owners": 3,
       "captains": 0,
       "picks": 3,
@@ -301,7 +301,7 @@
         "kickoff": "2026-12-12T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 4,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -1825,12 +1825,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 5717,
+    "A": 5723,
     "B": 5742
    },
    "leader": "B",
    "loser": "A",
-   "margin": 25,
+   "margin": 19,
    "through_gw": 15,
    "includes_live_gw": 15,
    "total_gws": 38,
@@ -2135,16 +2135,16 @@
    "gw": 15,
    "status": "live",
    "scores": {
-    "A": 22,
+    "A": 28,
     "B": 24
    },
    "cumulative": {
-    "A": 5717,
+    "A": 5723,
     "B": 5742
    },
-   "margin": 2,
-   "winner": "B",
-   "loser": "A",
+   "margin": 4,
+   "winner": "A",
+   "loser": "B",
    "stake": 5,
    "fine": 5,
    "rollover_from": [],
@@ -2160,8 +2160,8 @@
    "entry_name": "Winters FC",
    "team": "A",
    "rank": 11,
-   "gw_net": 4,
-   "season_net": 768,
+   "gw_net": 5,
+   "season_net": 769,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -2281,9 +2281,9 @@
     },
     {
      "gw": 15,
-     "points": 4,
+     "points": 5,
      "hits": 0,
-     "net": 4
+     "net": 5
     }
    ]
   },
@@ -2294,8 +2294,8 @@
    "entry_name": "Smiths Superstars",
    "team": "A",
    "rank": 14,
-   "gw_net": 3,
-   "season_net": 711,
+   "gw_net": 4,
+   "season_net": 712,
    "hits": 12,
    "fines_total": 40,
    "fines_paid": 0,
@@ -2415,9 +2415,9 @@
     },
     {
      "gw": 15,
-     "points": 3,
+     "points": 4,
      "hits": 0,
-     "net": 3
+     "net": 4
     }
    ]
   },
@@ -2562,8 +2562,8 @@
    "entry_name": "Fornaldinho",
    "team": "A",
    "rank": 5,
-   "gw_net": 3,
-   "season_net": 857,
+   "gw_net": 6,
+   "season_net": 860,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -2683,9 +2683,9 @@
     },
     {
      "gw": 15,
-     "points": 3,
+     "points": 6,
      "hits": 0,
-     "net": 3
+     "net": 6
     }
    ]
   },
@@ -2964,8 +2964,8 @@
    "entry_name": "When's the deadline?",
    "team": "A",
    "rank": 7,
-   "gw_net": 4,
-   "season_net": 834,
+   "gw_net": 5,
+   "season_net": 835,
    "hits": 4,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3085,9 +3085,9 @@
     },
     {
      "gw": 15,
-     "points": 4,
+     "points": 5,
      "hits": 0,
-     "net": 4
+     "net": 5
     }
    ]
   },
@@ -4062,10 +4062,10 @@
     "a": 6025190,
     "b": 5623761,
     "totals": {
-     "a": 834,
+     "a": 835,
      "b": 853
     },
-    "margin": 19,
+    "margin": 18,
     "leader": "b",
     "drinks": [
      "a"
@@ -4076,7 +4076,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 4,
+     "a": 5,
      "b": 3
     }
    },
@@ -4108,10 +4108,10 @@
     "a": 6415688,
     "b": 2401215,
     "totals": {
-     "a": 711,
+     "a": 712,
      "b": 817
     },
-    "margin": 106,
+    "margin": 105,
     "leader": "b",
     "drinks": [
      "a"
@@ -4122,7 +4122,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 3,
+     "a": 4,
      "b": 4
     }
    },
@@ -4131,10 +4131,10 @@
     "a": 4826712,
     "b": 6587060,
     "totals": {
-     "a": 768,
+     "a": 769,
      "b": 797
     },
-    "margin": 29,
+    "margin": 28,
     "leader": "b",
     "drinks": [
      "a"
@@ -4145,7 +4145,7 @@
      "draws": 3
     },
     "gw": {
-     "a": 4,
+     "a": 5,
      "b": 3
     }
    },
@@ -4154,10 +4154,10 @@
     "a": 5824053,
     "b": 734772,
     "totals": {
-     "a": 857,
+     "a": 860,
      "b": 756
     },
-    "margin": 101,
+    "margin": 104,
     "leader": "a",
     "drinks": [
      "b"
@@ -4168,7 +4168,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 3,
+     "a": 6,
      "b": 3
     }
    },
