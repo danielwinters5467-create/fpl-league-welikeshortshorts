@@ -2758,8 +2758,8 @@
     "captain": "Haaland",
     "vice": "Barnes",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 9,
+    "total": 18,
     "note": null
    },
    {
@@ -2780,8 +2780,8 @@
     "captain": "Haaland",
     "vice": "Gibbs-White",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 9,
+    "total": 18,
     "note": null
    },
    {
@@ -2791,8 +2791,8 @@
     "captain": "Haaland",
     "vice": "Isak",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 9,
+    "total": 18,
     "note": null
    },
    {
@@ -2802,8 +2802,8 @@
     "captain": "Haaland",
     "vice": "Gibbs-White",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 9,
+    "total": 18,
     "note": null
    },
    {
@@ -2813,8 +2813,8 @@
     "captain": "Haaland",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 9,
+    "total": 18,
     "note": null
    },
    {
@@ -2824,8 +2824,8 @@
     "captain": "Haaland",
     "vice": "Groß",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 9,
+    "total": 18,
     "note": null
    },
    {
@@ -2835,8 +2835,8 @@
     "captain": "Haaland",
     "vice": "Wirtz",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 9,
+    "total": 18,
     "note": null
    },
    {
@@ -2857,8 +2857,8 @@
     "captain": "Haaland",
     "vice": "Wirtz",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 9,
+    "total": 18,
     "note": null
    },
    {
@@ -2868,8 +2868,8 @@
     "captain": "Haaland",
     "vice": "De Cuyper",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 9,
+    "total": 18,
     "note": null
    },
    {
@@ -2879,8 +2879,8 @@
     "captain": "Haaland",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 9,
+    "total": 18,
     "note": null
    },
    {
@@ -2907,14 +2907,14 @@
    }
   ],
   "totals": {
-   "A": 12,
-   "B": 8
+   "A": 108,
+   "B": 72
   },
   "players": [
    {
     "name": "Haaland",
     "club": "MCI",
-    "pts": 1,
+    "pts": 9,
     "A": 6,
     "B": 4,
     "fixtures": [
@@ -2965,5 +2965,5 @@
    }
   ]
  },
- "generated": "2026-12-12T17:41:48Z"
+ "generated": "2026-12-12T19:03:20Z"
 }
