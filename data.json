@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-13T20:36:37Z",
+  "last_updated": "2026-12-13T21:07:58Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-13T20:36:37Z"
+  "last_checked": "2026-12-13T21:07:58Z"
  },
  "status": {
   "ok": true,
@@ -26,76 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "B.Fernandes",
-      "club": "MUN",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": false,
-        "kickoff": "2026-12-13T19:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Adam Knauer",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Cunha",
-      "club": "MUN",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": false,
-        "kickoff": "2026-12-13T19:00:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Richards",
-      "club": "CRY",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "MUN",
-        "home": true,
-        "kickoff": "2026-12-13T19:00:00Z"
-       }
-      ],
-      "pts": 6,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
      {
       "name": "Van Hecke",
       "club": "TOT",
@@ -158,33 +88,11 @@
      }
     ],
     "picks_left": 6,
-    "picks_playing": 4,
+    "picks_playing": 0,
     "captains_left": 0
    },
    "B": {
     "players": [
-     {
-      "name": "B.Fernandes",
-      "club": "MUN",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": false,
-        "kickoff": "2026-12-13T19:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 1,
-      "picks": 2,
-      "managers": [
-       [
-        "James Harvey",
-        2
-       ]
-      ]
-     },
      {
       "name": "Van Hecke",
       "club": "TOT",
@@ -291,8 +199,8 @@
      }
     ],
     "picks_left": 9,
-    "picks_playing": 2,
-    "captains_left": 2
+    "picks_playing": 0,
+    "captains_left": 1
    }
   },
   "last_kickoff": "2026-12-14T20:00:00Z",
@@ -333,12 +241,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 6167,
-    "B": 6170
+    "A": 6165,
+    "B": 6172
    },
    "leader": "B",
    "loser": "A",
-   "margin": 3,
+   "margin": 7,
    "through_gw": 15,
    "includes_live_gw": 15,
    "total_gws": 38,
@@ -643,14 +551,14 @@
    "gw": 15,
    "status": "live",
    "scores": {
-    "A": 472,
-    "B": 452
+    "A": 470,
+    "B": 454
    },
    "cumulative": {
-    "A": 6167,
-    "B": 6170
+    "A": 6165,
+    "B": 6172
    },
-   "margin": 20,
+   "margin": 16,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -802,8 +710,8 @@
    "entry_name": "Smiths Superstars",
    "team": "A",
    "rank": 14,
-   "gw_net": 85,
-   "season_net": 793,
+   "gw_net": 81,
+   "season_net": 789,
    "hits": 12,
    "fines_total": 40,
    "fines_paid": 0,
@@ -923,9 +831,9 @@
     },
     {
      "gw": 15,
-     "points": 85,
+     "points": 81,
      "hits": 0,
-     "net": 85
+     "net": 81
     }
    ]
   },
@@ -1337,9 +1245,9 @@
    "fpl_name": "Adam Knauer",
    "entry_name": "Hard Hat-trick",
    "team": "A",
-   "rank": 10,
-   "gw_net": 61,
-   "season_net": 863,
+   "rank": 9,
+   "gw_net": 62,
+   "season_net": 864,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -1459,9 +1367,9 @@
     },
     {
      "gw": 15,
-     "points": 61,
+     "points": 62,
      "hits": 0,
-     "net": 61
+     "net": 62
     }
    ]
   },
@@ -1472,8 +1380,8 @@
    "entry_name": "When's the deadline?",
    "team": "A",
    "rank": 8,
-   "gw_net": 47,
-   "season_net": 877,
+   "gw_net": 48,
+   "season_net": 878,
    "hits": 4,
    "fines_total": 40,
    "fines_paid": 0,
@@ -1593,9 +1501,9 @@
     },
     {
      "gw": 15,
-     "points": 47,
+     "points": 48,
      "hits": 0,
-     "net": 47
+     "net": 48
     }
    ]
   },
@@ -1740,8 +1648,8 @@
    "entry_name": "Ha! Guéhi!",
    "team": "B",
    "rank": 6,
-   "gw_net": 46,
-   "season_net": 896,
+   "gw_net": 48,
+   "season_net": 898,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -1861,9 +1769,9 @@
     },
     {
      "gw": 15,
-     "points": 46,
+     "points": 48,
      "hits": 0,
-     "net": 46
+     "net": 48
     }
    ]
   },
@@ -2570,10 +2478,10 @@
     "a": 6025190,
     "b": 5623761,
     "totals": {
-     "a": 877,
-     "b": 896
+     "a": 878,
+     "b": 898
     },
-    "margin": 19,
+    "margin": 20,
     "leader": "b",
     "drinks": [
      "a"
@@ -2584,8 +2492,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 47,
-     "b": 46
+     "a": 48,
+     "b": 48
     }
    },
    {
@@ -2593,10 +2501,10 @@
     "a": 1682680,
     "b": 4891707,
     "totals": {
-     "a": 863,
+     "a": 864,
      "b": 843
     },
-    "margin": 20,
+    "margin": 21,
     "leader": "a",
     "drinks": [
      "b"
@@ -2607,7 +2515,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 61,
+     "a": 62,
      "b": 81
     }
    },
@@ -2616,10 +2524,10 @@
     "a": 6415688,
     "b": 2401215,
     "totals": {
-     "a": 793,
+     "a": 789,
      "b": 885
     },
-    "margin": 92,
+    "margin": 96,
     "leader": "b",
     "drinks": [
      "a"
@@ -2630,7 +2538,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 85,
+     "a": 81,
      "b": 72
     }
    },
