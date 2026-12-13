@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-12T19:58:30Z",
+  "last_updated": "2026-12-13T14:02:36Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-13T13:33:27Z"
+  "last_checked": "2026-12-13T14:02:36Z"
  },
  "status": {
   "ok": true,
@@ -29,7 +29,7 @@
      {
       "name": "Raya",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "BOU",
@@ -75,7 +75,7 @@
      {
       "name": "De Cuyper",
       "club": "BHA",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "EVE",
@@ -117,7 +117,7 @@
      {
       "name": "Groß",
       "club": "BHA",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "EVE",
@@ -159,7 +159,7 @@
      {
       "name": "Gibbs-White",
       "club": "NFO",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "SUN",
@@ -189,7 +189,7 @@
      {
       "name": "Calafiori",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "BOU",
@@ -211,7 +211,7 @@
      {
       "name": "Konsa",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "BOU",
@@ -233,7 +233,7 @@
      {
       "name": "Tavernier",
       "club": "BOU",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "ARS",
@@ -473,8 +473,8 @@
       ]
      }
     ],
-    "picks_left": 45,
-    "picks_playing": 0,
+    "picks_left": 20,
+    "picks_playing": 25,
     "captains_left": 1
    },
    "B": {
@@ -482,7 +482,7 @@
      {
       "name": "De Cuyper",
       "club": "BHA",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "EVE",
@@ -524,7 +524,7 @@
      {
       "name": "Gibbs-White",
       "club": "NFO",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "SUN",
@@ -558,7 +558,7 @@
      {
       "name": "Groß",
       "club": "BHA",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "EVE",
@@ -592,7 +592,7 @@
      {
       "name": "Raya",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "BOU",
@@ -622,7 +622,7 @@
      {
       "name": "Calafiori",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "BOU",
@@ -648,7 +648,7 @@
      {
       "name": "Verbruggen",
       "club": "BHA",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "EVE",
@@ -674,7 +674,7 @@
      {
       "name": "Ødegaard",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "BOU",
@@ -700,7 +700,7 @@
      {
       "name": "F.Kadıoğlu",
       "club": "BHA",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "EVE",
@@ -722,7 +722,7 @@
      {
       "name": "Forster",
       "club": "BOU",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "ARS",
@@ -744,7 +744,7 @@
      {
       "name": "J.Timber",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "BOU",
@@ -766,7 +766,7 @@
      {
       "name": "Silva",
       "club": "BOU",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "ARS",
@@ -788,7 +788,7 @@
      {
       "name": "Tavernier",
       "club": "BOU",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "ARS",
@@ -810,7 +810,7 @@
      {
       "name": "Vuskovic",
       "club": "BHA",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "EVE",
@@ -1042,8 +1042,8 @@
       ]
      }
     ],
-    "picks_left": 49,
-    "picks_playing": 0,
+    "picks_left": 20,
+    "picks_playing": 29,
     "captains_left": 3
    }
   },
