@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-13T15:50:02Z",
+  "last_updated": "2026-12-13T16:15:40Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-13T15:50:02Z"
+  "last_checked": "2026-12-13T16:15:40Z"
  },
  "status": {
   "ok": true,
@@ -26,276 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "Raya",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BOU",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 7,
-      "captains": 0,
-      "picks": 7,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Mark Smith",
-        1
-       ],
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "De Cuyper",
-      "club": "BHA",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 6,
-      "captains": 0,
-      "picks": 6,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Groß",
-      "club": "BHA",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 10,
-      "owners": 6,
-      "captains": 0,
-      "picks": 6,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Gibbs-White",
-      "club": "NFO",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "SUN",
-        "home": false,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 3,
-      "captains": 0,
-      "picks": 3,
-      "managers": [
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Calafiori",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BOU",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 5,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Konsa",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BOU",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Madueke",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BOU",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Rayan",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "ARS",
-        "home": false,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Tavernier",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "ARS",
-        "home": false,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Billy James",
-        1
-       ]
-      ]
-     },
      {
       "name": "N.Jackson",
       "club": "AVL",
@@ -518,361 +248,11 @@
      }
     ],
     "picks_left": 20,
-    "picks_playing": 27,
+    "picks_playing": 0,
     "captains_left": 1
    },
    "B": {
     "players": [
-     {
-      "name": "De Cuyper",
-      "club": "BHA",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 6,
-      "captains": 0,
-      "picks": 6,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Bradley Padget",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "John Brassel",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Gibbs-White",
-      "club": "NFO",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "SUN",
-        "home": false,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 4,
-      "captains": 0,
-      "picks": 4,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Bradley Padget",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Groß",
-      "club": "BHA",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 10,
-      "owners": 4,
-      "captains": 0,
-      "picks": 4,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "Bradley Padget",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "John Brassel",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Raya",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BOU",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 3,
-      "captains": 0,
-      "picks": 3,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "John Brassel",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Calafiori",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BOU",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 5,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Harry Davies",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Verbruggen",
-      "club": "BHA",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Bradley Padget",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Ødegaard",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BOU",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 15,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Harry Davies",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "F.Kadıoğlu",
-      "club": "BHA",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Forster",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "ARS",
-        "home": false,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "J.Timber",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BOU",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Jack Sutton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Silva",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "ARS",
-        "home": false,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Tavernier",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "ARS",
-        "home": false,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Vuskovic",
-      "club": "BHA",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": true,
-        "kickoff": "2026-12-13T14:00:00Z"
-       }
-      ],
-      "pts": 4,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Harvey",
-        1
-       ]
-      ]
-     },
      {
       "name": "N.Jackson",
       "club": "AVL",
@@ -1087,7 +467,7 @@
      }
     ],
     "picks_left": 20,
-    "picks_playing": 29,
+    "picks_playing": 0,
     "captains_left": 3
    }
   },
@@ -1130,11 +510,11 @@
   "season": {
    "totals": {
     "A": 5993,
-    "B": 6005
+    "B": 6013
    },
    "leader": "B",
    "loser": "A",
-   "margin": 12,
+   "margin": 20,
    "through_gw": 15,
    "includes_live_gw": 15,
    "total_gws": 38,
@@ -1440,13 +820,13 @@
    "status": "live",
    "scores": {
     "A": 298,
-    "B": 287
+    "B": 295
    },
    "cumulative": {
     "A": 5993,
-    "B": 6005
+    "B": 6013
    },
-   "margin": 11,
+   "margin": 3,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -2804,8 +2184,8 @@
    "entry_name": "TwitterGameNow",
    "team": "B",
    "rank": 8,
-   "gw_net": 42,
-   "season_net": 855,
+   "gw_net": 50,
+   "season_net": 863,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -2925,9 +2305,9 @@
     },
     {
      "gw": 15,
-     "points": 42,
+     "points": 50,
      "hits": 0,
-     "net": 42
+     "net": 50
     }
    ]
   },
@@ -3413,9 +2793,9 @@
     "b": 2401215,
     "totals": {
      "a": 736,
-     "b": 855
+     "b": 863
     },
-    "margin": 119,
+    "margin": 127,
     "leader": "b",
     "drinks": [
      "a"
@@ -3427,7 +2807,7 @@
     },
     "gw": {
      "a": 28,
-     "b": 42
+     "b": 50
     }
    },
    {
