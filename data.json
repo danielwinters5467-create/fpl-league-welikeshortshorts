@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-13T18:35:48Z",
+  "last_updated": "2026-12-13T19:11:14Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-13T18:35:48Z"
+  "last_checked": "2026-12-13T19:11:14Z"
  },
  "status": {
   "ok": true,
@@ -29,7 +29,7 @@
      {
       "name": "B.Fernandes",
       "club": "MUN",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "CRY",
@@ -37,7 +37,7 @@
         "kickoff": "2026-12-13T19:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -55,7 +55,7 @@
      {
       "name": "Cunha",
       "club": "MUN",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "CRY",
@@ -64,6 +64,28 @@
        }
       ],
       "pts": 0,
+      "owners": 1,
+      "captains": 0,
+      "picks": 1,
+      "managers": [
+       [
+        "Mark Smith",
+        1
+       ]
+      ]
+     },
+     {
+      "name": "Richards",
+      "club": "CRY",
+      "state": "playing",
+      "fixtures": [
+       {
+        "opp": "MUN",
+        "home": true,
+        "kickoff": "2026-12-13T19:00:00Z"
+       }
+      ],
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -135,8 +157,8 @@
       ]
      }
     ],
-    "picks_left": 9,
-    "picks_playing": 0,
+    "picks_left": 6,
+    "picks_playing": 4,
     "captains_left": 0
    },
    "B": {
@@ -144,7 +166,7 @@
      {
       "name": "B.Fernandes",
       "club": "MUN",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "CRY",
@@ -152,7 +174,7 @@
         "kickoff": "2026-12-13T19:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 1,
       "picks": 2,
@@ -268,8 +290,8 @@
       ]
      }
     ],
-    "picks_left": 11,
-    "picks_playing": 0,
+    "picks_left": 9,
+    "picks_playing": 2,
     "captains_left": 2
    }
   },
@@ -311,12 +333,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 6157,
-    "B": 6166
+    "A": 6160,
+    "B": 6168
    },
    "leader": "B",
    "loser": "A",
-   "margin": 9,
+   "margin": 8,
    "through_gw": 15,
    "includes_live_gw": 15,
    "total_gws": 38,
@@ -621,14 +643,14 @@
    "gw": 15,
    "status": "live",
    "scores": {
-    "A": 462,
-    "B": 448
+    "A": 465,
+    "B": 450
    },
    "cumulative": {
-    "A": 6157,
-    "B": 6166
+    "A": 6160,
+    "B": 6168
    },
-   "margin": 14,
+   "margin": 15,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -780,8 +802,8 @@
    "entry_name": "Smiths Superstars",
    "team": "A",
    "rank": 14,
-   "gw_net": 79,
-   "season_net": 787,
+   "gw_net": 80,
+   "season_net": 788,
    "hits": 12,
    "fines_total": 40,
    "fines_paid": 0,
@@ -901,9 +923,9 @@
     },
     {
      "gw": 15,
-     "points": 79,
+     "points": 80,
      "hits": 0,
-     "net": 79
+     "net": 80
     }
    ]
   },
@@ -1316,8 +1338,8 @@
    "entry_name": "Hard Hat-trick",
    "team": "A",
    "rank": 10,
-   "gw_net": 59,
-   "season_net": 861,
+   "gw_net": 60,
+   "season_net": 862,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -1437,9 +1459,9 @@
     },
     {
      "gw": 15,
-     "points": 59,
+     "points": 60,
      "hits": 0,
-     "net": 59
+     "net": 60
     }
    ]
   },
@@ -1450,8 +1472,8 @@
    "entry_name": "When's the deadline?",
    "team": "A",
    "rank": 8,
-   "gw_net": 45,
-   "season_net": 875,
+   "gw_net": 46,
+   "season_net": 876,
    "hits": 4,
    "fines_total": 40,
    "fines_paid": 0,
@@ -1571,9 +1593,9 @@
     },
     {
      "gw": 15,
-     "points": 45,
+     "points": 46,
      "hits": 0,
-     "net": 45
+     "net": 46
     }
    ]
   },
@@ -1718,8 +1740,8 @@
    "entry_name": "Ha! Guéhi!",
    "team": "B",
    "rank": 6,
-   "gw_net": 42,
-   "season_net": 892,
+   "gw_net": 44,
+   "season_net": 894,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -1839,9 +1861,9 @@
     },
     {
      "gw": 15,
-     "points": 42,
+     "points": 44,
      "hits": 0,
-     "net": 42
+     "net": 44
     }
    ]
   },
@@ -2548,10 +2570,10 @@
     "a": 6025190,
     "b": 5623761,
     "totals": {
-     "a": 875,
-     "b": 892
+     "a": 876,
+     "b": 894
     },
-    "margin": 17,
+    "margin": 18,
     "leader": "b",
     "drinks": [
      "a"
@@ -2562,8 +2584,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 45,
-     "b": 42
+     "a": 46,
+     "b": 44
     }
    },
    {
@@ -2571,10 +2593,10 @@
     "a": 1682680,
     "b": 4891707,
     "totals": {
-     "a": 861,
+     "a": 862,
      "b": 843
     },
-    "margin": 18,
+    "margin": 19,
     "leader": "a",
     "drinks": [
      "b"
@@ -2585,7 +2607,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 59,
+     "a": 60,
      "b": 81
     }
    },
@@ -2594,10 +2616,10 @@
     "a": 6415688,
     "b": 2401215,
     "totals": {
-     "a": 787,
+     "a": 788,
      "b": 885
     },
-    "margin": 98,
+    "margin": 97,
     "leader": "b",
     "drinks": [
      "a"
@@ -2608,7 +2630,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 79,
+     "a": 80,
      "b": 72
     }
    },
