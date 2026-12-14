@@ -2901,14 +2901,14 @@
     "captain": "Kudus",
     "vice": "Enzo",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 2,
+    "total": 4,
     "note": null
    }
   ],
   "totals": {
    "A": 112,
-   "B": 96
+   "B": 98
   },
   "players": [
    {
@@ -2953,7 +2953,7 @@
    {
     "name": "Kudus",
     "club": "TOT",
-    "pts": 1,
+    "pts": 2,
     "A": 0,
     "B": 1,
     "fixtures": [
@@ -2965,5 +2965,5 @@
    }
   ]
  },
- "generated": "2026-12-14T20:29:16Z"
+ "generated": "2026-12-14T21:50:09Z"
 }
