@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-13T21:07:58Z",
+  "last_updated": "2026-12-14T20:29:16Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-14T19:59:13Z"
+  "last_checked": "2026-12-14T20:29:16Z"
  },
  "status": {
   "ok": true,
@@ -29,7 +29,7 @@
      {
       "name": "Van Hecke",
       "club": "TOT",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "HUL",
@@ -67,7 +67,7 @@
      {
       "name": "Marmoush",
       "club": "TOT",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "HUL",
@@ -87,8 +87,8 @@
       ]
      }
     ],
-    "picks_left": 6,
-    "picks_playing": 0,
+    "picks_left": 0,
+    "picks_playing": 6,
     "captains_left": 0
    },
    "B": {
@@ -96,7 +96,7 @@
      {
       "name": "Van Hecke",
       "club": "TOT",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "HUL",
@@ -130,7 +130,7 @@
      {
       "name": "Kinsky",
       "club": "TOT",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "HUL",
@@ -138,7 +138,7 @@
         "kickoff": "2026-12-14T20:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": -2,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -156,7 +156,7 @@
      {
       "name": "Kudus",
       "club": "TOT",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "HUL",
@@ -164,7 +164,7 @@
         "kickoff": "2026-12-14T20:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 1,
       "picks": 2,
@@ -178,7 +178,7 @@
      {
       "name": "Robertson",
       "club": "TOT",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "HUL",
@@ -198,8 +198,8 @@
       ]
      }
     ],
-    "picks_left": 9,
-    "picks_playing": 0,
+    "picks_left": 0,
+    "picks_playing": 9,
     "captains_left": 1
    }
   },
@@ -242,11 +242,11 @@
   "season": {
    "totals": {
     "A": 6165,
-    "B": 6172
+    "B": 6170
    },
    "leader": "B",
    "loser": "A",
-   "margin": 7,
+   "margin": 5,
    "through_gw": 15,
    "includes_live_gw": 15,
    "total_gws": 38,
@@ -552,13 +552,13 @@
    "status": "live",
    "scores": {
     "A": 470,
-    "B": 454
+    "B": 452
    },
    "cumulative": {
     "A": 6165,
-    "B": 6172
+    "B": 6170
    },
-   "margin": 16,
+   "margin": 18,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -1648,8 +1648,8 @@
    "entry_name": "Ha! Guéhi!",
    "team": "B",
    "rank": 6,
-   "gw_net": 48,
-   "season_net": 898,
+   "gw_net": 46,
+   "season_net": 896,
    "hits": 0,
    "fines_total": 30,
    "fines_paid": 0,
@@ -1769,9 +1769,9 @@
     },
     {
      "gw": 15,
-     "points": 48,
+     "points": 46,
      "hits": 0,
-     "net": 48
+     "net": 46
     }
    ]
   },
@@ -2479,9 +2479,9 @@
     "b": 5623761,
     "totals": {
      "a": 878,
-     "b": 898
+     "b": 896
     },
-    "margin": 20,
+    "margin": 18,
     "leader": "b",
     "drinks": [
      "a"
@@ -2493,7 +2493,7 @@
     },
     "gw": {
      "a": 48,
-     "b": 48
+     "b": 46
     }
    },
    {
