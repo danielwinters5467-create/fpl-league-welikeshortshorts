@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-14T22:18:57Z",
+  "last_updated": "2026-12-15T09:24:35Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-15T09:14:44Z"
+  "last_checked": "2026-12-15T09:24:35Z"
  },
  "status": {
   "ok": true,
@@ -4368,6 +4368,13 @@
   ]
  },
  "reports": [
+  {
+   "gw": 15,
+   "headline": "Team A edge it by 16 as Padget wildcards Jackson out before his 20-pointer",
+   "source": "ai",
+   "status": "draft",
+   "teaser": "Team A edged it this week, 473 to 457, a 16-point margin. If that holds, all seven Team B players are each £5 lighter, £35 in total. Remember the scores are still provisional until FPL signs off on the gameweek.\n\nThe weekly record reads…"
+  },
   {
    "gw": 14,
    "headline": "Team B edge it by 16 as Skingle's Free Hit can't save Team A",
