@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-19T17:38:43Z",
+  "last_updated": "2026-12-19T18:05:43Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-19T17:38:43Z"
+  "last_checked": "2026-12-19T18:05:43Z"
  },
  "status": {
   "ok": true,
@@ -702,7 +702,7 @@
         "kickoff": "2026-12-19T17:30:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 4,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -1180,11 +1180,11 @@
   "season": {
    "totals": {
     "A": 6520,
-    "B": 6461
+    "B": 6464
    },
    "leader": "A",
    "loser": "B",
-   "margin": 59,
+   "margin": 56,
    "through_gw": 16,
    "includes_live_gw": 16,
    "total_gws": 38,
@@ -1510,13 +1510,13 @@
    "status": "live",
    "scores": {
     "A": 352,
-    "B": 286
+    "B": 289
    },
    "cumulative": {
     "A": 6520,
-    "B": 6461
+    "B": 6464
    },
-   "margin": 66,
+   "margin": 63,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -3380,8 +3380,8 @@
    "entry_name": "Levels Redux",
    "team": "B",
    "rank": 13,
-   "gw_net": 37,
-   "season_net": 855,
+   "gw_net": 40,
+   "season_net": 858,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -3509,9 +3509,9 @@
     },
     {
      "gw": 16,
-     "points": 37,
+     "points": 40,
      "hits": 0,
-     "net": 37
+     "net": 40
     }
    ]
   }
@@ -3641,9 +3641,9 @@
     "b": 734772,
     "totals": {
      "a": 972,
-     "b": 855
+     "b": 858
     },
-    "margin": 117,
+    "margin": 114,
     "leader": "a",
     "drinks": [
      "b"
@@ -3655,7 +3655,7 @@
     },
     "gw": {
      "a": 48,
-     "b": 37
+     "b": 40
     }
    },
    {
