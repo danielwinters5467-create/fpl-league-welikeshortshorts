@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-19T14:13:39Z",
+  "last_updated": "2026-12-19T14:43:01Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-19T14:13:39Z"
+  "last_checked": "2026-12-19T14:43:01Z"
  },
  "status": {
   "ok": true,
@@ -26,54 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "Barnes",
-      "club": "NEW",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BRE",
-        "home": false,
-        "kickoff": "2026-12-19T12:30:00Z"
-       }
-      ],
-      "pts": 18,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "O.Dango",
-      "club": "BRE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NEW",
-        "home": true,
-        "kickoff": "2026-12-19T12:30:00Z"
-       }
-      ],
-      "pts": 8,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Harry James",
-        1
-       ]
-      ]
-     },
      {
       "name": "Haaland",
       "club": "MCI",
@@ -912,103 +864,11 @@
      }
     ],
     "picks_left": 82,
-    "picks_playing": 3,
+    "picks_playing": 0,
     "captains_left": 7
    },
    "B": {
     "players": [
-     {
-      "name": "Barnes",
-      "club": "NEW",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BRE",
-        "home": false,
-        "kickoff": "2026-12-19T12:30:00Z"
-       }
-      ],
-      "pts": 18,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Ajer",
-      "club": "BRE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NEW",
-        "home": true,
-        "kickoff": "2026-12-19T12:30:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Bradley Padget",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Kelleher",
-      "club": "BRE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NEW",
-        "home": true,
-        "kickoff": "2026-12-19T12:30:00Z"
-       }
-      ],
-      "pts": -4,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Bradley Padget",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Thiago",
-      "club": "BRE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NEW",
-        "home": true,
-        "kickoff": "2026-12-19T12:30:00Z"
-       }
-      ],
-      "pts": 5,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Bradley Padget",
-        1
-       ]
-      ]
-     },
      {
       "name": "Haaland",
       "club": "MCI",
@@ -1819,7 +1679,7 @@
      }
     ],
     "picks_left": 86,
-    "picks_playing": 5,
+    "picks_playing": 0,
     "captains_left": 7
    }
   },
@@ -1861,12 +1721,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 6212,
-    "B": 6212
+    "A": 6211,
+    "B": 6214
    },
-   "leader": "tie",
-   "loser": null,
-   "margin": 0,
+   "leader": "B",
+   "loser": "A",
+   "margin": 3,
    "through_gw": 16,
    "includes_live_gw": 16,
    "total_gws": 38,
@@ -2191,14 +2051,14 @@
    "gw": 16,
    "status": "live",
    "scores": {
-    "A": 44,
-    "B": 37
+    "A": 43,
+    "B": 39
    },
    "cumulative": {
-    "A": 6212,
-    "B": 6212
+    "A": 6211,
+    "B": 6214
    },
-   "margin": 7,
+   "margin": 4,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -2642,8 +2502,8 @@
    "entry_name": "Fornaldinho",
    "team": "A",
    "rank": 3,
-   "gw_net": 8,
-   "season_net": 932,
+   "gw_net": 7,
+   "season_net": 931,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -2771,9 +2631,9 @@
     },
     {
      "gw": 16,
-     "points": 8,
+     "points": 7,
      "hits": 0,
-     "net": 8
+     "net": 7
     }
    ]
   },
@@ -3494,8 +3354,8 @@
    "entry_name": "Red Djed Redemption",
    "team": "B",
    "rank": 4,
-   "gw_net": 1,
-   "season_net": 924,
+   "gw_net": 3,
+   "season_net": 926,
    "hits": 4,
    "fines_total": 35,
    "fines_paid": 0,
@@ -3623,9 +3483,9 @@
     },
     {
      "gw": 16,
-     "points": 1,
+     "points": 3,
      "hits": 0,
-     "net": 1
+     "net": 3
     }
    ]
   },
@@ -4322,10 +4182,10 @@
     "a": 5824053,
     "b": 734772,
     "totals": {
-     "a": 932,
+     "a": 931,
      "b": 818
     },
-    "margin": 114,
+    "margin": 113,
     "leader": "a",
     "drinks": [
      "b"
@@ -4336,7 +4196,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 8,
+     "a": 7,
      "b": 0
     }
    },
@@ -4346,9 +4206,9 @@
     "b": 2746708,
     "totals": {
      "a": 948,
-     "b": 924
+     "b": 926
     },
-    "margin": 24,
+    "margin": 22,
     "leader": "a",
     "drinks": [
      "b"
@@ -4360,7 +4220,7 @@
     },
     "gw": {
      "a": 0,
-     "b": 1
+     "b": 3
     }
    }
   ],
