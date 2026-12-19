@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-19T14:43:01Z",
+  "last_updated": "2026-12-19T15:11:13Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-19T14:43:34Z"
+  "last_checked": "2026-12-19T15:11:13Z"
  },
  "status": {
   "ok": true,
@@ -29,7 +29,7 @@
      {
       "name": "Haaland",
       "club": "MCI",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "HUL",
@@ -37,7 +37,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 7,
       "captains": 7,
       "picks": 15,
@@ -75,7 +75,7 @@
      {
       "name": "Tavernier",
       "club": "BOU",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -83,7 +83,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 5,
       "captains": 0,
       "picks": 5,
@@ -113,7 +113,7 @@
      {
       "name": "Bogle",
       "club": "LEE",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "FUL",
@@ -121,7 +121,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -139,7 +139,7 @@
      {
       "name": "Calvert-Lewin",
       "club": "LEE",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "FUL",
@@ -147,7 +147,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -165,7 +165,7 @@
      {
       "name": "Evanilson",
       "club": "BOU",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -173,7 +173,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -191,7 +191,7 @@
      {
       "name": "Muharemović",
       "club": "LEE",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "FUL",
@@ -199,7 +199,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -217,7 +217,7 @@
      {
       "name": "Silva",
       "club": "BOU",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -225,7 +225,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -243,7 +243,7 @@
      {
       "name": "Anderson",
       "club": "MCI",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "HUL",
@@ -251,7 +251,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -265,7 +265,7 @@
      {
       "name": "Enzo",
       "club": "MCI",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "HUL",
@@ -273,7 +273,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -287,7 +287,7 @@
      {
       "name": "Hill",
       "club": "BOU",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -295,7 +295,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -309,7 +309,7 @@
      {
       "name": "Rayan",
       "club": "BOU",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -863,8 +863,8 @@
       ]
      }
     ],
-    "picks_left": 82,
-    "picks_playing": 0,
+    "picks_left": 48,
+    "picks_playing": 34,
     "captains_left": 7
    },
    "B": {
@@ -872,7 +872,7 @@
      {
       "name": "Haaland",
       "club": "MCI",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "HUL",
@@ -880,7 +880,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 7,
       "captains": 3,
       "picks": 10,
@@ -918,7 +918,7 @@
      {
       "name": "Tavernier",
       "club": "BOU",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -926,7 +926,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 4,
       "captains": 0,
       "picks": 4,
@@ -952,7 +952,7 @@
      {
       "name": "Muharemović",
       "club": "LEE",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "FUL",
@@ -960,7 +960,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 3,
       "captains": 0,
       "picks": 3,
@@ -982,7 +982,7 @@
      {
       "name": "Silva",
       "club": "BOU",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -990,7 +990,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 3,
       "captains": 0,
       "picks": 3,
@@ -1012,7 +1012,7 @@
      {
       "name": "Calvert-Lewin",
       "club": "LEE",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "FUL",
@@ -1020,7 +1020,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -1038,7 +1038,7 @@
      {
       "name": "Evanilson",
       "club": "BOU",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -1046,7 +1046,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -1064,7 +1064,7 @@
      {
       "name": "Hill",
       "club": "BOU",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -1072,7 +1072,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -1090,7 +1090,7 @@
      {
       "name": "Enzo",
       "club": "MCI",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "HUL",
@@ -1098,7 +1098,7 @@
         "kickoff": "2026-12-19T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -1678,8 +1678,8 @@
       ]
      }
     ],
-    "picks_left": 86,
-    "picks_playing": 0,
+    "picks_left": 59,
+    "picks_playing": 27,
     "captains_left": 7
    }
   },
@@ -1721,11 +1721,11 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 6211,
-    "B": 6214
+    "A": 6244,
+    "B": 6241
    },
-   "leader": "B",
-   "loser": "A",
+   "leader": "A",
+   "loser": "B",
    "margin": 3,
    "through_gw": 16,
    "includes_live_gw": 16,
@@ -2051,14 +2051,14 @@
    "gw": 16,
    "status": "live",
    "scores": {
-    "A": 43,
-    "B": 39
+    "A": 76,
+    "B": 66
    },
    "cumulative": {
-    "A": 6211,
-    "B": 6214
+    "A": 6244,
+    "B": 6241
    },
-   "margin": 4,
+   "margin": 10,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -2076,8 +2076,8 @@
    "entry_name": "Winters FC",
    "team": "A",
    "rank": 11,
-   "gw_net": 18,
-   "season_net": 862,
+   "gw_net": 23,
+   "season_net": 867,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -2205,9 +2205,9 @@
     },
     {
      "gw": 16,
-     "points": 18,
+     "points": 23,
      "hits": 0,
-     "net": 18
+     "net": 23
     }
    ]
   },
@@ -2218,8 +2218,8 @@
    "entry_name": "Smiths Superstars",
    "team": "A",
    "rank": 14,
-   "gw_net": 0,
-   "season_net": 790,
+   "gw_net": 4,
+   "season_net": 794,
    "hits": 12,
    "fines_total": 40,
    "fines_paid": 0,
@@ -2347,9 +2347,9 @@
     },
     {
      "gw": 16,
-     "points": 0,
+     "points": 4,
      "hits": 0,
-     "net": 0
+     "net": 4
     }
    ]
   },
@@ -2360,8 +2360,8 @@
    "entry_name": "We Got Taty",
    "team": "A",
    "rank": 5,
-   "gw_net": 0,
-   "season_net": 920,
+   "gw_net": 5,
+   "season_net": 925,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -2489,9 +2489,9 @@
     },
     {
      "gw": 16,
-     "points": 0,
+     "points": 5,
      "hits": 0,
-     "net": 0
+     "net": 5
     }
    ]
   },
@@ -2502,8 +2502,8 @@
    "entry_name": "Fornaldinho",
    "team": "A",
    "rank": 3,
-   "gw_net": 7,
-   "season_net": 931,
+   "gw_net": 11,
+   "season_net": 935,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -2631,9 +2631,9 @@
     },
     {
      "gw": 16,
-     "points": 7,
+     "points": 11,
      "hits": 0,
-     "net": 7
+     "net": 11
     }
    ]
   },
@@ -2644,8 +2644,8 @@
    "entry_name": "Not Too Xabi",
    "team": "A",
    "rank": 1,
-   "gw_net": 0,
-   "season_net": 948,
+   "gw_net": 5,
+   "season_net": 953,
    "hits": 8,
    "fines_total": 40,
    "fines_paid": 0,
@@ -2773,9 +2773,9 @@
     },
     {
      "gw": 16,
-     "points": 0,
+     "points": 5,
      "hits": 0,
-     "net": 0
+     "net": 5
     }
    ]
   },
@@ -2786,8 +2786,8 @@
    "entry_name": "Hard Hat-trick",
    "team": "A",
    "rank": 8,
-   "gw_net": 18,
-   "season_net": 883,
+   "gw_net": 22,
+   "season_net": 887,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -2915,9 +2915,9 @@
     },
     {
      "gw": 16,
-     "points": 18,
+     "points": 22,
      "hits": 0,
-     "net": 18
+     "net": 22
     }
    ]
   },
@@ -2928,8 +2928,8 @@
    "entry_name": "When's the deadline?",
    "team": "A",
    "rank": 9,
-   "gw_net": 0,
-   "season_net": 877,
+   "gw_net": 6,
+   "season_net": 883,
    "hits": 4,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3057,9 +3057,9 @@
     },
     {
      "gw": 16,
-     "points": 0,
+     "points": 6,
      "hits": 0,
-     "net": 0
+     "net": 6
     }
    ]
   },
@@ -3070,8 +3070,8 @@
    "entry_name": "The Differential",
    "team": "B",
    "rank": 2,
-   "gw_net": 0,
-   "season_net": 943,
+   "gw_net": 6,
+   "season_net": 949,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -3199,9 +3199,9 @@
     },
     {
      "gw": 16,
-     "points": 0,
+     "points": 6,
      "hits": 0,
-     "net": 0
+     "net": 6
     }
    ]
   },
@@ -3212,8 +3212,8 @@
    "entry_name": "Ha! Guéhi!",
    "team": "B",
    "rank": 7,
-   "gw_net": 0,
-   "season_net": 897,
+   "gw_net": 4,
+   "season_net": 901,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -3341,9 +3341,9 @@
     },
     {
      "gw": 16,
-     "points": 0,
+     "points": 4,
      "hits": 0,
-     "net": 0
+     "net": 4
     }
    ]
   },
@@ -3354,8 +3354,8 @@
    "entry_name": "Red Djed Redemption",
    "team": "B",
    "rank": 4,
-   "gw_net": 3,
-   "season_net": 926,
+   "gw_net": 8,
+   "season_net": 931,
    "hits": 4,
    "fines_total": 35,
    "fines_paid": 0,
@@ -3483,9 +3483,9 @@
     },
     {
      "gw": 16,
-     "points": 3,
+     "points": 8,
      "hits": 0,
-     "net": 3
+     "net": 8
     }
    ]
   },
@@ -3496,8 +3496,8 @@
    "entry_name": "TwitterGameNow",
    "team": "B",
    "rank": 6,
-   "gw_net": 18,
-   "season_net": 903,
+   "gw_net": 22,
+   "season_net": 907,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -3625,9 +3625,9 @@
     },
     {
      "gw": 16,
-     "points": 18,
+     "points": 22,
      "hits": 0,
-     "net": 18
+     "net": 22
     }
    ]
   },
@@ -3638,8 +3638,8 @@
    "entry_name": "John's Team",
    "team": "B",
    "rank": 10,
-   "gw_net": 0,
-   "season_net": 865,
+   "gw_net": 3,
+   "season_net": 868,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -3767,9 +3767,9 @@
     },
     {
      "gw": 16,
-     "points": 0,
+     "points": 3,
      "hits": 0,
-     "net": 0
+     "net": 3
     }
    ]
   },
@@ -3779,9 +3779,9 @@
    "fpl_name": "Harry Davies",
    "entry_name": "Quantum of Tzolis",
    "team": "B",
-   "rank": 11,
-   "gw_net": 18,
-   "season_net": 862,
+   "rank": 12,
+   "gw_net": 20,
+   "season_net": 864,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -3909,9 +3909,9 @@
     },
     {
      "gw": 16,
-     "points": 18,
+     "points": 20,
      "hits": 0,
-     "net": 18
+     "net": 20
     }
    ]
   },
@@ -3922,8 +3922,8 @@
    "entry_name": "Levels Redux",
    "team": "B",
    "rank": 13,
-   "gw_net": 0,
-   "season_net": 818,
+   "gw_net": 3,
+   "season_net": 821,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -4051,9 +4051,9 @@
     },
     {
      "gw": 16,
-     "points": 0,
+     "points": 3,
      "hits": 0,
-     "net": 0
+     "net": 3
     }
    ]
   }
@@ -4067,10 +4067,10 @@
     "a": 4633756,
     "b": 1927158,
     "totals": {
-     "a": 920,
-     "b": 943
+     "a": 925,
+     "b": 949
     },
-    "margin": 23,
+    "margin": 24,
     "leader": "b",
     "drinks": [
      "a"
@@ -4081,8 +4081,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 0,
-     "b": 0
+     "a": 5,
+     "b": 6
     }
    },
    {
@@ -4090,10 +4090,10 @@
     "a": 6025190,
     "b": 5623761,
     "totals": {
-     "a": 877,
-     "b": 897
+     "a": 883,
+     "b": 901
     },
-    "margin": 20,
+    "margin": 18,
     "leader": "b",
     "drinks": [
      "a"
@@ -4104,8 +4104,8 @@
      "draws": 1
     },
     "gw": {
-     "a": 0,
-     "b": 0
+     "a": 6,
+     "b": 4
     }
    },
    {
@@ -4113,10 +4113,10 @@
     "a": 1682680,
     "b": 4891707,
     "totals": {
-     "a": 883,
-     "b": 862
+     "a": 887,
+     "b": 864
     },
-    "margin": 21,
+    "margin": 23,
     "leader": "a",
     "drinks": [
      "b"
@@ -4127,8 +4127,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 18,
-     "b": 18
+     "a": 22,
+     "b": 20
     }
    },
    {
@@ -4136,8 +4136,8 @@
     "a": 6415688,
     "b": 2401215,
     "totals": {
-     "a": 790,
-     "b": 903
+     "a": 794,
+     "b": 907
     },
     "margin": 113,
     "leader": "b",
@@ -4150,8 +4150,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 0,
-     "b": 18
+     "a": 4,
+     "b": 22
     }
    },
    {
@@ -4159,10 +4159,10 @@
     "a": 4826712,
     "b": 6587060,
     "totals": {
-     "a": 862,
-     "b": 865
+     "a": 867,
+     "b": 868
     },
-    "margin": 3,
+    "margin": 1,
     "leader": "b",
     "drinks": [
      "a"
@@ -4173,8 +4173,8 @@
      "draws": 3
     },
     "gw": {
-     "a": 18,
-     "b": 0
+     "a": 23,
+     "b": 3
     }
    },
    {
@@ -4182,10 +4182,10 @@
     "a": 5824053,
     "b": 734772,
     "totals": {
-     "a": 931,
-     "b": 818
+     "a": 935,
+     "b": 821
     },
-    "margin": 113,
+    "margin": 114,
     "leader": "a",
     "drinks": [
      "b"
@@ -4196,8 +4196,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 7,
-     "b": 0
+     "a": 11,
+     "b": 3
     }
    },
    {
@@ -4205,8 +4205,8 @@
     "a": 408318,
     "b": 2746708,
     "totals": {
-     "a": 948,
-     "b": 926
+     "a": 953,
+     "b": 931
     },
     "margin": 22,
     "leader": "a",
@@ -4219,8 +4219,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 0,
-     "b": 3
+     "a": 5,
+     "b": 8
     }
    }
   ],

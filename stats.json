@@ -2906,8 +2906,8 @@
     "captain": "Haaland",
     "vice": "Tavernier",
     "triple": true,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 3,
     "note": null
    },
    {
@@ -2917,8 +2917,8 @@
     "captain": "Haaland",
     "vice": "Mateta",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 2,
     "note": null
    },
    {
@@ -2928,8 +2928,8 @@
     "captain": "Haaland",
     "vice": "Calvert-Lewin",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 2,
     "note": null
    },
    {
@@ -2939,8 +2939,8 @@
     "captain": "Haaland",
     "vice": "Tavernier",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 2,
     "note": null
    },
    {
@@ -2950,8 +2950,8 @@
     "captain": "Haaland",
     "vice": "De Cuyper",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 2,
     "note": null
    },
    {
@@ -2961,8 +2961,8 @@
     "captain": "Haaland",
     "vice": "N.Jackson",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 2,
     "note": null
    },
    {
@@ -2972,8 +2972,8 @@
     "captain": "Haaland",
     "vice": "Evanilson",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 2,
     "note": null
    },
    {
@@ -2994,8 +2994,8 @@
     "captain": "Haaland",
     "vice": "Barry",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 2,
     "note": null
    },
    {
@@ -3005,8 +3005,8 @@
     "captain": "Haaland",
     "vice": "De Cuyper",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 2,
     "note": null
    },
    {
@@ -3049,20 +3049,20 @@
     "captain": "Haaland",
     "vice": "Enzo",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 2,
     "note": null
    }
   ],
   "totals": {
-   "A": 0,
-   "B": 0
+   "A": 15,
+   "B": 6
   },
   "players": [
    {
     "name": "Haaland",
     "club": "MCI",
-    "pts": 0,
+    "pts": 1,
     "A": 7,
     "B": 3,
     "fixtures": [
@@ -3087,5 +3087,5 @@
    }
   ]
  },
- "generated": "2026-12-19T11:40:22Z"
+ "generated": "2026-12-19T15:11:13Z"
 }
