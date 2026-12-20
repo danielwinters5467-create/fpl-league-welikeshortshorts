@@ -2983,8 +2983,8 @@
     "captain": "De Cuyper",
     "vice": "Haaland",
     "triple": true,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 3,
     "note": null
    },
    {
@@ -3016,8 +3016,8 @@
     "captain": "De Cuyper",
     "vice": "Haaland",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 2,
     "note": null
    },
    {
@@ -3027,8 +3027,8 @@
     "captain": "De Cuyper",
     "vice": "Haaland",
     "triple": true,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 3,
     "note": null
    },
    {
@@ -3038,8 +3038,8 @@
     "captain": "De Cuyper",
     "vice": "Haaland",
     "triple": true,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 3,
     "note": null
    },
    {
@@ -3056,7 +3056,7 @@
   ],
   "totals": {
    "A": 195,
-   "B": 78
+   "B": 89
   },
   "players": [
    {
@@ -3075,7 +3075,7 @@
    {
     "name": "De Cuyper",
     "club": "BHA",
-    "pts": 0,
+    "pts": 1,
     "A": 0,
     "B": 4,
     "fixtures": [
@@ -3087,5 +3087,5 @@
    }
   ]
  },
- "generated": "2026-12-19T16:44:58Z"
+ "generated": "2026-12-20T14:27:34Z"
 }
