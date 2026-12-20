@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-20T17:04:53Z",
+  "last_updated": "2026-12-20T17:34:01Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-20T17:04:53Z"
+  "last_checked": "2026-12-20T17:34:01Z"
  },
  "status": {
   "ok": true,
@@ -101,7 +101,7 @@
         "kickoff": "2026-12-20T16:30:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 7,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -123,7 +123,7 @@
         "kickoff": "2026-12-20T16:30:00Z"
        }
       ],
-      "pts": 4,
+      "pts": 3,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -509,12 +509,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 6739,
+    "A": 6744,
     "B": 6766
    },
    "leader": "B",
    "loser": "A",
-   "margin": 27,
+   "margin": 22,
    "through_gw": 16,
    "includes_live_gw": 16,
    "total_gws": 38,
@@ -839,14 +839,14 @@
    "gw": 16,
    "status": "live",
    "scores": {
-    "A": 571,
+    "A": 576,
     "B": 591
    },
    "cumulative": {
-    "A": 6739,
+    "A": 6744,
     "B": 6766
    },
-   "margin": 20,
+   "margin": 15,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -1006,8 +1006,8 @@
    "entry_name": "Smiths Superstars",
    "team": "A",
    "rank": 13,
-   "gw_net": 78,
-   "season_net": 868,
+   "gw_net": 77,
+   "season_net": 867,
    "hits": 12,
    "fines_total": 40,
    "fines_paid": 0,
@@ -1135,9 +1135,9 @@
     },
     {
      "gw": 16,
-     "points": 78,
+     "points": 77,
      "hits": 0,
-     "net": 78
+     "net": 77
     }
    ]
   },
@@ -1574,8 +1574,8 @@
    "entry_name": "Hard Hat-trick",
    "team": "A",
    "rank": 8,
-   "gw_net": 92,
-   "season_net": 957,
+   "gw_net": 98,
+   "season_net": 963,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -1703,9 +1703,9 @@
     },
     {
      "gw": 16,
-     "points": 92,
+     "points": 98,
      "hits": 0,
-     "net": 92
+     "net": 98
     }
    ]
   },
@@ -2901,10 +2901,10 @@
     "a": 1682680,
     "b": 4891707,
     "totals": {
-     "a": 957,
+     "a": 963,
      "b": 933
     },
-    "margin": 24,
+    "margin": 30,
     "leader": "a",
     "drinks": [
      "b"
@@ -2915,7 +2915,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 92,
+     "a": 98,
      "b": 89
     }
    },
@@ -2924,10 +2924,10 @@
     "a": 6415688,
     "b": 2401215,
     "totals": {
-     "a": 868,
+     "a": 867,
      "b": 973
     },
-    "margin": 105,
+    "margin": 106,
     "leader": "b",
     "drinks": [
      "a"
@@ -2938,7 +2938,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 78,
+     "a": 77,
      "b": 88
     }
    },
