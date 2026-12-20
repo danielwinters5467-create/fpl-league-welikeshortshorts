@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-20T18:03:33Z",
+  "last_updated": "2026-12-20T18:24:15Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-20T18:03:33Z"
+  "last_checked": "2026-12-20T18:24:15Z"
  },
  "status": {
   "ok": true,
@@ -350,7 +350,7 @@
         "kickoff": "2026-12-20T16:30:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -510,11 +510,11 @@
   "season": {
    "totals": {
     "A": 6758,
-    "B": 6773
+    "B": 6774
    },
    "leader": "B",
    "loser": "A",
-   "margin": 15,
+   "margin": 16,
    "through_gw": 16,
    "includes_live_gw": 16,
    "total_gws": 38,
@@ -840,13 +840,13 @@
    "status": "live",
    "scores": {
     "A": 590,
-    "B": 598
+    "B": 599
    },
    "cumulative": {
     "A": 6758,
-    "B": 6773
+    "B": 6774
    },
-   "margin": 8,
+   "margin": 9,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -2284,8 +2284,8 @@
    "entry_name": "TwitterGameNow",
    "team": "B",
    "rank": 7,
-   "gw_net": 88,
-   "season_net": 973,
+   "gw_net": 89,
+   "season_net": 974,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2413,9 +2413,9 @@
     },
     {
      "gw": 16,
-     "points": 88,
+     "points": 89,
      "hits": 0,
-     "net": 88
+     "net": 89
     }
    ]
   },
@@ -2925,9 +2925,9 @@
     "b": 2401215,
     "totals": {
      "a": 867,
-     "b": 973
+     "b": 974
     },
-    "margin": 106,
+    "margin": 107,
     "leader": "b",
     "drinks": [
      "a"
@@ -2939,7 +2939,7 @@
     },
     "gw": {
      "a": 77,
-     "b": 88
+     "b": 89
     }
    },
    {
