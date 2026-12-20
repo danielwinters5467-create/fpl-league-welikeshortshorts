@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-20T18:53:32Z",
+  "last_updated": "2026-12-20T19:53:59Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-20T19:24:47Z"
+  "last_checked": "2026-12-20T19:53:59Z"
  },
  "status": {
   "ok": true,
@@ -245,12 +245,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 6764,
-    "B": 6779
+    "A": 6762,
+    "B": 6776
    },
    "leader": "B",
    "loser": "A",
-   "margin": 15,
+   "margin": 14,
    "through_gw": 16,
    "includes_live_gw": 16,
    "total_gws": 38,
@@ -575,14 +575,14 @@
    "gw": 16,
    "status": "live",
    "scores": {
-    "A": 596,
-    "B": 604
+    "A": 594,
+    "B": 601
    },
    "cumulative": {
-    "A": 6764,
-    "B": 6779
+    "A": 6762,
+    "B": 6776
    },
-   "margin": 8,
+   "margin": 7,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -884,8 +884,8 @@
    "entry_name": "We Got Taty",
    "team": "A",
    "rank": 5,
-   "gw_net": 79,
-   "season_net": 999,
+   "gw_net": 78,
+   "season_net": 998,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -1013,9 +1013,9 @@
     },
     {
      "gw": 16,
-     "points": 79,
+     "points": 78,
      "hits": 0,
-     "net": 79
+     "net": 78
     }
    ]
   },
@@ -1168,8 +1168,8 @@
    "entry_name": "Not Too Xabi",
    "team": "A",
    "rank": 3,
-   "gw_net": 74,
-   "season_net": 1022,
+   "gw_net": 73,
+   "season_net": 1021,
    "hits": 8,
    "fines_total": 40,
    "fines_paid": 0,
@@ -1297,9 +1297,9 @@
     },
     {
      "gw": 16,
-     "points": 74,
+     "points": 73,
      "hits": 0,
-     "net": 74
+     "net": 73
     }
    ]
   },
@@ -1736,8 +1736,8 @@
    "entry_name": "Ha! Guéhi!",
    "team": "B",
    "rank": 6,
-   "gw_net": 84,
-   "season_net": 981,
+   "gw_net": 83,
+   "season_net": 980,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -1865,9 +1865,9 @@
     },
     {
      "gw": 16,
-     "points": 84,
+     "points": 83,
      "hits": 0,
-     "net": 84
+     "net": 83
     }
    ]
   },
@@ -1878,8 +1878,8 @@
    "entry_name": "Red Djed Redemption",
    "team": "B",
    "rank": 2,
-   "gw_net": 100,
-   "season_net": 1023,
+   "gw_net": 99,
+   "season_net": 1022,
    "hits": 4,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2007,9 +2007,9 @@
     },
     {
      "gw": 16,
-     "points": 100,
+     "points": 99,
      "hits": 0,
-     "net": 100
+     "net": 99
     }
    ]
   },
@@ -2304,8 +2304,8 @@
    "entry_name": "Quantum of Tzolis",
    "team": "B",
    "rank": 12,
-   "gw_net": 94,
-   "season_net": 938,
+   "gw_net": 93,
+   "season_net": 937,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2433,9 +2433,9 @@
     },
     {
      "gw": 16,
-     "points": 94,
+     "points": 93,
      "hits": 0,
-     "net": 94
+     "net": 93
     }
    ]
   },
@@ -2591,10 +2591,10 @@
     "a": 4633756,
     "b": 1927158,
     "totals": {
-     "a": 999,
+     "a": 998,
      "b": 1048
     },
-    "margin": 49,
+    "margin": 50,
     "leader": "b",
     "drinks": [
      "a"
@@ -2605,7 +2605,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 79,
+     "a": 78,
      "b": 105
     }
    },
@@ -2615,9 +2615,9 @@
     "b": 5623761,
     "totals": {
      "a": 957,
-     "b": 981
+     "b": 980
     },
-    "margin": 24,
+    "margin": 23,
     "leader": "b",
     "drinks": [
      "a"
@@ -2629,7 +2629,7 @@
     },
     "gw": {
      "a": 80,
-     "b": 84
+     "b": 83
     }
    },
    {
@@ -2638,9 +2638,9 @@
     "b": 4891707,
     "totals": {
      "a": 976,
-     "b": 938
+     "b": 937
     },
-    "margin": 38,
+    "margin": 39,
     "leader": "a",
     "drinks": [
      "b"
@@ -2652,7 +2652,7 @@
     },
     "gw": {
      "a": 111,
-     "b": 94
+     "b": 93
     }
    },
    {
@@ -2729,8 +2729,8 @@
     "a": 408318,
     "b": 2746708,
     "totals": {
-     "a": 1022,
-     "b": 1023
+     "a": 1021,
+     "b": 1022
     },
     "margin": 1,
     "leader": "b",
@@ -2743,8 +2743,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 74,
-     "b": 100
+     "a": 73,
+     "b": 99
     }
    }
   ],
