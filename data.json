@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-21T20:20:39Z",
+  "last_updated": "2026-12-21T20:49:50Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-21T20:20:39Z"
+  "last_checked": "2026-12-21T20:49:50Z"
  },
  "status": {
   "ok": true,
@@ -168,7 +168,7 @@
         "kickoff": "2026-12-21T20:00:00Z"
        }
       ],
-      "pts": 4,
+      "pts": 9,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -246,11 +246,11 @@
   "season": {
    "totals": {
     "A": 6769,
-    "B": 6787
+    "B": 6792
    },
    "leader": "B",
    "loser": "A",
-   "margin": 18,
+   "margin": 23,
    "through_gw": 16,
    "includes_live_gw": 16,
    "total_gws": 38,
@@ -576,13 +576,13 @@
    "status": "live",
    "scores": {
     "A": 601,
-    "B": 612
+    "B": 617
    },
    "cumulative": {
     "A": 6769,
-    "B": 6787
+    "B": 6792
    },
-   "margin": 11,
+   "margin": 16,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -1451,7 +1451,7 @@
    "fpl_name": "James Ward",
    "entry_name": "When's the deadline?",
    "team": "A",
-   "rank": 9,
+   "rank": 10,
    "gw_net": 80,
    "season_net": 957,
    "hits": 4,
@@ -2161,9 +2161,9 @@
    "fpl_name": "John Brassel",
    "entry_name": "John's Team",
    "team": "B",
-   "rank": 10,
-   "gw_net": 89,
-   "season_net": 954,
+   "rank": 9,
+   "gw_net": 94,
+   "season_net": 959,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2291,9 +2291,9 @@
     },
     {
      "gw": 16,
-     "points": 89,
+     "points": 94,
      "hits": 0,
-     "net": 89
+     "net": 94
     }
    ]
   },
@@ -2684,9 +2684,9 @@
     "b": 6587060,
     "totals": {
      "a": 941,
-     "b": 954
+     "b": 959
     },
-    "margin": 13,
+    "margin": 18,
     "leader": "b",
     "drinks": [
      "a"
@@ -2698,7 +2698,7 @@
     },
     "gw": {
      "a": 97,
-     "b": 89
+     "b": 94
     }
    },
    {
