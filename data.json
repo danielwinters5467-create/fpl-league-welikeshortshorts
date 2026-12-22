@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-22T12:21:31Z",
+  "last_updated": "2026-12-22T12:36:57Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-22T12:21:31Z"
+  "last_checked": "2026-12-22T12:36:57Z"
  },
  "status": {
   "ok": true,
@@ -25,10 +25,7 @@
   "rollover_from": [],
   "to_play": null,
   "last_kickoff": null,
-  "report_due": {
-   "gw": 16,
-   "due_at": "2026-12-22T12:36:31Z"
-  }
+  "report_due": null
  },
  "teams": {
   "A": {
@@ -4522,7 +4519,7 @@
    "gw": 16,
    "headline": "De Cuyper Triple Treat Sinks Team A as Team B Edge It by 18",
    "source": "ai",
-   "status": "draft",
+   "status": "final",
    "teaser": "Provisionally, Team B have edged Gameweek 16 by 626 to 608, an 18-point margin. Bonus points and auto-subs have been applied by us, so treat this as the draft verdict until FPL signs it off.\n\nIf it holds, all seven Team A managers owe £5…"
   },
   {
