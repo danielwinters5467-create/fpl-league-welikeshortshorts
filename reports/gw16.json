@@ -1,0 +1,57 @@
+{
+ "gw": 16,
+ "generated_at": "2026-12-22T09:16:39Z",
+ "source": "ai",
+ "status": "draft",
+ "basis": {
+  "scores": {
+   "A": 608,
+   "B": 626
+  },
+  "nets": {
+   "4826712": 99,
+   "6415688": 77,
+   "4633756": 80,
+   "5824053": 82,
+   "408318": 77,
+   "1682680": 113,
+   "6025190": 80,
+   "1927158": 105,
+   "5623761": 85,
+   "2746708": 101,
+   "2401215": 91,
+   "6587060": 97,
+   "4891707": 95,
+   "734772": 52
+  }
+ },
+ "headline": "De Cuyper Triple Treat Sinks Team A as Team B Edge It by 18",
+ "whatsapp": "⚽ *GW16: Team B 626 - 608 Team A* (provisional)\n\nTeam B take it by 18, so it's *£5 each for all seven of Team A*, £35 in the pot. 💸\n\n🌟 *Star man:* Adam Knauer with a mighty *113*, top of the pile despite being on the losing side.\n\n🥄 *Wooden spoon:* James Emerton with *52*, 13 below the FPL average and miles off everyone else. Team B won in spite of him.\n\n🎯 *Captain moment:* Sam Ovens, John Brassel and Harry Davies all triple-captained De Cuyper for *42*. Daniel Winters triple-captained Haaland for 39, but the data says he left 15 on the table.\n\n🔄 *Transfer howler:* Sam Ovens sold Barnes (18) for Ødegaard (2). Ouch. Still scored 105.\n\nTeam B lead the season race by 25 points. 🥃 Tequila watch: Bradley Padget is just *1 point* behind Ryan Skingle.",
+ "sections": [
+  {
+   "title": "The Result: Team B Nick It",
+   "text": "Provisionally, Team B have edged Gameweek 16 by 626 to 608, an 18-point margin. Bonus points and auto-subs have been applied by us, so treat this as the draft verdict until FPL signs it off.\n\nIf it holds, all seven Team A managers owe £5 each, £35 in total. Daniel Winters, Mark Smith, Billy James, Harry James, Ryan Skingle, Adam Knauer and James Ward, get your wallets ready. The weekly record reads Team B 9, Team A 7, with no ties."
+  },
+  {
+   "title": "Star Man and Wooden Spoon",
+   "text": "Adam Knauer is this week's hero with 113 points, top of the mini-league. He hit that with no chip, a 26-point Haaland captaincy and a bench that contributed -1. Shame his teammates couldn't keep up.\n\nAt the other end, James Emerton managed just 52, 13 below the FPL average of 65 and 25 behind the next-worst score. His Haaland captaincy was actually the best option available to him, so there's no captaincy excuse. The rest of the squad simply didn't turn up. Team B carried him over the line, and he should probably be buying the next round."
+  },
+  {
+   "title": "Captaincy Corner",
+   "text": "De Cuyper was the man of the week. Sam Ovens, John Brassel and Harry Davies all slapped the triple captain armband on him for 42 points. Jack Sutton went with the standard double for 28. Oddly, Harry Davies is still flagged as missing 12 points against his best captain option, so even a 42-pointer wasn't the optimal pick for him.\n\nDaniel Winters also played his Triple Captain, but on Haaland, for 39. That's a solid haul on paper, but 15 points short of his best option, the biggest captaincy miss of the week. Adam Knauer left 10 on the table with Haaland too, though 113 points suggests he won't lose sleep over it."
+  },
+  {
+   "title": "Transfers, Chips and Bench Pain",
+   "text": "Transfer of the week, for all the wrong reasons, goes to Sam Ovens. He sold Barnes, who promptly scored 18, and brought in Ødegaard for 2, a net transfer loss of 16. He still scored 105, which tells you how good the De Cuyper triple captaincy was.\n\nJames Harvey's Wildcard came out 20 points up on transfers, with Barnes in for 18, but he left 22 on the bench and finished on 85. Mark Smith's Free Hit involved a frankly exhausting list of moves and gained 15, yet he still only managed 77. Ryan Skingle's single swap of Davis for Silva earned a tidy +9.\n\nBradley Padget played his Bench Boost for 101, despite Kelleher chipping in -4. Harry James had 20 points sat on his bench. Nobody took a hit this week."
+  },
+  {
+   "title": "Tequila Watch",
+   "text": "The closest head-to-head is Ryan Skingle v Bradley Padget. Padget outscored Skingle 101 to 77 this week and now trails 1025 to 1024 on the season. One point between them, and Padget is currently the one on the tequila. Daniel Winters edged John Brassel 99 to 97, but still trails him 943 to 962.\n\nElsewhere, Harry Davies is behind Adam Knauer 939 to 978, despite the triple captain. Billy James trails Sam Ovens 1000 to 1048, and James Ward is behind James Harvey 957 to 982.\n\nMark Smith is 109 behind Jack Sutton (867 to 976), and James Emerton is a whopping 136 adrift of Harry James (870 to 1006). Those two might want to start practising with the salt and lime."
+  },
+  {
+   "title": "The Season Race",
+   "text": "On season totals, Team B lead 6801 to 6776, a 25-point gap. If it finishes like that, every Team A manager pays £50 at the end of the season.\n\nTwenty-five points is nothing over the long haul, one decent captaincy call could swing it. But Team B have their noses in front for now, and they also lead the weekly battles 9 to 7."
+  }
+ ],
+ "model": "claude-opus-5-5"
+}
