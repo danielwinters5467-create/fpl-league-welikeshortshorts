@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-26T15:41:35Z",
+  "last_updated": "2026-12-26T15:42:14Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-26T15:41:35Z"
+  "last_checked": "2026-12-26T15:42:14Z"
  },
  "status": {
   "ok": true,
@@ -215,7 +215,7 @@
         "kickoff": "2026-12-26T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 3,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -1044,7 +1044,7 @@
         "kickoff": "2026-12-26T15:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 3,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -1751,8 +1751,8 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 6868,
-    "B": 6863
+    "A": 6870,
+    "B": 6865
    },
    "leader": "A",
    "loser": "B",
@@ -2101,12 +2101,12 @@
    "gw": 17,
    "status": "live",
    "scores": {
-    "A": 92,
-    "B": 62
+    "A": 94,
+    "B": 64
    },
    "cumulative": {
-    "A": 6868,
-    "B": 6863
+    "A": 6870,
+    "B": 6865
    },
    "margin": 30,
    "winner": "A",
@@ -2126,8 +2126,8 @@
    "entry_name": "Winters FC",
    "team": "A",
    "rank": 11,
-   "gw_net": 16,
-   "season_net": 959,
+   "gw_net": 18,
+   "season_net": 961,
    "hits": 0,
    "fines_total": 45,
    "fines_paid": 0,
@@ -2263,9 +2263,9 @@
     },
     {
      "gw": 17,
-     "points": 16,
+     "points": 18,
      "hits": 0,
-     "net": 16
+     "net": 18
     }
    ]
   },
@@ -2725,7 +2725,7 @@
    "fpl_name": "Ryan Skingle",
    "entry_name": "Not Too Xabi",
    "team": "A",
-   "rank": 2,
+   "rank": 3,
    "gw_net": 6,
    "season_net": 1031,
    "hits": 8,
@@ -3475,9 +3475,9 @@
    "fpl_name": "Bradley Padget",
    "entry_name": "Red Djed Redemption",
    "team": "B",
-   "rank": 3,
-   "gw_net": 6,
-   "season_net": 1030,
+   "rank": 2,
+   "gw_net": 8,
+   "season_net": 1032,
    "hits": 4,
    "fines_total": 35,
    "fines_paid": 0,
@@ -3613,9 +3613,9 @@
     },
     {
      "gw": 17,
-     "points": 6,
+     "points": 8,
      "hits": 0,
-     "net": 6
+     "net": 8
     }
    ]
   },
@@ -4321,10 +4321,10 @@
     "a": 4826712,
     "b": 6587060,
     "totals": {
-     "a": 959,
+     "a": 961,
      "b": 975
     },
-    "margin": 16,
+    "margin": 14,
     "leader": "b",
     "drinks": [
      "a"
@@ -4335,7 +4335,7 @@
      "draws": 3
     },
     "gw": {
-     "a": 16,
+     "a": 18,
      "b": 13
     }
    },
@@ -4368,12 +4368,12 @@
     "b": 2746708,
     "totals": {
      "a": 1031,
-     "b": 1030
+     "b": 1032
     },
     "margin": 1,
-    "leader": "a",
+    "leader": "b",
     "drinks": [
-     "b"
+     "a"
     ],
     "wins": {
      "a": 7,
@@ -4382,13 +4382,13 @@
     },
     "gw": {
      "a": 6,
-     "b": 6
+     "b": 8
     }
    }
   ],
   "summary": {
-   "A": 3,
-   "B": 4,
+   "A": 2,
+   "B": 5,
    "level": 0
   }
  },
