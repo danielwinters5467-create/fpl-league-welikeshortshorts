@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-26T21:41:16Z",
+  "last_updated": "2026-12-26T22:10:28Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-26T21:41:16Z"
+  "last_checked": "2026-12-26T22:10:28Z"
  },
  "status": {
   "ok": true,
@@ -26,96 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "Haaland",
-      "club": "MCI",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NEW",
-        "home": false,
-        "kickoff": "2026-12-26T20:00:00Z"
-       }
-      ],
-      "pts": 12,
-      "owners": 7,
-      "captains": 4,
-      "picks": 11,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Mark Smith",
-        1
-       ],
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Harry James",
-        2
-       ],
-       [
-        "Ryan Skingle",
-        2
-       ],
-       [
-        "Adam Knauer",
-        2
-       ],
-       [
-        "James Ward",
-        2
-       ]
-      ]
-     },
-     {
-      "name": "Anderson",
-      "club": "MCI",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NEW",
-        "home": false,
-        "kickoff": "2026-12-26T20:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Barnes",
-      "club": "NEW",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "MCI",
-        "home": true,
-        "kickoff": "2026-12-26T20:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
      {
       "name": "Rogers",
       "club": "CHE",
@@ -378,105 +288,11 @@
      }
     ],
     "picks_left": 20,
-    "picks_playing": 13,
-    "captains_left": 4
+    "picks_playing": 0,
+    "captains_left": 0
    },
    "B": {
     "players": [
-     {
-      "name": "Haaland",
-      "club": "MCI",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NEW",
-        "home": false,
-        "kickoff": "2026-12-26T20:00:00Z"
-       }
-      ],
-      "pts": 12,
-      "owners": 7,
-      "captains": 5,
-      "picks": 12,
-      "managers": [
-       [
-        "Sam Ovens",
-        2
-       ],
-       [
-        "James Harvey",
-        2
-       ],
-       [
-        "Bradley Padget",
-        2
-       ],
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "John Brassel",
-        2
-       ],
-       [
-        "Harry Davies",
-        1
-       ],
-       [
-        "James Emerton",
-        2
-       ]
-      ]
-     },
-     {
-      "name": "Barnes",
-      "club": "NEW",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "MCI",
-        "home": true,
-        "kickoff": "2026-12-26T20:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Enzo",
-      "club": "MCI",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NEW",
-        "home": false,
-        "kickoff": "2026-12-26T20:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
      {
       "name": "Rogers",
       "club": "CHE",
@@ -803,8 +619,8 @@
      }
     ],
     "picks_left": 28,
-    "picks_playing": 15,
-    "captains_left": 6
+    "picks_playing": 0,
+    "captains_left": 1
    }
   },
   "last_kickoff": "2026-12-27T19:00:00Z",
@@ -845,12 +661,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 7131,
+    "A": 7133,
     "B": 7158
    },
    "leader": "B",
    "loser": "A",
-   "margin": 27,
+   "margin": 25,
    "through_gw": 17,
    "includes_live_gw": 17,
    "total_gws": 38,
@@ -1195,20 +1011,20 @@
    "gw": 17,
    "status": "live",
    "scores": {
-    "A": 355,
+    "A": 357,
     "B": 357
    },
    "cumulative": {
-    "A": 7131,
+    "A": 7133,
     "B": 7158
    },
-   "margin": 2,
-   "winner": "B",
-   "loser": "A",
+   "margin": 0,
+   "winner": "tie",
+   "loser": null,
    "stake": 5,
-   "fine": 5,
+   "fine": 0,
    "rollover_from": [],
-   "note": "",
+   "note": "Level so far – £5 would roll over",
    "settled": false
   }
  ],
@@ -2120,8 +1936,8 @@
    "entry_name": "When's the deadline?",
    "team": "A",
    "rank": 10,
-   "gw_net": 54,
-   "season_net": 1011,
+   "gw_net": 56,
+   "season_net": 1013,
    "hits": 4,
    "fines_total": 45,
    "fines_paid": 0,
@@ -2257,9 +2073,9 @@
     },
     {
      "gw": 17,
-     "points": 54,
+     "points": 56,
      "hits": 0,
-     "net": 54
+     "net": 56
     }
    ]
   },
@@ -3346,10 +3162,10 @@
     "a": 6025190,
     "b": 5623761,
     "totals": {
-     "a": 1011,
+     "a": 1013,
      "b": 1049
     },
-    "margin": 38,
+    "margin": 36,
     "leader": "b",
     "drinks": [
      "a"
@@ -3360,7 +3176,7 @@
      "draws": 1
     },
     "gw": {
-     "a": 54,
+     "a": 56,
      "b": 67
     }
    },
