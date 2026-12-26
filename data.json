@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-26T12:43:25Z",
+  "last_updated": "2026-12-26T12:57:41Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-26T12:43:25Z"
+  "last_checked": "2026-12-26T12:57:41Z"
  },
  "status": {
   "ok": true,
@@ -37,7 +37,7 @@
         "kickoff": "2026-12-26T12:30:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 8,
       "owners": 4,
       "captains": 0,
       "picks": 4,
@@ -119,7 +119,7 @@
         "kickoff": "2026-12-26T12:30:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 6,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -990,7 +990,7 @@
         "kickoff": "2026-12-26T12:30:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 8,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -1038,7 +1038,7 @@
         "kickoff": "2026-12-26T12:30:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 6,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -1951,12 +1951,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 6784,
-    "B": 6807
+    "A": 6817,
+    "B": 6826
    },
    "leader": "B",
    "loser": "A",
-   "margin": 23,
+   "margin": 9,
    "through_gw": 17,
    "includes_live_gw": 17,
    "total_gws": 38,
@@ -2301,14 +2301,14 @@
    "gw": 17,
    "status": "live",
    "scores": {
-    "A": 8,
-    "B": 6
+    "A": 41,
+    "B": 25
    },
    "cumulative": {
-    "A": 6784,
-    "B": 6807
+    "A": 6817,
+    "B": 6826
    },
-   "margin": 2,
+   "margin": 16,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -2326,8 +2326,8 @@
    "entry_name": "Winters FC",
    "team": "A",
    "rank": 11,
-   "gw_net": 1,
-   "season_net": 944,
+   "gw_net": 8,
+   "season_net": 951,
    "hits": 0,
    "fines_total": 45,
    "fines_paid": 0,
@@ -2463,9 +2463,9 @@
     },
     {
      "gw": 17,
-     "points": 1,
+     "points": 8,
      "hits": 0,
-     "net": 1
+     "net": 8
     }
    ]
   },
@@ -2475,9 +2475,9 @@
    "fpl_name": "Mark Smith",
    "entry_name": "Smiths Superstars",
    "team": "A",
-   "rank": 14,
-   "gw_net": 3,
-   "season_net": 870,
+   "rank": 13,
+   "gw_net": 15,
+   "season_net": 882,
    "hits": 12,
    "fines_total": 45,
    "fines_paid": 0,
@@ -2613,9 +2613,9 @@
     },
     {
      "gw": 17,
-     "points": 3,
+     "points": 15,
      "hits": 0,
-     "net": 3
+     "net": 15
     }
    ]
   },
@@ -2776,8 +2776,8 @@
    "entry_name": "Fornaldinho",
    "team": "A",
    "rank": 4,
-   "gw_net": 1,
-   "season_net": 1007,
+   "gw_net": 8,
+   "season_net": 1014,
    "hits": 0,
    "fines_total": 45,
    "fines_paid": 0,
@@ -2913,9 +2913,9 @@
     },
     {
      "gw": 17,
-     "points": 1,
+     "points": 8,
      "hits": 0,
-     "net": 1
+     "net": 8
     }
    ]
   },
@@ -3075,9 +3075,9 @@
    "fpl_name": "Adam Knauer",
    "entry_name": "Hard Hat-trick",
    "team": "A",
-   "rank": 7,
-   "gw_net": 2,
-   "season_net": 980,
+   "rank": 6,
+   "gw_net": 9,
+   "season_net": 987,
    "hits": 0,
    "fines_total": 45,
    "fines_paid": 0,
@@ -3213,9 +3213,9 @@
     },
     {
      "gw": 17,
-     "points": 2,
+     "points": 9,
      "hits": 0,
-     "net": 2
+     "net": 9
     }
    ]
   },
@@ -3525,7 +3525,7 @@
    "fpl_name": "James Harvey",
    "entry_name": "Ha! Guéhi!",
    "team": "B",
-   "rank": 6,
+   "rank": 7,
    "gw_net": 2,
    "season_net": 984,
    "hits": 0,
@@ -3976,8 +3976,8 @@
    "entry_name": "John's Team",
    "team": "B",
    "rank": 9,
-   "gw_net": 1,
-   "season_net": 963,
+   "gw_net": 6,
+   "season_net": 968,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -4113,9 +4113,9 @@
     },
     {
      "gw": 17,
-     "points": 1,
+     "points": 6,
      "hits": 0,
-     "net": 1
+     "net": 6
     }
    ]
   },
@@ -4126,8 +4126,8 @@
    "entry_name": "Quantum of Tzolis",
    "team": "B",
    "rank": 12,
-   "gw_net": 1,
-   "season_net": 940,
+   "gw_net": 8,
+   "season_net": 947,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -4263,9 +4263,9 @@
     },
     {
      "gw": 17,
-     "points": 1,
+     "points": 8,
      "hits": 0,
-     "net": 1
+     "net": 8
     }
    ]
   },
@@ -4275,9 +4275,9 @@
    "fpl_name": "Mr J Emerton",
    "entry_name": "Levels Redux",
    "team": "B",
-   "rank": 13,
-   "gw_net": 1,
-   "season_net": 871,
+   "rank": 14,
+   "gw_net": 8,
+   "season_net": 878,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -4413,9 +4413,9 @@
     },
     {
      "gw": 17,
-     "points": 1,
+     "points": 8,
      "hits": 0,
-     "net": 1
+     "net": 8
     }
    ]
   }
@@ -4475,8 +4475,8 @@
     "a": 1682680,
     "b": 4891707,
     "totals": {
-     "a": 980,
-     "b": 940
+     "a": 987,
+     "b": 947
     },
     "margin": 40,
     "leader": "a",
@@ -4489,8 +4489,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 2,
-     "b": 1
+     "a": 9,
+     "b": 8
     }
    },
    {
@@ -4498,10 +4498,10 @@
     "a": 6415688,
     "b": 2401215,
     "totals": {
-     "a": 870,
+     "a": 882,
      "b": 976
     },
-    "margin": 106,
+    "margin": 94,
     "leader": "b",
     "drinks": [
      "a"
@@ -4512,7 +4512,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 3,
+     "a": 15,
      "b": 0
     }
    },
@@ -4521,10 +4521,10 @@
     "a": 4826712,
     "b": 6587060,
     "totals": {
-     "a": 944,
-     "b": 963
+     "a": 951,
+     "b": 968
     },
-    "margin": 19,
+    "margin": 17,
     "leader": "b",
     "drinks": [
      "a"
@@ -4535,8 +4535,8 @@
      "draws": 3
     },
     "gw": {
-     "a": 1,
-     "b": 1
+     "a": 8,
+     "b": 6
     }
    },
    {
@@ -4544,8 +4544,8 @@
     "a": 5824053,
     "b": 734772,
     "totals": {
-     "a": 1007,
-     "b": 871
+     "a": 1014,
+     "b": 878
     },
     "margin": 136,
     "leader": "a",
@@ -4558,8 +4558,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 1,
-     "b": 1
+     "a": 8,
+     "b": 8
     }
    },
    {
