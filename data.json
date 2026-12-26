@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-26T17:41:59Z",
+  "last_updated": "2026-12-26T18:39:07Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-26T18:09:53Z"
+  "last_checked": "2026-12-26T18:39:07Z"
  },
  "status": {
   "ok": true,
@@ -127,7 +127,7 @@
         "kickoff": "2026-12-26T17:30:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 6,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -582,7 +582,7 @@
         "kickoff": "2026-12-26T17:30:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 6,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -1081,12 +1081,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 6976,
-    "B": 6979
+    "A": 6981,
+    "B": 6989
    },
    "leader": "B",
    "loser": "A",
-   "margin": 3,
+   "margin": 8,
    "through_gw": 17,
    "includes_live_gw": 17,
    "total_gws": 38,
@@ -1431,14 +1431,14 @@
    "gw": 17,
    "status": "live",
    "scores": {
-    "A": 200,
-    "B": 178
+    "A": 205,
+    "B": 188
    },
    "cumulative": {
-    "A": 6976,
-    "B": 6979
+    "A": 6981,
+    "B": 6989
    },
-   "margin": 22,
+   "margin": 17,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -1756,8 +1756,8 @@
    "entry_name": "We Got Taty",
    "team": "A",
    "rank": 5,
-   "gw_net": 30,
-   "season_net": 1030,
+   "gw_net": 35,
+   "season_net": 1035,
    "hits": 0,
    "fines_total": 45,
    "fines_paid": 0,
@@ -1893,9 +1893,9 @@
     },
     {
      "gw": 17,
-     "points": 30,
+     "points": 35,
      "hits": 0,
-     "net": 30
+     "net": 35
     }
    ]
   },
@@ -2806,8 +2806,8 @@
    "entry_name": "Red Djed Redemption",
    "team": "B",
    "rank": 2,
-   "gw_net": 30,
-   "season_net": 1054,
+   "gw_net": 35,
+   "season_net": 1059,
    "hits": 4,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2943,9 +2943,9 @@
     },
     {
      "gw": 17,
-     "points": 30,
+     "points": 35,
      "hits": 0,
-     "net": 30
+     "net": 35
     }
    ]
   },
@@ -3405,9 +3405,9 @@
    "fpl_name": "Mr J Emerton",
    "entry_name": "Levels Redux",
    "team": "B",
-   "rank": 14,
-   "gw_net": 11,
-   "season_net": 881,
+   "rank": 13,
+   "gw_net": 16,
+   "season_net": 886,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -3543,9 +3543,9 @@
     },
     {
      "gw": 17,
-     "points": 11,
+     "points": 16,
      "hits": 0,
-     "net": 11
+     "net": 16
     }
    ]
   }
@@ -3559,10 +3559,10 @@
     "a": 4633756,
     "b": 1927158,
     "totals": {
-     "a": 1030,
+     "a": 1035,
      "b": 1066
     },
-    "margin": 36,
+    "margin": 31,
     "leader": "b",
     "drinks": [
      "a"
@@ -3573,7 +3573,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 30,
+     "a": 35,
      "b": 18
     }
    },
@@ -3675,9 +3675,9 @@
     "b": 734772,
     "totals": {
      "a": 1040,
-     "b": 881
+     "b": 886
     },
-    "margin": 159,
+    "margin": 154,
     "leader": "a",
     "drinks": [
      "b"
@@ -3689,7 +3689,7 @@
     },
     "gw": {
      "a": 34,
-     "b": 11
+     "b": 16
     }
    },
    {
@@ -3698,9 +3698,9 @@
     "b": 2746708,
     "totals": {
      "a": 1046,
-     "b": 1054
+     "b": 1059
     },
-    "margin": 8,
+    "margin": 13,
     "leader": "b",
     "drinks": [
      "a"
@@ -3712,7 +3712,7 @@
     },
     "gw": {
      "a": 21,
-     "b": 30
+     "b": 35
     }
    }
   ],
