@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-26T19:19:52Z",
+  "last_updated": "2026-12-26T19:42:48Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-26T19:19:52Z"
+  "last_checked": "2026-12-26T19:42:48Z"
  },
  "status": {
   "ok": true,
@@ -26,118 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "Wirtz",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": false,
-        "kickoff": "2026-12-26T17:30:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 4,
-      "captains": 1,
-      "picks": 5,
-      "managers": [
-       [
-        "Mark Smith",
-        2
-       ],
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Jacquet",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": false,
-        "kickoff": "2026-12-26T17:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 4,
-      "captains": 0,
-      "picks": 4,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Isak",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": false,
-        "kickoff": "2026-12-26T17:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Ryan Skingle",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Szoboszlai",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": false,
-        "kickoff": "2026-12-26T17:30:00Z"
-       }
-      ],
-      "pts": 8,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Billy James",
-        1
-       ]
-      ]
-     },
      {
       "name": "Haaland",
       "club": "MCI",
@@ -490,135 +378,11 @@
      }
     ],
     "picks_left": 33,
-    "picks_playing": 11,
-    "captains_left": 5
+    "picks_playing": 0,
+    "captains_left": 4
    },
    "B": {
     "players": [
-     {
-      "name": "Jacquet",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": false,
-        "kickoff": "2026-12-26T17:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 6,
-      "captains": 0,
-      "picks": 6,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Bradley Padget",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "John Brassel",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Wirtz",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": false,
-        "kickoff": "2026-12-26T17:30:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 4,
-      "captains": 0,
-      "picks": 4,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Bradley Padget",
-        1
-       ],
-       [
-        "John Brassel",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Szoboszlai",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": false,
-        "kickoff": "2026-12-26T17:30:00Z"
-       }
-      ],
-      "pts": 8,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Bradley Padget",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Isak",
-      "club": "LIV",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "HUL",
-        "home": false,
-        "kickoff": "2026-12-26T17:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "John Brassel",
-        1
-       ]
-      ]
-     },
      {
       "name": "Haaland",
       "club": "MCI",
@@ -1039,7 +803,7 @@
      }
     ],
     "picks_left": 43,
-    "picks_playing": 13,
+    "picks_playing": 0,
     "captains_left": 6
    }
   },
@@ -1081,12 +845,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 6993,
-    "B": 7004
+    "A": 6995,
+    "B": 7008
    },
    "leader": "B",
    "loser": "A",
-   "margin": 11,
+   "margin": 13,
    "through_gw": 17,
    "includes_live_gw": 17,
    "total_gws": 38,
@@ -1431,14 +1195,14 @@
    "gw": 17,
    "status": "live",
    "scores": {
-    "A": 217,
-    "B": 203
+    "A": 219,
+    "B": 207
    },
    "cumulative": {
-    "A": 6993,
-    "B": 7004
+    "A": 6995,
+    "B": 7008
    },
-   "margin": 14,
+   "margin": 12,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -1756,8 +1520,8 @@
    "entry_name": "We Got Taty",
    "team": "A",
    "rank": 5,
-   "gw_net": 38,
-   "season_net": 1038,
+   "gw_net": 40,
+   "season_net": 1040,
    "hits": 0,
    "fines_total": 45,
    "fines_paid": 0,
@@ -1893,9 +1657,9 @@
     },
     {
      "gw": 17,
-     "points": 38,
+     "points": 40,
      "hits": 0,
-     "net": 38
+     "net": 40
     }
    ]
   },
@@ -2806,8 +2570,8 @@
    "entry_name": "Red Djed Redemption",
    "team": "B",
    "rank": 2,
-   "gw_net": 39,
-   "season_net": 1063,
+   "gw_net": 41,
+   "season_net": 1065,
    "hits": 4,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2943,9 +2707,9 @@
     },
     {
      "gw": 17,
-     "points": 39,
+     "points": 41,
      "hits": 0,
-     "net": 39
+     "net": 41
     }
    ]
   },
@@ -3406,8 +3170,8 @@
    "entry_name": "Levels Redux",
    "team": "B",
    "rank": 13,
-   "gw_net": 19,
-   "season_net": 889,
+   "gw_net": 21,
+   "season_net": 891,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -3543,9 +3307,9 @@
     },
     {
      "gw": 17,
-     "points": 19,
+     "points": 21,
      "hits": 0,
-     "net": 19
+     "net": 21
     }
    ]
   }
@@ -3559,10 +3323,10 @@
     "a": 4633756,
     "b": 1927158,
     "totals": {
-     "a": 1038,
+     "a": 1040,
      "b": 1068
     },
-    "margin": 30,
+    "margin": 28,
     "leader": "b",
     "drinks": [
      "a"
@@ -3573,7 +3337,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 38,
+     "a": 40,
      "b": 20
     }
    },
@@ -3675,9 +3439,9 @@
     "b": 734772,
     "totals": {
      "a": 1041,
-     "b": 889
+     "b": 891
     },
-    "margin": 152,
+    "margin": 150,
     "leader": "a",
     "drinks": [
      "b"
@@ -3689,7 +3453,7 @@
     },
     "gw": {
      "a": 35,
-     "b": 19
+     "b": 21
     }
    },
    {
@@ -3698,9 +3462,9 @@
     "b": 2746708,
     "totals": {
      "a": 1048,
-     "b": 1063
+     "b": 1065
     },
-    "margin": 15,
+    "margin": 17,
     "leader": "b",
     "drinks": [
      "a"
@@ -3712,7 +3476,7 @@
     },
     "gw": {
      "a": 23,
-     "b": 39
+     "b": 41
     }
    }
   ],
