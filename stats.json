@@ -3091,8 +3091,8 @@
     "captain": "Haaland",
     "vice": "Rogers",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -3102,8 +3102,8 @@
     "captain": "Haaland",
     "vice": "Thiago",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -3113,8 +3113,8 @@
     "captain": "Haaland",
     "vice": "B.Fernandes",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -3124,8 +3124,8 @@
     "captain": "Haaland",
     "vice": "Evanilson",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -3135,8 +3135,8 @@
     "captain": "Haaland",
     "vice": "Rogers",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -3146,8 +3146,8 @@
     "captain": "Haaland",
     "vice": "Rogers",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -3157,8 +3157,8 @@
     "captain": "Haaland",
     "vice": "Rogers",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -3179,8 +3179,8 @@
     "captain": "Haaland",
     "vice": "João Pedro",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    },
    {
@@ -3201,20 +3201,20 @@
     "captain": "Haaland",
     "vice": "Enzo",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 8,
+    "total": 16,
     "note": null
    }
   ],
   "totals": {
-   "A": 18,
-   "B": 16
+   "A": 74,
+   "B": 86
   },
   "players": [
    {
     "name": "Haaland",
     "club": "MCI",
-    "pts": 1,
+    "pts": 8,
     "A": 4,
     "B": 5,
     "fixtures": [
@@ -3278,5 +3278,5 @@
    }
   ]
  },
- "generated": "2026-12-26T20:09:36Z"
+ "generated": "2026-12-26T20:38:47Z"
 }
