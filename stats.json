@@ -3058,8 +3058,8 @@
     "captain": "Thiago",
     "vice": "Haaland",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 2,
+    "total": 4,
     "note": null
    },
    {
@@ -3080,8 +3080,8 @@
     "captain": "Thiago",
     "vice": "Calvert-Lewin",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 2,
+    "total": 4,
     "note": null
    },
    {
@@ -3168,8 +3168,8 @@
     "captain": "Groß",
     "vice": "Haaland",
     "triple": false,
-    "pts": 1,
-    "total": 2,
+    "pts": 3,
+    "total": 6,
     "note": null
    },
    {
@@ -3207,8 +3207,8 @@
    }
   ],
   "totals": {
-   "A": 4,
-   "B": 2
+   "A": 8,
+   "B": 6
   },
   "players": [
    {
@@ -3227,7 +3227,7 @@
    {
     "name": "Thiago",
     "club": "BRE",
-    "pts": 1,
+    "pts": 2,
     "A": 2,
     "B": 0,
     "fixtures": [
@@ -3240,7 +3240,7 @@
    {
     "name": "Groß",
     "club": "BHA",
-    "pts": 1,
+    "pts": 3,
     "A": 0,
     "B": 1,
     "fixtures": [
@@ -3278,5 +3278,5 @@
    }
   ]
  },
- "generated": "2026-12-26T16:11:46Z"
+ "generated": "2026-12-26T16:42:52Z"
 }
