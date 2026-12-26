@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-26T14:18:44Z",
+  "last_updated": "2026-12-26T14:41:49Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-26T14:18:44Z"
+  "last_checked": "2026-12-26T14:41:49Z"
  },
  "status": {
   "ok": true,
@@ -26,110 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "N.Jackson",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "LEE",
-        "home": true,
-        "kickoff": "2026-12-26T12:30:00Z"
-       }
-      ],
-      "pts": 9,
-      "owners": 4,
-      "captains": 0,
-      "picks": 4,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Mark Smith",
-        1
-       ],
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Calvert-Lewin",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "AVL",
-        "home": false,
-        "kickoff": "2026-12-26T12:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Justin",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "AVL",
-        "home": false,
-        "kickoff": "2026-12-26T12:30:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Manzambi",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "LEE",
-        "home": true,
-        "kickoff": "2026-12-26T12:30:00Z"
-       }
-      ],
-      "pts": 8,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
      {
       "name": "De Cuyper",
       "club": "BHA",
@@ -948,129 +844,11 @@
      }
     ],
     "picks_left": 76,
-    "picks_playing": 8,
+    "picks_playing": 0,
     "captains_left": 7
    },
    "B": {
     "players": [
-     {
-      "name": "Calvert-Lewin",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "AVL",
-        "home": false,
-        "kickoff": "2026-12-26T12:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "N.Jackson",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "LEE",
-        "home": true,
-        "kickoff": "2026-12-26T12:30:00Z"
-       }
-      ],
-      "pts": 9,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Harry Davies",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Alysson",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "LEE",
-        "home": true,
-        "kickoff": "2026-12-26T12:30:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "John Brassel",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Manzambi",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "LEE",
-        "home": true,
-        "kickoff": "2026-12-26T12:30:00Z"
-       }
-      ],
-      "pts": 8,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "John Brassel",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Muharemović",
-      "club": "LEE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "AVL",
-        "home": false,
-        "kickoff": "2026-12-26T12:30:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Harvey",
-        1
-       ]
-      ]
-     },
      {
       "name": "De Cuyper",
       "club": "BHA",
@@ -1909,7 +1687,7 @@
      }
     ],
     "picks_left": 81,
-    "picks_playing": 7,
+    "picks_playing": 0,
     "captains_left": 7
    }
   },
