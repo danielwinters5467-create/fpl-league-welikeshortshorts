@@ -3168,8 +3168,8 @@
     "captain": "Groß",
     "vice": "Haaland",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 1,
+    "total": 2,
     "note": null
    },
    {
@@ -3208,7 +3208,7 @@
   ],
   "totals": {
    "A": 4,
-   "B": 4
+   "B": 2
   },
   "players": [
    {
@@ -3240,7 +3240,7 @@
    {
     "name": "Groß",
     "club": "BHA",
-    "pts": 2,
+    "pts": 1,
     "A": 0,
     "B": 1,
     "fixtures": [
@@ -3278,5 +3278,5 @@
    }
   ]
  },
- "generated": "2026-12-26T15:41:35Z"
+ "generated": "2026-12-26T16:11:46Z"
 }
