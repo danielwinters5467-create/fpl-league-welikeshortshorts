@@ -3069,8 +3069,8 @@
     "captain": "Wirtz",
     "vice": "João Pedro",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 2,
     "note": null
    },
    {
@@ -3207,7 +3207,7 @@
    }
   ],
   "totals": {
-   "A": 8,
+   "A": 10,
    "B": 6
   },
   "players": [
@@ -3266,7 +3266,7 @@
    {
     "name": "Wirtz",
     "club": "LIV",
-    "pts": 0,
+    "pts": 1,
     "A": 1,
     "B": 0,
     "fixtures": [
@@ -3278,5 +3278,5 @@
    }
   ]
  },
- "generated": "2026-12-26T16:42:52Z"
+ "generated": "2026-12-26T19:19:52Z"
 }
