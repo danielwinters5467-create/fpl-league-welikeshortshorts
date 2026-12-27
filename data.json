@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-27T19:19:56Z",
+  "last_updated": "2026-12-27T20:11:46Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-27T19:44:15Z"
+  "last_checked": "2026-12-27T20:11:46Z"
  },
  "status": {
   "ok": true,
@@ -105,7 +105,7 @@
         "kickoff": "2026-12-27T19:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 0,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -242,7 +242,7 @@
         "kickoff": "2026-12-27T19:00:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 0,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -345,12 +345,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 7190,
-    "B": 7284
+    "A": 7189,
+    "B": 7282
    },
    "leader": "B",
    "loser": "A",
-   "margin": 94,
+   "margin": 93,
    "through_gw": 17,
    "includes_live_gw": 17,
    "total_gws": 38,
@@ -695,14 +695,14 @@
    "gw": 17,
    "status": "live",
    "scores": {
-    "A": 414,
-    "B": 483
+    "A": 413,
+    "B": 481
    },
    "cumulative": {
-    "A": 7190,
-    "B": 7284
+    "A": 7189,
+    "B": 7282
    },
-   "margin": 69,
+   "margin": 68,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -1170,8 +1170,8 @@
    "entry_name": "Fornaldinho",
    "team": "A",
    "rank": 4,
-   "gw_net": 66,
-   "season_net": 1072,
+   "gw_net": 65,
+   "season_net": 1071,
    "hits": 0,
    "fines_total": 45,
    "fines_paid": 0,
@@ -1307,9 +1307,9 @@
     },
     {
      "gw": 17,
-     "points": 66,
+     "points": 65,
      "hits": 0,
-     "net": 66
+     "net": 65
     }
    ]
   },
@@ -2520,8 +2520,8 @@
    "entry_name": "Quantum of Tzolis",
    "team": "B",
    "rank": 11,
-   "gw_net": 71,
-   "season_net": 1010,
+   "gw_net": 70,
+   "season_net": 1009,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2657,9 +2657,9 @@
     },
     {
      "gw": 17,
-     "points": 71,
+     "points": 70,
      "hits": 0,
-     "net": 71
+     "net": 70
     }
    ]
   },
@@ -2670,8 +2670,8 @@
    "entry_name": "Levels Redux",
    "team": "B",
    "rank": 13,
-   "gw_net": 73,
-   "season_net": 943,
+   "gw_net": 72,
+   "season_net": 942,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2807,9 +2807,9 @@
     },
     {
      "gw": 17,
-     "points": 73,
+     "points": 72,
      "hits": 0,
-     "net": 73
+     "net": 72
     }
    ]
   }
@@ -2870,9 +2870,9 @@
     "b": 4891707,
     "totals": {
      "a": 1047,
-     "b": 1010
+     "b": 1009
     },
-    "margin": 37,
+    "margin": 38,
     "leader": "a",
     "drinks": [
      "b"
@@ -2884,7 +2884,7 @@
     },
     "gw": {
      "a": 69,
-     "b": 71
+     "b": 70
     }
    },
    {
@@ -2938,8 +2938,8 @@
     "a": 5824053,
     "b": 734772,
     "totals": {
-     "a": 1072,
-     "b": 943
+     "a": 1071,
+     "b": 942
     },
     "margin": 129,
     "leader": "a",
@@ -2952,8 +2952,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 66,
-     "b": 73
+     "a": 65,
+     "b": 72
     }
    },
    {
