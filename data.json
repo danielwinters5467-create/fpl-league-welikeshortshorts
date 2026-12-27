@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-27T16:44:16Z",
+  "last_updated": "2026-12-27T17:18:28Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-27T16:49:06Z"
+  "last_checked": "2026-12-27T17:18:28Z"
  },
  "status": {
   "ok": true,
@@ -63,7 +63,7 @@
         "kickoff": "2026-12-27T16:30:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 3,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -445,12 +445,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 7174,
+    "A": 7176,
     "B": 7271
    },
    "leader": "B",
    "loser": "A",
-   "margin": 97,
+   "margin": 95,
    "through_gw": 17,
    "includes_live_gw": 17,
    "total_gws": 38,
@@ -795,14 +795,14 @@
    "gw": 17,
    "status": "live",
    "scores": {
-    "A": 398,
+    "A": 400,
     "B": 470
    },
    "cumulative": {
-    "A": 7174,
+    "A": 7176,
     "B": 7271
    },
-   "margin": 72,
+   "margin": 70,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -1570,8 +1570,8 @@
    "entry_name": "Hard Hat-trick",
    "team": "A",
    "rank": 7,
-   "gw_net": 63,
-   "season_net": 1041,
+   "gw_net": 65,
+   "season_net": 1043,
    "hits": 0,
    "fines_total": 45,
    "fines_paid": 0,
@@ -1707,9 +1707,9 @@
     },
     {
      "gw": 17,
-     "points": 63,
+     "points": 65,
      "hits": 0,
-     "net": 63
+     "net": 65
     }
    ]
   },
@@ -2969,10 +2969,10 @@
     "a": 1682680,
     "b": 4891707,
     "totals": {
-     "a": 1041,
+     "a": 1043,
      "b": 1007
     },
-    "margin": 34,
+    "margin": 36,
     "leader": "a",
     "drinks": [
      "b"
@@ -2983,7 +2983,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 63,
+     "a": 65,
      "b": 68
     }
    },
