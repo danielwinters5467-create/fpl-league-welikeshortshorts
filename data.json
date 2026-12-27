@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-27T00:07:48Z",
+  "last_updated": "2026-12-27T00:37:08Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-27T00:07:48Z"
+  "last_checked": "2026-12-27T00:37:08Z"
  },
  "status": {
   "ok": true,
@@ -662,11 +662,11 @@
   "season": {
    "totals": {
     "A": 7134,
-    "B": 7159
+    "B": 7160
    },
    "leader": "B",
    "loser": "A",
-   "margin": 25,
+   "margin": 26,
    "through_gw": 17,
    "includes_live_gw": 17,
    "total_gws": 38,
@@ -1012,19 +1012,19 @@
    "status": "live",
    "scores": {
     "A": 358,
-    "B": 358
+    "B": 359
    },
    "cumulative": {
     "A": 7134,
-    "B": 7159
+    "B": 7160
    },
-   "margin": 0,
-   "winner": "tie",
-   "loser": null,
+   "margin": 1,
+   "winner": "B",
+   "loser": "A",
    "stake": 5,
-   "fine": 0,
+   "fine": 5,
    "rollover_from": [],
-   "note": "Level so far – £5 would roll over",
+   "note": "",
    "settled": false
   }
  ],
@@ -2236,8 +2236,8 @@
    "entry_name": "Ha! Guéhi!",
    "team": "B",
    "rank": 6,
-   "gw_net": 67,
-   "season_net": 1049,
+   "gw_net": 68,
+   "season_net": 1050,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2373,9 +2373,9 @@
     },
     {
      "gw": 17,
-     "points": 67,
+     "points": 68,
      "hits": 0,
-     "net": 67
+     "net": 68
     }
    ]
   },
@@ -3163,9 +3163,9 @@
     "b": 5623761,
     "totals": {
      "a": 1013,
-     "b": 1049
+     "b": 1050
     },
-    "margin": 36,
+    "margin": 37,
     "leader": "b",
     "drinks": [
      "a"
@@ -3177,7 +3177,7 @@
     },
     "gw": {
      "a": 56,
-     "b": 67
+     "b": 68
     }
    },
    {
