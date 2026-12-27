@@ -3190,8 +3190,8 @@
     "captain": "Rogers",
     "vice": "Ødegaard",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 1,
+    "total": 2,
     "note": null
    },
    {
@@ -3208,7 +3208,7 @@
   ],
   "totals": {
    "A": 106,
-   "B": 126
+   "B": 128
   },
   "players": [
    {
@@ -3253,7 +3253,7 @@
    {
     "name": "Rogers",
     "club": "CHE",
-    "pts": 0,
+    "pts": 1,
     "A": 0,
     "B": 1,
     "fixtures": [
@@ -3278,5 +3278,5 @@
    }
   ]
  },
- "generated": "2026-12-26T21:41:16Z"
+ "generated": "2026-12-27T14:20:40Z"
 }
