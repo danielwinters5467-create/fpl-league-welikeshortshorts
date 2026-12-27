@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-27T18:08:16Z",
+  "last_updated": "2026-12-27T18:40:29Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-27T18:11:13Z"
+  "last_checked": "2026-12-27T18:40:29Z"
  },
  "status": {
   "ok": true,
@@ -26,76 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "Gibbs-White",
-      "club": "NFO",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "MUN",
-        "home": false,
-        "kickoff": "2026-12-27T16:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "B.Fernandes",
-      "club": "MUN",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NFO",
-        "home": true,
-        "kickoff": "2026-12-27T16:30:00Z"
-       }
-      ],
-      "pts": 5,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Cunha",
-      "club": "MUN",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "NFO",
-        "home": true,
-        "kickoff": "2026-12-27T16:30:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
      {
       "name": "Raya",
       "club": "ARS",
@@ -232,41 +162,11 @@
      }
     ],
     "picks_left": 11,
-    "picks_playing": 4,
+    "picks_playing": 0,
     "captains_left": 0
    },
    "B": {
     "players": [
-     {
-      "name": "Gibbs-White",
-      "club": "NFO",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "MUN",
-        "home": false,
-        "kickoff": "2026-12-27T16:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 3,
-      "captains": 0,
-      "picks": 3,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Bradley Padget",
-        1
-       ]
-      ]
-     },
      {
       "name": "Ødegaard",
       "club": "ARS",
@@ -403,7 +303,7 @@
      }
     ],
     "picks_left": 11,
-    "picks_playing": 3,
+    "picks_playing": 0,
     "captains_left": 0
    }
   },
@@ -445,12 +345,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 7180,
+    "A": 7182,
     "B": 7274
    },
    "leader": "B",
    "loser": "A",
-   "margin": 94,
+   "margin": 92,
    "through_gw": 17,
    "includes_live_gw": 17,
    "total_gws": 38,
@@ -795,14 +695,14 @@
    "gw": 17,
    "status": "live",
    "scores": {
-    "A": 404,
+    "A": 406,
     "B": 473
    },
    "cumulative": {
-    "A": 7180,
+    "A": 7182,
     "B": 7274
    },
-   "margin": 69,
+   "margin": 67,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -970,8 +870,8 @@
    "entry_name": "Smiths Superstars",
    "team": "A",
    "rank": 14,
-   "gw_net": 50,
-   "season_net": 917,
+   "gw_net": 51,
+   "season_net": 918,
    "hits": 12,
    "fines_total": 45,
    "fines_paid": 0,
@@ -1107,9 +1007,9 @@
     },
     {
      "gw": 17,
-     "points": 50,
+     "points": 51,
      "hits": 0,
-     "net": 50
+     "net": 51
     }
    ]
   },
@@ -1570,8 +1470,8 @@
    "entry_name": "Hard Hat-trick",
    "team": "A",
    "rank": 7,
-   "gw_net": 67,
-   "season_net": 1045,
+   "gw_net": 68,
+   "season_net": 1046,
    "hits": 0,
    "fines_total": 45,
    "fines_paid": 0,
@@ -1707,9 +1607,9 @@
     },
     {
      "gw": 17,
-     "points": 67,
+     "points": 68,
      "hits": 0,
-     "net": 67
+     "net": 68
     }
    ]
   },
@@ -2969,10 +2869,10 @@
     "a": 1682680,
     "b": 4891707,
     "totals": {
-     "a": 1045,
+     "a": 1046,
      "b": 1007
     },
-    "margin": 38,
+    "margin": 39,
     "leader": "a",
     "drinks": [
      "b"
@@ -2983,7 +2883,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 67,
+     "a": 68,
      "b": 68
     }
    },
@@ -2992,10 +2892,10 @@
     "a": 6415688,
     "b": 2401215,
     "totals": {
-     "a": 917,
+     "a": 918,
      "b": 1040
     },
-    "margin": 123,
+    "margin": 122,
     "leader": "b",
     "drinks": [
      "a"
@@ -3006,7 +2906,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 50,
+     "a": 51,
      "b": 64
     }
    },
