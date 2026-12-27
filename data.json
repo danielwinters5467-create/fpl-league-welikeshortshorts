@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-27T20:40:59Z",
+  "last_updated": "2026-12-27T21:12:34Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-27T20:43:17Z"
+  "last_checked": "2026-12-27T21:12:34Z"
  },
  "status": {
   "ok": true,
@@ -25,285 +25,15 @@
   "rollover_from": [],
   "to_play": {
    "A": {
-    "players": [
-     {
-      "name": "Raya",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": false,
-        "kickoff": "2026-12-27T19:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 6,
-      "captains": 0,
-      "picks": 6,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Mark Smith",
-        1
-       ],
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ],
-       [
-        "Adam Knauer",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Konsa",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": false,
-        "kickoff": "2026-12-27T19:00:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Calafiori",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": false,
-        "kickoff": "2026-12-27T19:00:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Harry James",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Madueke",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": false,
-        "kickoff": "2026-12-27T19:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Ødegaard",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": false,
-        "kickoff": "2026-12-27T19:00:00Z"
-       }
-      ],
-      "pts": 6,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     }
-    ],
+    "players": [],
     "picks_left": 0,
-    "picks_playing": 11,
+    "picks_playing": 0,
     "captains_left": 0
    },
    "B": {
-    "players": [
-     {
-      "name": "Ødegaard",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": false,
-        "kickoff": "2026-12-27T19:00:00Z"
-       }
-      ],
-      "pts": 6,
-      "owners": 4,
-      "captains": 0,
-      "picks": 4,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Raya",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": false,
-        "kickoff": "2026-12-27T19:00:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 3,
-      "captains": 0,
-      "picks": 3,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "John Brassel",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Calafiori",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": false,
-        "kickoff": "2026-12-27T19:00:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Harry Davies",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "J.Timber",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": false,
-        "kickoff": "2026-12-27T19:00:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Jack Sutton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Tzolis",
-      "club": "ARS",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "CRY",
-        "home": false,
-        "kickoff": "2026-12-27T19:00:00Z"
-       }
-      ],
-      "pts": 3,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     }
-    ],
+    "players": [],
     "picks_left": 0,
-    "picks_playing": 11,
+    "picks_playing": 0,
     "captains_left": 0
    }
   },
@@ -345,12 +75,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 7201,
+    "A": 7211,
     "B": 7308
    },
    "leader": "B",
    "loser": "A",
-   "margin": 107,
+   "margin": 97,
    "through_gw": 17,
    "includes_live_gw": 17,
    "total_gws": 38,
@@ -695,14 +425,14 @@
    "gw": 17,
    "status": "live",
    "scores": {
-    "A": 425,
+    "A": 435,
     "B": 507
    },
    "cumulative": {
-    "A": 7201,
+    "A": 7211,
     "B": 7308
    },
-   "margin": 82,
+   "margin": 72,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -870,8 +600,8 @@
    "entry_name": "Smiths Superstars",
    "team": "A",
    "rank": 14,
-   "gw_net": 53,
-   "season_net": 920,
+   "gw_net": 54,
+   "season_net": 921,
    "hits": 12,
    "fines_total": 45,
    "fines_paid": 0,
@@ -1007,9 +737,9 @@
     },
     {
      "gw": 17,
-     "points": 53,
+     "points": 54,
      "hits": 0,
-     "net": 53
+     "net": 54
     }
    ]
   },
@@ -1620,8 +1350,8 @@
    "entry_name": "When's the deadline?",
    "team": "A",
    "rank": 10,
-   "gw_net": 62,
-   "season_net": 1019,
+   "gw_net": 71,
+   "season_net": 1028,
    "hits": 4,
    "fines_total": 45,
    "fines_paid": 0,
@@ -1757,9 +1487,9 @@
     },
     {
      "gw": 17,
-     "points": 62,
+     "points": 71,
      "hits": 0,
-     "net": 62
+     "net": 71
     }
    ]
   },
@@ -2846,10 +2576,10 @@
     "a": 6025190,
     "b": 5623761,
     "totals": {
-     "a": 1019,
+     "a": 1028,
      "b": 1063
     },
-    "margin": 44,
+    "margin": 35,
     "leader": "b",
     "drinks": [
      "a"
@@ -2860,7 +2590,7 @@
      "draws": 1
     },
     "gw": {
-     "a": 62,
+     "a": 71,
      "b": 81
     }
    },
@@ -2892,10 +2622,10 @@
     "a": 6415688,
     "b": 2401215,
     "totals": {
-     "a": 920,
+     "a": 921,
      "b": 1041
     },
-    "margin": 121,
+    "margin": 120,
     "leader": "b",
     "drinks": [
      "a"
@@ -2906,7 +2636,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 53,
+     "a": 54,
      "b": 65
     }
    },
