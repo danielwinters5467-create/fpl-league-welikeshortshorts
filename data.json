@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-28T12:53:46Z",
+  "last_updated": "2026-12-28T13:19:18Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-28T12:53:46Z"
+  "last_checked": "2026-12-28T13:19:18Z"
  },
  "status": {
   "ok": true,
@@ -25,10 +25,7 @@
   "rollover_from": [],
   "to_play": null,
   "last_kickoff": null,
-  "report_due": {
-   "gw": 17,
-   "due_at": "2026-12-28T13:08:46Z"
-  }
+  "report_due": null
  },
  "teams": {
   "A": {
@@ -4654,7 +4651,7 @@
    "gw": 17,
    "headline": "Team B's top-five lockout leaves Team A £35 lighter and Thiago in disgrace",
    "source": "ai",
-   "status": "draft",
+   "status": "final",
    "teaser": "Team B 507, Team A 435. That's a 72-point margin, and on provisional numbers it means all seven Team A managers cough up £5 each, £35 in total. Team B didn't just win, they filled the top five places in the league outright.\n\nThe weekly…"
   },
   {
