@@ -1,0 +1,57 @@
+{
+ "gw": 17,
+ "generated_at": "2026-12-28T09:19:40Z",
+ "source": "ai",
+ "status": "draft",
+ "basis": {
+  "scores": {
+   "A": 435,
+   "B": 507
+  },
+  "nets": {
+   "4826712": 57,
+   "6415688": 54,
+   "4633756": 61,
+   "5824053": 66,
+   "408318": 56,
+   "1682680": 70,
+   "6025190": 71,
+   "1927158": 59,
+   "5623761": 81,
+   "2746708": 73,
+   "2401215": 65,
+   "6587060": 74,
+   "4891707": 76,
+   "734772": 79
+  }
+ },
+ "headline": "Team B's top-five lockout leaves Team A £35 lighter and Thiago in disgrace",
+ "whatsapp": "*GW17: Team B 507-435 Team A* ⚽\nA 72-point hammering, and Team B filled the *entire top five*. Team A, that's *£5 each* (£35 total), pending FPL confirming. Weekly record: B 10, A 7.\n\n⭐ *Star:* James Harvey, 81 on a Bench Boost with Haaland (C) banking 24. Textbook.\n🥄 *Spoon:* Mark Smith, 54. Captained Wirtz for 2 points, 32 fewer than the best option. Ouch.\n\n🎯 *Captain calamity:* Billy James and Daniel Winters both armbanded new boy Thiago for a grand total of 4 each. Billy also sold N.Jackson (9) to get him. _Bold strategy._\n\n🔁 *Transfer of the week:* João Pedro (17) in for Emerton, Davies, Brassel, Sutton and Mark Smith. Five got the memo.\n\nSeason race: Team B lead by 97. 🍹 Tequila watch: Mark Smith is 120 behind Jack Sutton.",
+ "sections": [
+  {
+   "title": "The Result: Team B Run Riot",
+   "text": "Team B 507, Team A 435. That's a 72-point margin, and on provisional numbers it means all seven Team A managers cough up £5 each, £35 in total. Team B didn't just win, they filled the top five places in the league outright.\n\nThe weekly scoreboard now reads Team B 10, Team A 7, with no ties. Team A's best effort came from James Ward on 71, which was still only good enough for sixth."
+  },
+  {
+   "title": "Star Man and Wooden Spoon",
+   "text": "James Harvey takes the crown with 81. He played the Bench Boost, captained Haaland for 24 and got the job done without making a transfer. James Emerton was hot on his heels with 79, and Harry Davies managed 76 despite a captaincy we'll come to shortly.\n\nThe wooden spoon goes to Mark Smith on 54, three below the FPL average of 57. He captained Wirtz, who returned 1 point (2 doubled), and that left him 32 points short of the best available captain. His differentials didn't help either, with Bassey chipping in a cheeky -1. Honourable mention to Ryan Skingle on 56, who left 20 points on his bench."
+  },
+  {
+   "title": "Captaincy Corner",
+   "text": "Haaland's 12 (24 doubled) was the safe choice, and most people took it. The ones who didn't mostly regretted it. Billy James and Daniel Winters both handed the armband to freshly signed Thiago, who returned 2 points, so 4 apiece and 20 missed each.\n\nJack Sutton went full maverick with Groß for 6, missing out on 28, then left 22 points on his bench for good measure. Harry Davies captained Rogers for 10, 24 short of the best option, though 76 overall suggests he got away with it. Even Haaland wasn't the top pick: João Pedro's 17 was the real jackpot, and nobody captained him."
+  },
+  {
+   "title": "Transfers: The João Pedro Gold Rush",
+   "text": "No hits this week, so it all came down to who you picked. João Pedro (17) was the move of the week, brought in by James Emerton, Harry Davies, John Brassel, Jack Sutton and Mark Smith. Mark's swap of Marmoush (0) for João Pedro gained him 17. A shame about the armband.\n\nThe other way round: Ryan Skingle and Billy James both sold N.Jackson (9) for Thiago (2). That cost Ryan 7, and Billy finished -2 across his three moves. Harry James swapped Manzambi (8) for Rogers (5) and ended -3 overall. James Emerton made four changes and finished exactly level, with João Pedro's points cancelled out by selling Van Hecke (9) and Kinsky (10) on the eve of their big weeks."
+  },
+  {
+   "title": "Tequila Watch",
+   "text": "Billy James beat Sam Ovens 61-59 but still trails 1061 to 1107. James Ward lost 71-81 to James Harvey and is now 35 behind (1028 v 1063). Harry Davies beat Adam Knauer 76-70 but is still on the tequila, 1015 to 1048.\n\nMark Smith fell to Jack Sutton 54-65, and the gap is now 120 (921 v 1041). Best start practising. Daniel Winters lost 57-74 to John Brassel and sits 36 back (1000 v 1036). James Emerton beat Harry James 79-66 but remains 123 adrift (949 v 1072). The tightest of the lot: Ryan Skingle lost 56-73 to Bradley Padget and is just 16 behind (1081 v 1097)."
+  },
+  {
+   "title": "The Season Race",
+   "text": "On season totals, Team B lead 7308 to 7211, a gap of 97. If it stays that way, every Team A manager owes £50 at the end of the season.\n\nIt's very catchable, but weeks like this one, where Team B fill the top five, are exactly how a gap turns into a gulf. Team A need fewer Thiago armbands and more João Pedros."
+  }
+ ],
+ "model": "claude-opus-5-5"
+}
