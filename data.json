@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-29T21:48:46Z",
+  "last_updated": "2026-12-29T22:18:13Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-29T21:48:46Z"
+  "last_checked": "2026-12-29T22:18:13Z"
  },
  "status": {
   "ok": true,
@@ -26,74 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "Haaland",
-      "club": "MCI",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": false,
-        "kickoff": "2026-12-29T20:15:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 7,
-      "captains": 6,
-      "picks": 13,
-      "managers": [
-       [
-        "Daniel Winters",
-        2
-       ],
-       [
-        "Mark Smith",
-        1
-       ],
-       [
-        "Billy James",
-        2
-       ],
-       [
-        "Harry James",
-        2
-       ],
-       [
-        "Ryan Skingle",
-        2
-       ],
-       [
-        "Adam Knauer",
-        2
-       ],
-       [
-        "James Ward",
-        2
-       ]
-      ]
-     },
-     {
-      "name": "Anderson",
-      "club": "MCI",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": false,
-        "kickoff": "2026-12-29T20:15:00Z"
-       }
-      ],
-      "pts": 3,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
      {
       "name": "Raya",
       "club": "ARS",
@@ -750,79 +682,11 @@
      }
     ],
     "picks_left": 53,
-    "picks_playing": 14,
-    "captains_left": 7
+    "picks_playing": 0,
+    "captains_left": 1
    },
    "B": {
     "players": [
-     {
-      "name": "Haaland",
-      "club": "MCI",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": false,
-        "kickoff": "2026-12-29T20:15:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 7,
-      "captains": 6,
-      "picks": 13,
-      "managers": [
-       [
-        "Sam Ovens",
-        2
-       ],
-       [
-        "James Harvey",
-        2
-       ],
-       [
-        "Bradley Padget",
-        2
-       ],
-       [
-        "Jack Sutton",
-        2
-       ],
-       [
-        "John Brassel",
-        2
-       ],
-       [
-        "Harry Davies",
-        1
-       ],
-       [
-        "James Emerton",
-        2
-       ]
-      ]
-     },
-     {
-      "name": "Enzo",
-      "club": "MCI",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "EVE",
-        "home": false,
-        "kickoff": "2026-12-29T20:15:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
      {
       "name": "Ødegaard",
       "club": "ARS",
@@ -1471,8 +1335,8 @@
      }
     ],
     "picks_left": 50,
-    "picks_playing": 14,
-    "captains_left": 7
+    "picks_playing": 0,
+    "captains_left": 1
    }
   },
   "last_kickoff": "2026-12-30T20:15:00Z",
@@ -1514,11 +1378,11 @@
   "season": {
    "totals": {
     "A": 7336,
-    "B": 7416
+    "B": 7415
    },
    "leader": "B",
    "loser": "A",
-   "margin": 80,
+   "margin": 79,
    "through_gw": 18,
    "includes_live_gw": 18,
    "total_gws": 38,
@@ -1884,13 +1748,13 @@
    "status": "live",
    "scores": {
     "A": 125,
-    "B": 108
+    "B": 107
    },
    "cumulative": {
     "A": 7336,
-    "B": 7416
+    "B": 7415
    },
-   "margin": 17,
+   "margin": 18,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -3962,8 +3826,8 @@
    "entry_name": "Levels Redux",
    "team": "B",
    "rank": 13,
-   "gw_net": 5,
-   "season_net": 954,
+   "gw_net": 4,
+   "season_net": 953,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -4107,9 +3971,9 @@
     },
     {
      "gw": 18,
-     "points": 5,
+     "points": 4,
      "hits": 0,
-     "net": 5
+     "net": 4
     }
    ]
   }
@@ -4239,9 +4103,9 @@
     "b": 734772,
     "totals": {
      "a": 1083,
-     "b": 954
+     "b": 953
     },
-    "margin": 129,
+    "margin": 130,
     "leader": "a",
     "drinks": [
      "b"
@@ -4253,7 +4117,7 @@
     },
     "gw": {
      "a": 11,
-     "b": 5
+     "b": 4
     }
    },
    {
