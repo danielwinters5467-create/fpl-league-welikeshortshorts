@@ -3107,8 +3107,8 @@
     "captain": "João Pedro",
     "vice": "Haaland",
     "triple": true,
-    "pts": 0,
-    "total": 0,
+    "pts": 5,
+    "total": 15,
     "note": null
    },
    {
@@ -3228,8 +3228,8 @@
     "captain": "João Pedro",
     "vice": "Haaland",
     "triple": false,
-    "pts": 0,
-    "total": 0,
+    "pts": 5,
+    "total": 10,
     "note": null
    },
    {
@@ -3245,8 +3245,8 @@
    }
   ],
   "totals": {
-   "A": 24,
-   "B": 24
+   "A": 39,
+   "B": 34
   },
   "players": [
    {
@@ -3265,7 +3265,7 @@
    {
     "name": "João Pedro",
     "club": "CHE",
-    "pts": 0,
+    "pts": 5,
     "A": 1,
     "B": 1,
     "fixtures": [
@@ -3277,5 +3277,5 @@
    }
   ]
  },
- "generated": "2026-12-29T21:48:46Z"
+ "generated": "2026-12-30T22:18:49Z"
 }

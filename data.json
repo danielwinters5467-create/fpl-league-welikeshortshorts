@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-30T21:48:50Z",
+  "last_updated": "2026-12-30T22:18:49Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-30T21:49:36Z"
+  "last_checked": "2026-12-30T22:18:49Z"
  },
  "status": {
   "ok": true,
@@ -26,32 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "João Pedro",
-      "club": "CHE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": false,
-        "kickoff": "2026-12-30T20:15:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 2,
-      "captains": 1,
-      "picks": 4,
-      "managers": [
-       [
-        "Mark Smith",
-        3
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ]
-      ]
-     },
      {
       "name": "N.Jackson",
       "club": "AVL",
@@ -87,40 +61,6 @@
       ]
      },
      {
-      "name": "Rogers",
-      "club": "CHE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": false,
-        "kickoff": "2026-12-30T20:15:00Z"
-       }
-      ],
-      "pts": 6,
-      "owners": 4,
-      "captains": 0,
-      "picks": 4,
-      "managers": [
-       [
-        "Daniel Winters",
-        1
-       ],
-       [
-        "Billy James",
-        1
-       ],
-       [
-        "Harry James",
-        1
-       ],
-       [
-        "Ryan Skingle",
-        1
-       ]
-      ]
-     },
-     {
       "name": "Wirtz",
       "club": "LIV",
       "state": "playing",
@@ -131,7 +71,7 @@
         "kickoff": "2026-12-30T20:15:00Z"
        }
       ],
-      "pts": 5,
+      "pts": 16,
       "owners": 3,
       "captains": 0,
       "picks": 3,
@@ -209,7 +149,7 @@
         "kickoff": "2026-12-30T20:15:00Z"
        }
       ],
-      "pts": 7,
+      "pts": 11,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -222,87 +162,11 @@
      }
     ],
     "picks_left": 0,
-    "picks_playing": 19,
-    "captains_left": 1
+    "picks_playing": 11,
+    "captains_left": 0
    },
    "B": {
     "players": [
-     {
-      "name": "João Pedro",
-      "club": "CHE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": false,
-        "kickoff": "2026-12-30T20:15:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 5,
-      "captains": 1,
-      "picks": 6,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "John Brassel",
-        1
-       ],
-       [
-        "Harry Davies",
-        2
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Rogers",
-      "club": "CHE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": false,
-        "kickoff": "2026-12-30T20:15:00Z"
-       }
-      ],
-      "pts": 6,
-      "owners": 5,
-      "captains": 0,
-      "picks": 5,
-      "managers": [
-       [
-        "Sam Ovens",
-        1
-       ],
-       [
-        "James Harvey",
-        1
-       ],
-       [
-        "Bradley Padget",
-        1
-       ],
-       [
-        "Jack Sutton",
-        1
-       ],
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
      {
       "name": "Wirtz",
       "club": "LIV",
@@ -314,7 +178,7 @@
         "kickoff": "2026-12-30T20:15:00Z"
        }
       ],
-      "pts": 5,
+      "pts": 16,
       "owners": 4,
       "captains": 0,
       "picks": 4,
@@ -456,72 +320,6 @@
       ]
      },
      {
-      "name": "Martinez",
-      "club": "CHE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": false,
-        "kickoff": "2026-12-30T20:15:00Z"
-       }
-      ],
-      "pts": 6,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Neto",
-      "club": "CHE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": false,
-        "kickoff": "2026-12-30T20:15:00Z"
-       }
-      ],
-      "pts": 3,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Harry Davies",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Palestra",
-      "club": "CHE",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "IPS",
-        "home": false,
-        "kickoff": "2026-12-30T20:15:00Z"
-       }
-      ],
-      "pts": 0,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
       "name": "Szoboszlai",
       "club": "LIV",
       "state": "playing",
@@ -532,7 +330,7 @@
         "kickoff": "2026-12-30T20:15:00Z"
        }
       ],
-      "pts": 7,
+      "pts": 11,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -545,8 +343,8 @@
      }
     ],
     "picks_left": 0,
-    "picks_playing": 26,
-    "captains_left": 1
+    "picks_playing": 12,
+    "captains_left": 0
    }
   },
   "last_kickoff": "2026-12-30T20:15:00Z",
@@ -587,12 +385,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 7581,
-    "B": 7633
+    "A": 7682,
+    "B": 7769
    },
    "leader": "B",
    "loser": "A",
-   "margin": 52,
+   "margin": 87,
    "through_gw": 18,
    "includes_live_gw": 18,
    "total_gws": 38,
@@ -957,14 +755,14 @@
    "gw": 18,
    "status": "live",
    "scores": {
-    "A": 370,
-    "B": 325
+    "A": 471,
+    "B": 461
    },
    "cumulative": {
-    "A": 7581,
-    "B": 7633
+    "A": 7682,
+    "B": 7769
    },
-   "margin": 45,
+   "margin": 10,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -982,8 +780,8 @@
    "entry_name": "Winters FC",
    "team": "A",
    "rank": 9,
-   "gw_net": 67,
-   "season_net": 1067,
+   "gw_net": 78,
+   "season_net": 1078,
    "hits": 0,
    "fines_total": 50,
    "fines_paid": 0,
@@ -1127,9 +925,9 @@
     },
     {
      "gw": 18,
-     "points": 67,
+     "points": 78,
      "hits": 0,
-     "net": 67
+     "net": 78
     }
    ]
   },
@@ -1140,8 +938,8 @@
    "entry_name": "Smiths Superstars",
    "team": "A",
    "rank": 14,
-   "gw_net": 46,
-   "season_net": 967,
+   "gw_net": 72,
+   "season_net": 993,
    "hits": 12,
    "fines_total": 50,
    "fines_paid": 0,
@@ -1285,9 +1083,9 @@
     },
     {
      "gw": 18,
-     "points": 46,
+     "points": 72,
      "hits": 0,
-     "net": 46
+     "net": 72
     }
    ]
   },
@@ -1298,8 +1096,8 @@
    "entry_name": "We Got Taty",
    "team": "A",
    "rank": 4,
-   "gw_net": 63,
-   "season_net": 1124,
+   "gw_net": 78,
+   "season_net": 1139,
    "hits": 0,
    "fines_total": 50,
    "fines_paid": 0,
@@ -1443,9 +1241,9 @@
     },
     {
      "gw": 18,
-     "points": 63,
+     "points": 78,
      "hits": 0,
-     "net": 63
+     "net": 78
     }
    ]
   },
@@ -1455,9 +1253,9 @@
    "fpl_name": "Harry James",
    "entry_name": "Fornaldinho",
    "team": "A",
-   "rank": 5,
-   "gw_net": 49,
-   "season_net": 1121,
+   "rank": 6,
+   "gw_net": 60,
+   "season_net": 1132,
    "hits": 0,
    "fines_total": 50,
    "fines_paid": 0,
@@ -1601,9 +1399,9 @@
     },
     {
      "gw": 18,
-     "points": 49,
+     "points": 60,
      "hits": 0,
-     "net": 49
+     "net": 60
     }
    ]
   },
@@ -1614,8 +1412,8 @@
    "entry_name": "Not Too Xabi",
    "team": "A",
    "rank": 3,
-   "gw_net": 58,
-   "season_net": 1139,
+   "gw_net": 74,
+   "season_net": 1155,
    "hits": 8,
    "fines_total": 50,
    "fines_paid": 0,
@@ -1759,9 +1557,9 @@
     },
     {
      "gw": 18,
-     "points": 58,
+     "points": 74,
      "hits": 0,
-     "net": 58
+     "net": 74
     }
    ]
   },
@@ -1772,8 +1570,8 @@
    "entry_name": "Hard Hat-trick",
    "team": "A",
    "rank": 7,
-   "gw_net": 58,
-   "season_net": 1106,
+   "gw_net": 69,
+   "season_net": 1117,
    "hits": 0,
    "fines_total": 50,
    "fines_paid": 0,
@@ -1917,9 +1715,9 @@
     },
     {
      "gw": 18,
-     "points": 58,
+     "points": 69,
      "hits": 0,
-     "net": 58
+     "net": 69
     }
    ]
   },
@@ -1929,9 +1727,9 @@
    "fpl_name": "James Ward",
    "entry_name": "When's the deadline?",
    "team": "A",
-   "rank": 11,
-   "gw_net": 29,
-   "season_net": 1057,
+   "rank": 12,
+   "gw_net": 40,
+   "season_net": 1068,
    "hits": 4,
    "fines_total": 50,
    "fines_paid": 0,
@@ -2075,9 +1873,9 @@
     },
     {
      "gw": 18,
-     "points": 29,
+     "points": 40,
      "hits": 0,
-     "net": 29
+     "net": 40
     }
    ]
   },
@@ -2088,8 +1886,8 @@
    "entry_name": "The Differential",
    "team": "B",
    "rank": 2,
-   "gw_net": 49,
-   "season_net": 1156,
+   "gw_net": 76,
+   "season_net": 1183,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2233,9 +2031,9 @@
     },
     {
      "gw": 18,
-     "points": 49,
+     "points": 76,
      "hits": 0,
-     "net": 49
+     "net": 76
     }
    ]
   },
@@ -2245,9 +2043,9 @@
    "fpl_name": "James Harvey",
    "entry_name": "Ha! Guéhi!",
    "team": "B",
-   "rank": 6,
-   "gw_net": 48,
-   "season_net": 1111,
+   "rank": 5,
+   "gw_net": 70,
+   "season_net": 1133,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2391,9 +2189,9 @@
     },
     {
      "gw": 18,
-     "points": 48,
+     "points": 70,
      "hits": 0,
-     "net": 48
+     "net": 70
     }
    ]
   },
@@ -2404,8 +2202,8 @@
    "entry_name": "Red Djed Redemption",
    "team": "B",
    "rank": 1,
-   "gw_net": 69,
-   "season_net": 1166,
+   "gw_net": 91,
+   "season_net": 1188,
    "hits": 4,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2549,9 +2347,9 @@
     },
     {
      "gw": 18,
-     "points": 69,
+     "points": 91,
      "hits": 0,
-     "net": 69
+     "net": 91
     }
    ]
   },
@@ -2562,8 +2360,8 @@
    "entry_name": "TwitterGameNow",
    "team": "B",
    "rank": 8,
-   "gw_net": 52,
-   "season_net": 1093,
+   "gw_net": 68,
+   "season_net": 1109,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2707,9 +2505,9 @@
     },
     {
      "gw": 18,
-     "points": 52,
+     "points": 68,
      "hits": 0,
-     "net": 52
+     "net": 68
     }
    ]
   },
@@ -2719,9 +2517,9 @@
    "fpl_name": "John Brassel",
    "entry_name": "John's Team",
    "team": "B",
-   "rank": 10,
-   "gw_net": 26,
-   "season_net": 1062,
+   "rank": 9,
+   "gw_net": 42,
+   "season_net": 1078,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2865,9 +2663,9 @@
     },
     {
      "gw": 18,
-     "points": 26,
+     "points": 42,
      "hits": 0,
-     "net": 26
+     "net": 42
     }
    ]
   },
@@ -2877,9 +2675,9 @@
    "fpl_name": "Harry Davies",
    "entry_name": "Quantum of Tzolis",
    "team": "B",
-   "rank": 12,
-   "gw_net": 41,
-   "season_net": 1056,
+   "rank": 11,
+   "gw_net": 62,
+   "season_net": 1077,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -3023,9 +2821,9 @@
     },
     {
      "gw": 18,
-     "points": 41,
+     "points": 62,
      "hits": 0,
-     "net": 41
+     "net": 62
     }
    ]
   },
@@ -3036,8 +2834,8 @@
    "entry_name": "Levels Redux",
    "team": "B",
    "rank": 13,
-   "gw_net": 40,
-   "season_net": 989,
+   "gw_net": 52,
+   "season_net": 1001,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -3181,9 +2979,9 @@
     },
     {
      "gw": 18,
-     "points": 40,
+     "points": 52,
      "hits": 0,
-     "net": 40
+     "net": 52
     }
    ]
   }
@@ -3197,10 +2995,10 @@
     "a": 4633756,
     "b": 1927158,
     "totals": {
-     "a": 1124,
-     "b": 1156
+     "a": 1139,
+     "b": 1183
     },
-    "margin": 32,
+    "margin": 44,
     "leader": "b",
     "drinks": [
      "a"
@@ -3211,8 +3009,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 63,
-     "b": 49
+     "a": 78,
+     "b": 76
     }
    },
    {
@@ -3220,10 +3018,10 @@
     "a": 6025190,
     "b": 5623761,
     "totals": {
-     "a": 1057,
-     "b": 1111
+     "a": 1068,
+     "b": 1133
     },
-    "margin": 54,
+    "margin": 65,
     "leader": "b",
     "drinks": [
      "a"
@@ -3234,8 +3032,8 @@
      "draws": 1
     },
     "gw": {
-     "a": 29,
-     "b": 48
+     "a": 40,
+     "b": 70
     }
    },
    {
@@ -3243,10 +3041,10 @@
     "a": 1682680,
     "b": 4891707,
     "totals": {
-     "a": 1106,
-     "b": 1056
+     "a": 1117,
+     "b": 1077
     },
-    "margin": 50,
+    "margin": 40,
     "leader": "a",
     "drinks": [
      "b"
@@ -3257,8 +3055,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 58,
-     "b": 41
+     "a": 69,
+     "b": 62
     }
    },
    {
@@ -3266,10 +3064,10 @@
     "a": 6415688,
     "b": 2401215,
     "totals": {
-     "a": 967,
-     "b": 1093
+     "a": 993,
+     "b": 1109
     },
-    "margin": 126,
+    "margin": 116,
     "leader": "b",
     "drinks": [
      "a"
@@ -3280,8 +3078,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 46,
-     "b": 52
+     "a": 72,
+     "b": 68
     }
    },
    {
@@ -3289,12 +3087,13 @@
     "a": 4826712,
     "b": 6587060,
     "totals": {
-     "a": 1067,
-     "b": 1062
+     "a": 1078,
+     "b": 1078
     },
-    "margin": 5,
-    "leader": "a",
+    "margin": 0,
+    "leader": "tie",
     "drinks": [
+     "a",
      "b"
     ],
     "wins": {
@@ -3303,8 +3102,8 @@
      "draws": 3
     },
     "gw": {
-     "a": 67,
-     "b": 26
+     "a": 78,
+     "b": 42
     }
    },
    {
@@ -3312,10 +3111,10 @@
     "a": 5824053,
     "b": 734772,
     "totals": {
-     "a": 1121,
-     "b": 989
+     "a": 1132,
+     "b": 1001
     },
-    "margin": 132,
+    "margin": 131,
     "leader": "a",
     "drinks": [
      "b"
@@ -3326,8 +3125,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 49,
-     "b": 40
+     "a": 60,
+     "b": 52
     }
    },
    {
@@ -3335,10 +3134,10 @@
     "a": 408318,
     "b": 2746708,
     "totals": {
-     "a": 1139,
-     "b": 1166
+     "a": 1155,
+     "b": 1188
     },
-    "margin": 27,
+    "margin": 33,
     "leader": "b",
     "drinks": [
      "a"
@@ -3349,15 +3148,15 @@
      "draws": 0
     },
     "gw": {
-     "a": 58,
-     "b": 69
+     "a": 74,
+     "b": 91
     }
    }
   ],
   "summary": {
-   "A": 3,
+   "A": 2,
    "B": 4,
-   "level": 0
+   "level": 1
   }
  },
  "alltime": {
