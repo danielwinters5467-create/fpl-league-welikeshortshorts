@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-31T09:16:14Z",
+  "last_updated": "2026-12-31T12:55:28Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-31T12:25:49Z"
+  "last_checked": "2026-12-31T12:55:28Z"
  },
  "status": {
   "ok": true,
@@ -16,29 +16,19 @@
  },
  "gameweek": {
   "hero_gw": 18,
-  "hero_status": "live",
-  "live_gw": 18,
-  "last_finished_gw": 17,
+  "hero_status": "confirmed",
+  "live_gw": null,
+  "last_finished_gw": 18,
   "next_gw": 19,
   "next_deadline": "2027-01-01T18:30:00Z",
   "next_stake": 5,
   "rollover_from": [],
-  "to_play": {
-   "A": {
-    "players": [],
-    "picks_left": 0,
-    "picks_playing": 0,
-    "captains_left": 0
-   },
-   "B": {
-    "players": [],
-    "picks_left": 0,
-    "picks_playing": 0,
-    "captains_left": 0
-   }
-  },
-  "last_kickoff": "2026-12-30T20:15:00Z",
-  "report_due": null
+  "to_play": null,
+  "last_kickoff": null,
+  "report_due": {
+   "gw": 18,
+   "due_at": "2026-12-31T13:10:28Z"
+  }
  },
  "teams": {
   "A": {
@@ -69,9 +59,9 @@
   }
  },
  "standings": {
-  "played": 17,
+  "played": 18,
   "first_gw": 1,
-  "last_gw": 17,
+  "last_gw": 18,
   "ties": 0,
   "season": {
    "totals": {
@@ -82,22 +72,22 @@
    "loser": "A",
    "margin": 88,
    "through_gw": 18,
-   "includes_live_gw": 18,
+   "includes_live_gw": null,
    "total_gws": 38,
    "final": false,
    "fine_per_player": 50
   },
   "A": {
-   "won": 7,
+   "won": 8,
    "lost": 10,
    "fines_total": 350,
    "fines_outstanding": 350
   },
   "B": {
    "won": 10,
-   "lost": 7,
-   "fines_total": 245,
-   "fines_outstanding": 245
+   "lost": 8,
+   "fines_total": 280,
+   "fines_outstanding": 280
   }
  },
  "results": [
@@ -443,7 +433,7 @@
   },
   {
    "gw": 18,
-   "status": "live",
+   "status": "confirmed",
    "scores": {
     "A": 467,
     "B": 458
@@ -617,7 +607,9 @@
      "gw": 18,
      "points": 77,
      "hits": 0,
-     "net": 77
+     "net": 77,
+     "transfers": 2,
+     "bench": 0
     }
    ]
   },
@@ -775,7 +767,9 @@
      "gw": 18,
      "points": 72,
      "hits": 0,
-     "net": 72
+     "net": 72,
+     "transfers": 1,
+     "bench": 14
     }
    ]
   },
@@ -933,7 +927,9 @@
      "gw": 18,
      "points": 78,
      "hits": 0,
-     "net": 78
+     "net": 78,
+     "transfers": 0,
+     "bench": 7
     }
    ]
   },
@@ -1091,7 +1087,9 @@
      "gw": 18,
      "points": 59,
      "hits": 0,
-     "net": 59
+     "net": 59,
+     "transfers": 0,
+     "bench": 28
     }
    ]
   },
@@ -1249,7 +1247,9 @@
      "gw": 18,
      "points": 74,
      "hits": 0,
-     "net": 74
+     "net": 74,
+     "transfers": 1,
+     "bench": 15
     }
    ]
   },
@@ -1407,7 +1407,9 @@
      "gw": 18,
      "points": 67,
      "hits": 0,
-     "net": 67
+     "net": 67,
+     "transfers": 0,
+     "bench": 9
     }
    ]
   },
@@ -1565,7 +1567,9 @@
      "gw": 18,
      "points": 40,
      "hits": 0,
-     "net": 40
+     "net": 40,
+     "transfers": 0,
+     "bench": 4
     }
    ]
   },
@@ -1579,9 +1583,9 @@
    "gw_net": 75,
    "season_net": 1182,
    "hits": 0,
-   "fines_total": 35,
+   "fines_total": 40,
    "fines_paid": 0,
-   "fines_outstanding": 35,
+   "fines_outstanding": 40,
    "history": [
     {
      "gw": 1,
@@ -1723,7 +1727,9 @@
      "gw": 18,
      "points": 75,
      "hits": 0,
-     "net": 75
+     "net": 75,
+     "transfers": 1,
+     "bench": 15
     }
    ]
   },
@@ -1737,9 +1743,9 @@
    "gw_net": 70,
    "season_net": 1133,
    "hits": 0,
-   "fines_total": 35,
+   "fines_total": 40,
    "fines_paid": 0,
-   "fines_outstanding": 35,
+   "fines_outstanding": 40,
    "history": [
     {
      "gw": 1,
@@ -1881,7 +1887,9 @@
      "gw": 18,
      "points": 70,
      "hits": 0,
-     "net": 70
+     "net": 70,
+     "transfers": 0,
+     "bench": 14
     }
    ]
   },
@@ -1895,9 +1903,9 @@
    "gw_net": 91,
    "season_net": 1188,
    "hits": 4,
-   "fines_total": 35,
+   "fines_total": 40,
    "fines_paid": 0,
-   "fines_outstanding": 35,
+   "fines_outstanding": 40,
    "history": [
     {
      "gw": 1,
@@ -2039,7 +2047,9 @@
      "gw": 18,
      "points": 91,
      "hits": 0,
-     "net": 91
+     "net": 91,
+     "transfers": 0,
+     "bench": 16
     }
    ]
   },
@@ -2053,9 +2063,9 @@
    "gw_net": 67,
    "season_net": 1108,
    "hits": 0,
-   "fines_total": 35,
+   "fines_total": 40,
    "fines_paid": 0,
-   "fines_outstanding": 35,
+   "fines_outstanding": 40,
    "history": [
     {
      "gw": 1,
@@ -2197,7 +2207,9 @@
      "gw": 18,
      "points": 67,
      "hits": 0,
-     "net": 67
+     "net": 67,
+     "transfers": 1,
+     "bench": 10
     }
    ]
   },
@@ -2211,9 +2223,9 @@
    "gw_net": 42,
    "season_net": 1078,
    "hits": 0,
-   "fines_total": 35,
+   "fines_total": 40,
    "fines_paid": 0,
-   "fines_outstanding": 35,
+   "fines_outstanding": 40,
    "history": [
     {
      "gw": 1,
@@ -2355,7 +2367,9 @@
      "gw": 18,
      "points": 42,
      "hits": 0,
-     "net": 42
+     "net": 42,
+     "transfers": 0,
+     "bench": 13
     }
    ]
   },
@@ -2369,9 +2383,9 @@
    "gw_net": 61,
    "season_net": 1076,
    "hits": 0,
-   "fines_total": 35,
+   "fines_total": 40,
    "fines_paid": 0,
-   "fines_outstanding": 35,
+   "fines_outstanding": 40,
    "history": [
     {
      "gw": 1,
@@ -2513,7 +2527,9 @@
      "gw": 18,
      "points": 61,
      "hits": 0,
-     "net": 61
+     "net": 61,
+     "transfers": 0,
+     "bench": 3
     }
    ]
   },
@@ -2527,9 +2543,9 @@
    "gw_net": 52,
    "season_net": 1001,
    "hits": 0,
-   "fines_total": 35,
+   "fines_total": 40,
    "fines_paid": 0,
-   "fines_outstanding": 35,
+   "fines_outstanding": 40,
    "history": [
     {
      "gw": 1,
@@ -2671,7 +2687,9 @@
      "gw": 18,
      "points": 52,
      "hits": 0,
-     "net": 52
+     "net": 52,
+     "transfers": 0,
+     "bench": 6
     }
    ]
   }
@@ -2694,7 +2712,7 @@
      "a"
     ],
     "wins": {
-     "a": 7,
+     "a": 8,
      "b": 10,
      "draws": 0
     },
@@ -2718,7 +2736,7 @@
     ],
     "wins": {
      "a": 7,
-     "b": 9,
+     "b": 10,
      "draws": 1
     },
     "gw": {
@@ -2740,7 +2758,7 @@
      "b"
     ],
     "wins": {
-     "a": 12,
+     "a": 13,
      "b": 5,
      "draws": 0
     },
@@ -2763,7 +2781,7 @@
      "a"
     ],
     "wins": {
-     "a": 6,
+     "a": 7,
      "b": 11,
      "draws": 0
     },
@@ -2786,7 +2804,7 @@
      "a"
     ],
     "wins": {
-     "a": 6,
+     "a": 7,
      "b": 8,
      "draws": 3
     },
@@ -2809,7 +2827,7 @@
      "b"
     ],
     "wins": {
-     "a": 11,
+     "a": 12,
      "b": 6,
      "draws": 0
     },
@@ -2833,7 +2851,7 @@
     ],
     "wins": {
      "a": 7,
-     "b": 10,
+     "b": 11,
      "draws": 0
     },
     "gw": {
