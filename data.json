@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-30T22:47:38Z",
+  "last_updated": "2026-12-31T01:41:47Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-31T01:12:29Z"
+  "last_checked": "2026-12-31T01:41:47Z"
  },
  "status": {
   "ok": true,
@@ -75,8 +75,8 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 7682,
-    "B": 7769
+    "A": 7684,
+    "B": 7771
    },
    "leader": "B",
    "loser": "A",
@@ -445,12 +445,12 @@
    "gw": 18,
    "status": "live",
    "scores": {
-    "A": 471,
-    "B": 461
+    "A": 473,
+    "B": 463
    },
    "cumulative": {
-    "A": 7682,
-    "B": 7769
+    "A": 7684,
+    "B": 7771
    },
    "margin": 10,
    "winner": "A",
@@ -786,8 +786,8 @@
    "entry_name": "We Got Taty",
    "team": "A",
    "rank": 4,
-   "gw_net": 78,
-   "season_net": 1139,
+   "gw_net": 79,
+   "season_net": 1140,
    "hits": 0,
    "fines_total": 50,
    "fines_paid": 0,
@@ -931,9 +931,9 @@
     },
     {
      "gw": 18,
-     "points": 78,
+     "points": 79,
      "hits": 0,
-     "net": 78
+     "net": 79
     }
    ]
   },
@@ -1102,8 +1102,8 @@
    "entry_name": "Not Too Xabi",
    "team": "A",
    "rank": 3,
-   "gw_net": 74,
-   "season_net": 1155,
+   "gw_net": 75,
+   "season_net": 1156,
    "hits": 8,
    "fines_total": 50,
    "fines_paid": 0,
@@ -1247,9 +1247,9 @@
     },
     {
      "gw": 18,
-     "points": 74,
+     "points": 75,
      "hits": 0,
-     "net": 74
+     "net": 75
     }
    ]
   },
@@ -1734,8 +1734,8 @@
    "entry_name": "Ha! Guéhi!",
    "team": "B",
    "rank": 5,
-   "gw_net": 70,
-   "season_net": 1133,
+   "gw_net": 71,
+   "season_net": 1134,
    "hits": 0,
    "fines_total": 35,
    "fines_paid": 0,
@@ -1879,9 +1879,9 @@
     },
     {
      "gw": 18,
-     "points": 70,
+     "points": 71,
      "hits": 0,
-     "net": 70
+     "net": 71
     }
    ]
   },
@@ -1892,8 +1892,8 @@
    "entry_name": "Red Djed Redemption",
    "team": "B",
    "rank": 1,
-   "gw_net": 91,
-   "season_net": 1188,
+   "gw_net": 92,
+   "season_net": 1189,
    "hits": 4,
    "fines_total": 35,
    "fines_paid": 0,
@@ -2037,9 +2037,9 @@
     },
     {
      "gw": 18,
-     "points": 91,
+     "points": 92,
      "hits": 0,
-     "net": 91
+     "net": 92
     }
    ]
   },
@@ -2685,10 +2685,10 @@
     "a": 4633756,
     "b": 1927158,
     "totals": {
-     "a": 1139,
+     "a": 1140,
      "b": 1183
     },
-    "margin": 44,
+    "margin": 43,
     "leader": "b",
     "drinks": [
      "a"
@@ -2699,7 +2699,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 78,
+     "a": 79,
      "b": 76
     }
    },
@@ -2709,9 +2709,9 @@
     "b": 5623761,
     "totals": {
      "a": 1068,
-     "b": 1133
+     "b": 1134
     },
-    "margin": 65,
+    "margin": 66,
     "leader": "b",
     "drinks": [
      "a"
@@ -2723,7 +2723,7 @@
     },
     "gw": {
      "a": 40,
-     "b": 70
+     "b": 71
     }
    },
    {
@@ -2824,8 +2824,8 @@
     "a": 408318,
     "b": 2746708,
     "totals": {
-     "a": 1155,
-     "b": 1188
+     "a": 1156,
+     "b": 1189
     },
     "margin": 33,
     "leader": "b",
@@ -2838,8 +2838,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 74,
-     "b": 91
+     "a": 75,
+     "b": 92
     }
    }
   ],
