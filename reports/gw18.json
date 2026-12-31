@@ -1,0 +1,57 @@
+{
+ "gw": 18,
+ "generated_at": "2026-12-31T09:16:50Z",
+ "source": "ai",
+ "status": "draft",
+ "basis": {
+  "scores": {
+   "A": 467,
+   "B": 458
+  },
+  "nets": {
+   "4826712": 77,
+   "6415688": 72,
+   "4633756": 78,
+   "5824053": 59,
+   "408318": 74,
+   "1682680": 67,
+   "6025190": 40,
+   "1927158": 75,
+   "5623761": 70,
+   "2746708": 91,
+   "2401215": 67,
+   "6587060": 42,
+   "4891707": 61,
+   "734772": 52
+  }
+ },
+ "headline": "Haaland blanks for 12, but Team A edge it by 9 to stick Team B with the fine",
+ "whatsapp": "*GW18: Team A 467 - 458 Team B* (provisional)\nTeam A edge it by 9, so Team B cough up *£5 each*, £35 in the pot 💸\n\n⭐ *Star:* Bradley Padget with 91 despite a Haaland captain blank. Imagine if the armband had turned up.\n🥄 *Flop:* James Ward, bottom on 40. James Harvey put 70 on him in their tequila tie 🥃\n\n*Captaincy carnage:* 12 of 14 skippered Haaland for a grand total of 4 points each. Mark Smith dodged it, triple captaining João Pedro for 15, then signed Rashford for Cunha (+14) 👏\n\n_Shout-out:_ Harry James left 28 on the bench. Daniel Winters' Bench Boost week saw his transfers come out -5.\n\nSeason race: Team A still trail 7678 to 7766, so there's work to do.",
+ "sections": [
+  {
+   "title": "The Result: Team A Nick It",
+   "text": "Team A edged Gameweek 18 by 467 to 458, a margin of just 9 points. That's provisional for now, as FPL hasn't confirmed the gameweek yet, but on current numbers Team B pick up the tab: £5 a head, £35 in total.\n\nThe weekly record so far reads Team A 8, Team B 10, with no ties. Team A will be hoping this is the start of a comeback."
+  },
+  {
+   "title": "Star Man and Wooden Spoon",
+   "text": "Take a bow, Bradley Padget. He top-scored with 91 while his captain Haaland returned a measly 4. Silva (9 points, 7.9% owned) chipped in, and he still had 16 left on the bench. A big score that could have been even bigger.\n\nAt the other end, James Ward props up the table with 40, 14th of 14. John Brassel (42) wasn't far off him, and his 42 didn't help Team B's cause either. Honourable mention to Harry James, who scored 59 with a whopping 28 points sat on his bench."
+  },
+  {
+   "title": "Captaincy: The Haaland Heist",
+   "text": "Twelve of the fourteen handed the armband to Haaland, and he gave back 2 points, doubled to 4. For most of them that left 28 points on the table compared with the best captain option. Collective groan heard across the league.\n\nMark Smith went rogue with his Triple Captain on João Pedro for 15. Not exactly a jackpot, since he was still 33 shy of the best option, but it beat the Haaland herd comfortably. Harry Davies also skippered João Pedro for 10."
+  },
+  {
+   "title": "Transfers and Hits",
+   "text": "No hits taken this week. Transfer of the week goes to Mark Smith: Rashford in (14 points, 3.2% owned) for Cunha out (0). That's a clean +14. Sam Ovens (João Pedro for Evanilson), Ryan Skingle (João Pedro for Isak) and Jack Sutton (Ødegaard for Tavernier) each banked +3.\n\nDaniel Winters had a week to forget in the market. Thomas out (3) for O'Nien in (0), and Madueke out (6) for Ødegaard in (4), netting -5 during his Bench Boost week. Still, he posted 77, so it wasn't a total disaster."
+  },
+  {
+   "title": "Tequila Watch",
+   "text": "The big drama is Daniel Winters v John Brassel. Daniel won the week 77 to 42 and is now just 1 point behind, 1077 to 1078. The shot glass is wobbling.\n\nElsewhere, Billy James beat Sam Ovens 78 to 75 but still trails 1139 to 1182. James Ward lost 40 to 70 to James Harvey and is 1068 to 1133 behind. Adam Knauer (1115) leads Harry Davies (1076), and Harry James is cruising against James Emerton, 1131 to 1001. Mark Smith won his week 72 to 67 but is well adrift of Jack Sutton, 993 to 1108. Bradley Padget's 91 stretched his lead over Ryan Skingle to 1188 v 1155."
+  },
+  {
+   "title": "The Season Race",
+   "text": "On season totals it's Team B 7766, Team A 7678, an 88-point gap. If it stays that way, each Team A member owes £50 at the end of the season.\n\nTeam A won the week, but they'll need a lot more weeks like it, and a lot fewer Haaland blanks, to turn this around."
+  }
+ ],
+ "model": "claude-opus-5-5"
+}

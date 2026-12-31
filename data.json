@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2026-12-31T04:27:29Z",
+  "last_updated": "2026-12-31T09:16:14Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2026-12-31T09:06:17Z"
+  "last_checked": "2026-12-31T09:16:14Z"
  },
  "status": {
   "ok": true,
@@ -4764,6 +4764,13 @@
   ]
  },
  "reports": [
+  {
+   "gw": 18,
+   "headline": "Haaland blanks for 12, but Team A edge it by 9 to stick Team B with the fine",
+   "source": "ai",
+   "status": "draft",
+   "teaser": "Team A edged Gameweek 18 by 467 to 458, a margin of just 9 points. That's provisional for now, as FPL hasn't confirmed the gameweek yet, but on current numbers Team B pick up the tab: £5 a head, £35 in total.\n\nThe weekly record so far…"
+  },
   {
    "gw": 17,
    "headline": "Team B's top-five lockout leaves Team A £35 lighter and Thiago in disgrace",
