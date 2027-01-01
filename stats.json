@@ -2452,46 +2452,10 @@
  ],
  "risk": {
   "gw": 19,
-  "basis": "projected",
+  "basis": "confirmed",
   "deadline": "2027-01-01T18:30:00Z",
   "threshold": 3,
   "players": [
-   {
-    "el": 68,
-    "name": "Tavernier",
-    "club": "BOU",
-    "fixtures": [
-     {
-      "opp": "AVL",
-      "home": true,
-      "kickoff": "2027-01-02T17:30:00Z"
-     }
-    ],
-    "A": 4,
-    "B": 0,
-    "net": 4,
-    "owners": {
-     "A": [
-      [
-       "Daniel Winters",
-       1
-      ],
-      [
-       "Harry James",
-       1
-      ],
-      [
-       "Ryan Skingle",
-       1
-      ],
-      [
-       "James Ward",
-       1
-      ]
-     ],
-     "B": []
-    }
-   },
    {
     "el": 165,
     "name": "João Pedro",
@@ -2503,60 +2467,23 @@
       "kickoff": "2027-01-03T14:00:00Z"
      }
     ],
-    "A": 3,
-    "B": 6,
-    "net": -3,
+    "A": 4,
+    "B": 9,
+    "net": -5,
     "owners": {
      "A": [
+      [
+       "Daniel Winters",
+       1
+      ],
       [
        "Mark Smith",
-       2
-      ],
-      [
-       "Ryan Skingle",
-       1
-      ]
-     ],
-     "B": [
-      [
-       "Sam Ovens",
        1
       ],
       [
-       "Jack Sutton",
+       "Harry James",
        1
       ],
-      [
-       "John Brassel",
-       1
-      ],
-      [
-       "Harry Davies",
-       2
-      ],
-      [
-       "James Emerton",
-       1
-      ]
-     ]
-    }
-   },
-   {
-    "el": 334,
-    "name": "Muharemović",
-    "club": "LEE",
-    "fixtures": [
-     {
-      "opp": "EVE",
-      "home": true,
-      "kickoff": "2027-01-01T20:00:00Z"
-     }
-    ],
-    "A": 1,
-    "B": 4,
-    "net": -3,
-    "owners": {
-     "A": [
       [
        "Ryan Skingle",
        1
@@ -2577,6 +2504,246 @@
       ],
       [
        "Jack Sutton",
+       1
+      ],
+      [
+       "John Brassel",
+       1
+      ],
+      [
+       "Harry Davies",
+       2
+      ],
+      [
+       "James Emerton",
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "el": 106,
+    "name": "Thiago",
+    "club": "BRE",
+    "fixtures": [
+     {
+      "opp": "CRY",
+      "home": true,
+      "kickoff": "2027-01-02T15:00:00Z"
+     }
+    ],
+    "A": 5,
+    "B": 1,
+    "net": 4,
+    "owners": {
+     "A": [
+      [
+       "Daniel Winters",
+       1
+      ],
+      [
+       "Billy James",
+       1
+      ],
+      [
+       "Harry James",
+       1
+      ],
+      [
+       "Ryan Skingle",
+       1
+      ],
+      [
+       "Adam Knauer",
+       1
+      ]
+     ],
+     "B": [
+      [
+       "Bradley Padget",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "el": 115,
+    "name": "De Cuyper",
+    "club": "BHA",
+    "fixtures": [
+     {
+      "opp": "MUN",
+      "home": true,
+      "kickoff": "2027-01-02T12:30:00Z"
+     }
+    ],
+    "A": 3,
+    "B": 6,
+    "net": -3,
+    "owners": {
+     "A": [
+      [
+       "Ryan Skingle",
+       1
+      ],
+      [
+       "Adam Knauer",
+       1
+      ],
+      [
+       "James Ward",
+       1
+      ]
+     ],
+     "B": [
+      [
+       "Sam Ovens",
+       1
+      ],
+      [
+       "James Harvey",
+       1
+      ],
+      [
+       "Bradley Padget",
+       1
+      ],
+      [
+       "Jack Sutton",
+       1
+      ],
+      [
+       "John Brassel",
+       1
+      ],
+      [
+       "Harry Davies",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "el": 124,
+    "name": "Groß",
+    "club": "BHA",
+    "fixtures": [
+     {
+      "opp": "MUN",
+      "home": true,
+      "kickoff": "2027-01-02T12:30:00Z"
+     }
+    ],
+    "A": 5,
+    "B": 2,
+    "net": 3,
+    "owners": {
+     "A": [
+      [
+       "Daniel Winters",
+       1
+      ],
+      [
+       "Harry James",
+       1
+      ],
+      [
+       "Ryan Skingle",
+       1
+      ],
+      [
+       "Adam Knauer",
+       1
+      ],
+      [
+       "James Ward",
+       1
+      ]
+     ],
+     "B": [
+      [
+       "Jack Sutton",
+       1
+      ],
+      [
+       "John Brassel",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "el": 411,
+    "name": "Haaland",
+    "club": "MCI",
+    "fixtures": [
+     {
+      "opp": "TOT",
+      "home": true,
+      "kickoff": "2027-01-03T16:30:00Z"
+     }
+    ],
+    "A": 11,
+    "B": 8,
+    "net": 3,
+    "owners": {
+     "A": [
+      [
+       "Daniel Winters",
+       1
+      ],
+      [
+       "Mark Smith",
+       1
+      ],
+      [
+       "Billy James",
+       2
+      ],
+      [
+       "Harry James",
+       1
+      ],
+      [
+       "Ryan Skingle",
+       2
+      ],
+      [
+       "Adam Knauer",
+       2
+      ],
+      [
+       "James Ward",
+       2
+      ]
+     ],
+     "B": [
+      [
+       "Sam Ovens",
+       1
+      ],
+      [
+       "James Harvey",
+       1
+      ],
+      [
+       "Bradley Padget",
+       2
+      ],
+      [
+       "Jack Sutton",
+       1
+      ],
+      [
+       "John Brassel",
+       1
+      ],
+      [
+       "Harry Davies",
+       1
+      ],
+      [
+       "James Emerton",
        1
       ]
      ]
@@ -2640,25 +2807,21 @@
     }
    },
    {
-    "el": 106,
-    "name": "Thiago",
-    "club": "BRE",
+    "el": 10,
+    "name": "White",
+    "club": "ARS",
     "fixtures": [
      {
-      "opp": "CRY",
+      "opp": "IPS",
       "home": true,
       "kickoff": "2027-01-02T15:00:00Z"
      }
     ],
-    "A": 4,
-    "B": 1,
+    "A": 3,
+    "B": 0,
     "net": 3,
     "owners": {
      "A": [
-      [
-       "Daniel Winters",
-       1
-      ],
       [
        "Billy James",
        1
@@ -2668,65 +2831,11 @@
        1
       ],
       [
-       "Ryan Skingle",
+       "Adam Knauer",
        1
       ]
      ],
-     "B": [
-      [
-       "Bradley Padget",
-       1
-      ]
-     ]
-    }
-   },
-   {
-    "el": 15,
-    "name": "Ødegaard",
-    "club": "ARS",
-    "fixtures": [
-     {
-      "opp": "IPS",
-      "home": true,
-      "kickoff": "2027-01-02T15:00:00Z"
-     }
-    ],
-    "A": 2,
-    "B": 5,
-    "net": -3,
-    "owners": {
-     "A": [
-      [
-       "Daniel Winters",
-       1
-      ],
-      [
-       "James Ward",
-       1
-      ]
-     ],
-     "B": [
-      [
-       "Sam Ovens",
-       1
-      ],
-      [
-       "James Harvey",
-       1
-      ],
-      [
-       "Jack Sutton",
-       1
-      ],
-      [
-       "Harry Davies",
-       1
-      ],
-      [
-       "James Emerton",
-       1
-      ]
-     ]
+     "B": []
     }
    }
   ]
@@ -3274,30 +3383,30 @@
   }
  },
  "gw_captains": {
-  "gw": 18,
-  "status": "final",
-  "next_deadline": "2027-01-01T18:30:00Z",
+  "gw": 19,
+  "status": "live",
+  "next_deadline": null,
   "rows": [
    {
     "id": 4826712,
     "name": "Daniel Winters",
     "team": "A",
-    "captain": "Haaland",
-    "vice": "Thiago",
+    "captain": "Wirtz",
+    "vice": "Haaland",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
     "id": 6415688,
     "name": "Mark Smith",
     "team": "A",
-    "captain": "João Pedro",
+    "captain": "Wirtz",
     "vice": "Haaland",
-    "triple": true,
-    "pts": 5,
-    "total": 15,
+    "triple": false,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
@@ -3305,21 +3414,21 @@
     "name": "Billy James",
     "team": "A",
     "captain": "Haaland",
-    "vice": "Thiago",
+    "vice": "Wirtz",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
     "id": 5824053,
     "name": "Harry James",
     "team": "A",
-    "captain": "Haaland",
-    "vice": "Rogers",
+    "captain": "Wirtz",
+    "vice": "Haaland",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
@@ -3327,10 +3436,10 @@
     "name": "Ryan Skingle",
     "team": "A",
     "captain": "Haaland",
-    "vice": "Rogers",
+    "vice": "Wirtz",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
@@ -3338,10 +3447,10 @@
     "name": "Adam Knauer",
     "team": "A",
     "captain": "Haaland",
-    "vice": "B.Fernandes",
+    "vice": "Thiago",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
@@ -3349,32 +3458,32 @@
     "name": "James Ward",
     "team": "A",
     "captain": "Haaland",
-    "vice": "Evanilson",
+    "vice": "Groß",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
     "id": 1927158,
     "name": "Sam Ovens",
     "team": "B",
-    "captain": "Haaland",
-    "vice": "Rogers",
+    "captain": "Wirtz",
+    "vice": "Ødegaard",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
     "id": 5623761,
     "name": "James Harvey",
     "team": "B",
-    "captain": "Haaland",
-    "vice": "Rogers",
+    "captain": "Wirtz",
+    "vice": "Haaland",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
@@ -3382,32 +3491,32 @@
     "name": "Bradley Padget",
     "team": "B",
     "captain": "Haaland",
-    "vice": "Rogers",
+    "vice": "Wirtz",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
     "id": 2401215,
     "name": "Jack Sutton",
     "team": "B",
-    "captain": "Haaland",
-    "vice": "Ødegaard",
+    "captain": "Wirtz",
+    "vice": "João Pedro",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
     "id": 6587060,
     "name": "John Brassel",
     "team": "B",
-    "captain": "Haaland",
+    "captain": "Wirtz",
     "vice": "João Pedro",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
@@ -3417,54 +3526,67 @@
     "captain": "João Pedro",
     "vice": "Haaland",
     "triple": false,
-    "pts": 5,
-    "total": 10,
+    "pts": 0,
+    "total": 0,
     "note": null
    },
    {
     "id": 734772,
     "name": "James Emerton",
     "team": "B",
-    "captain": "Haaland",
-    "vice": "Enzo",
+    "captain": "João Pedro",
+    "vice": "Rashford",
     "triple": false,
-    "pts": 2,
-    "total": 4,
+    "pts": 0,
+    "total": 0,
     "note": null
    }
   ],
   "totals": {
-   "A": 39,
-   "B": 34
+   "A": 0,
+   "B": 0
   },
   "players": [
    {
-    "name": "Haaland",
-    "club": "MCI",
-    "pts": 2,
-    "A": 6,
-    "B": 6,
+    "name": "Wirtz",
+    "club": "LIV",
+    "pts": 0,
+    "A": 3,
+    "B": 4,
     "fixtures": [
      {
-      "opp": "EVE",
-      "home": false
+      "opp": "COV",
+      "home": true
+     }
+    ]
+   },
+   {
+    "name": "Haaland",
+    "club": "MCI",
+    "pts": 0,
+    "A": 4,
+    "B": 1,
+    "fixtures": [
+     {
+      "opp": "TOT",
+      "home": true
      }
     ]
    },
    {
     "name": "João Pedro",
     "club": "CHE",
-    "pts": 5,
-    "A": 1,
-    "B": 1,
+    "pts": 0,
+    "A": 0,
+    "B": 2,
     "fixtures": [
      {
-      "opp": "IPS",
-      "home": false
+      "opp": "NEW",
+      "home": true
      }
     ]
    }
   ]
  },
- "generated": "2026-12-31T12:55:28Z"
+ "generated": "2027-01-01T19:13:28Z"
 }
