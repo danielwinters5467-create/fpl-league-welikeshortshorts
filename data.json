@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2027-01-01T19:13:28Z",
+  "last_updated": "2027-01-01T20:17:25Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2027-01-01T19:48:23Z"
+  "last_checked": "2027-01-01T20:17:25Z"
  },
  "status": {
   "ok": true,
@@ -29,7 +29,7 @@
      {
       "name": "Muharemović",
       "club": "LEE",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "EVE",
@@ -37,7 +37,7 @@
         "kickoff": "2027-01-01T20:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -55,7 +55,7 @@
      {
       "name": "Bogle",
       "club": "LEE",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "EVE",
@@ -63,7 +63,7 @@
         "kickoff": "2027-01-01T20:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -77,7 +77,7 @@
      {
       "name": "Justin",
       "club": "LEE",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "EVE",
@@ -85,7 +85,7 @@
         "kickoff": "2027-01-01T20:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -839,8 +839,8 @@
       ]
      }
     ],
-    "picks_left": 84,
-    "picks_playing": 0,
+    "picks_left": 80,
+    "picks_playing": 4,
     "captains_left": 7
    },
    "B": {
@@ -848,7 +848,7 @@
      {
       "name": "Muharemović",
       "club": "LEE",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "EVE",
@@ -856,7 +856,7 @@
         "kickoff": "2027-01-01T20:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 4,
       "captains": 0,
       "picks": 4,
@@ -882,7 +882,7 @@
      {
       "name": "Calvert-Lewin",
       "club": "LEE",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "EVE",
@@ -890,7 +890,7 @@
         "kickoff": "2027-01-01T20:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 4,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -1676,8 +1676,8 @@
       ]
      }
     ],
-    "picks_left": 84,
-    "picks_playing": 0,
+    "picks_left": 78,
+    "picks_playing": 6,
     "captains_left": 7
    }
   },
@@ -1719,12 +1719,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 7678,
-    "B": 7766
+    "A": 7682,
+    "B": 7778
    },
    "leader": "B",
    "loser": "A",
-   "margin": 88,
+   "margin": 96,
    "through_gw": 19,
    "includes_live_gw": 19,
    "total_gws": 38,
@@ -2109,20 +2109,20 @@
    "gw": 19,
    "status": "live",
    "scores": {
-    "A": 0,
-    "B": 0
+    "A": 4,
+    "B": 12
    },
    "cumulative": {
-    "A": 7678,
-    "B": 7766
+    "A": 7682,
+    "B": 7778
    },
-   "margin": 0,
-   "winner": "tie",
-   "loser": null,
+   "margin": 8,
+   "winner": "B",
+   "loser": "A",
    "stake": 5,
-   "fine": 0,
+   "fine": 5,
    "rollover_from": [],
-   "note": "Level so far – £5 would roll over",
+   "note": "",
    "settled": false
   }
  ],
@@ -2300,8 +2300,8 @@
    "entry_name": "Smiths Superstars",
    "team": "A",
    "rank": 14,
-   "gw_net": 0,
-   "season_net": 993,
+   "gw_net": 1,
+   "season_net": 994,
    "hits": 12,
    "fines_total": 50,
    "fines_paid": 0,
@@ -2453,9 +2453,9 @@
     },
     {
      "gw": 19,
-     "points": 0,
+     "points": 1,
      "hits": 0,
-     "net": 0
+     "net": 1
     }
    ]
   },
@@ -2632,8 +2632,8 @@
    "entry_name": "Fornaldinho",
    "team": "A",
    "rank": 6,
-   "gw_net": 0,
-   "season_net": 1131,
+   "gw_net": 1,
+   "season_net": 1132,
    "hits": 0,
    "fines_total": 50,
    "fines_paid": 0,
@@ -2785,9 +2785,9 @@
     },
     {
      "gw": 19,
-     "points": 0,
+     "points": 1,
      "hits": 0,
-     "net": 0
+     "net": 1
     }
    ]
   },
@@ -2798,8 +2798,8 @@
    "entry_name": "Not Too Xabi",
    "team": "A",
    "rank": 3,
-   "gw_net": 0,
-   "season_net": 1155,
+   "gw_net": 1,
+   "season_net": 1156,
    "hits": 8,
    "fines_total": 50,
    "fines_paid": 0,
@@ -2951,9 +2951,9 @@
     },
     {
      "gw": 19,
-     "points": 0,
+     "points": 1,
      "hits": 0,
-     "net": 0
+     "net": 1
     }
    ]
   },
@@ -3130,8 +3130,8 @@
    "entry_name": "When's the deadline?",
    "team": "A",
    "rank": 12,
-   "gw_net": 0,
-   "season_net": 1068,
+   "gw_net": 1,
+   "season_net": 1069,
    "hits": 4,
    "fines_total": 50,
    "fines_paid": 0,
@@ -3283,9 +3283,9 @@
     },
     {
      "gw": 19,
-     "points": 0,
+     "points": 1,
      "hits": 0,
-     "net": 0
+     "net": 1
     }
    ]
   },
@@ -3296,8 +3296,8 @@
    "entry_name": "The Differential",
    "team": "B",
    "rank": 2,
-   "gw_net": 0,
-   "season_net": 1182,
+   "gw_net": 5,
+   "season_net": 1187,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3449,9 +3449,9 @@
     },
     {
      "gw": 19,
-     "points": 0,
+     "points": 5,
      "hits": 0,
-     "net": 0
+     "net": 5
     }
    ]
   },
@@ -3462,8 +3462,8 @@
    "entry_name": "Ha! Guéhi!",
    "team": "B",
    "rank": 5,
-   "gw_net": 0,
-   "season_net": 1133,
+   "gw_net": 5,
+   "season_net": 1138,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3615,9 +3615,9 @@
     },
     {
      "gw": 19,
-     "points": 0,
+     "points": 5,
      "hits": 0,
-     "net": 0
+     "net": 5
     }
    ]
   },
@@ -3628,8 +3628,8 @@
    "entry_name": "Red Djed Redemption",
    "team": "B",
    "rank": 1,
-   "gw_net": 0,
-   "season_net": 1188,
+   "gw_net": 1,
+   "season_net": 1189,
    "hits": 4,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3781,9 +3781,9 @@
     },
     {
      "gw": 19,
-     "points": 0,
+     "points": 1,
      "hits": 0,
-     "net": 0
+     "net": 1
     }
    ]
   },
@@ -3794,8 +3794,8 @@
    "entry_name": "TwitterGameNow",
    "team": "B",
    "rank": 8,
-   "gw_net": 0,
-   "season_net": 1108,
+   "gw_net": 1,
+   "season_net": 1109,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3947,9 +3947,9 @@
     },
     {
      "gw": 19,
-     "points": 0,
+     "points": 1,
      "hits": 0,
-     "net": 0
+     "net": 1
     }
    ]
   },
@@ -4462,9 +4462,9 @@
     "b": 1927158,
     "totals": {
      "a": 1139,
-     "b": 1182
+     "b": 1187
     },
-    "margin": 43,
+    "margin": 48,
     "leader": "b",
     "drinks": [
      "a"
@@ -4476,7 +4476,7 @@
     },
     "gw": {
      "a": 0,
-     "b": 0
+     "b": 5
     }
    },
    {
@@ -4484,10 +4484,10 @@
     "a": 6025190,
     "b": 5623761,
     "totals": {
-     "a": 1068,
-     "b": 1133
+     "a": 1069,
+     "b": 1138
     },
-    "margin": 65,
+    "margin": 69,
     "leader": "b",
     "drinks": [
      "a"
@@ -4498,8 +4498,8 @@
      "draws": 1
     },
     "gw": {
-     "a": 0,
-     "b": 0
+     "a": 1,
+     "b": 5
     }
    },
    {
@@ -4530,8 +4530,8 @@
     "a": 6415688,
     "b": 2401215,
     "totals": {
-     "a": 993,
-     "b": 1108
+     "a": 994,
+     "b": 1109
     },
     "margin": 115,
     "leader": "b",
@@ -4544,8 +4544,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 0,
-     "b": 0
+     "a": 1,
+     "b": 1
     }
    },
    {
@@ -4576,10 +4576,10 @@
     "a": 5824053,
     "b": 734772,
     "totals": {
-     "a": 1131,
+     "a": 1132,
      "b": 1001
     },
-    "margin": 130,
+    "margin": 131,
     "leader": "a",
     "drinks": [
      "b"
@@ -4590,7 +4590,7 @@
      "draws": 0
     },
     "gw": {
-     "a": 0,
+     "a": 1,
      "b": 0
     }
    },
@@ -4599,8 +4599,8 @@
     "a": 408318,
     "b": 2746708,
     "totals": {
-     "a": 1155,
-     "b": 1188
+     "a": 1156,
+     "b": 1189
     },
     "margin": 33,
     "leader": "b",
@@ -4613,8 +4613,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 0,
-     "b": 0
+     "a": 1,
+     "b": 1
     }
    }
   ],
