@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2027-01-02T19:10:37Z",
+  "last_updated": "2027-01-02T19:39:23Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2027-01-02T19:10:37Z"
+  "last_checked": "2027-01-02T19:39:23Z"
  },
  "status": {
   "ok": true,
@@ -26,76 +26,6 @@
   "to_play": {
    "A": {
     "players": [
-     {
-      "name": "N.Jackson",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BOU",
-        "home": false,
-        "kickoff": "2027-01-02T17:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ],
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Manzambi",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BOU",
-        "home": false,
-        "kickoff": "2027-01-02T17:30:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Mark Smith",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Tavernier",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "AVL",
-        "home": true,
-        "kickoff": "2027-01-02T17:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "James Ward",
-        1
-       ]
-      ]
-     },
      {
       "name": "João Pedro",
       "club": "CHE",
@@ -208,125 +138,11 @@
      }
     ],
     "picks_left": 18,
-    "picks_playing": 4,
+    "picks_playing": 0,
     "captains_left": 4
    },
    "B": {
     "players": [
-     {
-      "name": "N.Jackson",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BOU",
-        "home": false,
-        "kickoff": "2027-01-02T17:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 2,
-      "captains": 0,
-      "picks": 2,
-      "managers": [
-       [
-        "Harry Davies",
-        1
-       ],
-       [
-        "James Emerton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Alysson",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BOU",
-        "home": false,
-        "kickoff": "2027-01-02T17:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "John Brassel",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Evanilson",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "AVL",
-        "home": true,
-        "kickoff": "2027-01-02T17:30:00Z"
-       }
-      ],
-      "pts": 2,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "Jack Sutton",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Hill",
-      "club": "BOU",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "AVL",
-        "home": true,
-        "kickoff": "2027-01-02T17:30:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "John Brassel",
-        1
-       ]
-      ]
-     },
-     {
-      "name": "Manzambi",
-      "club": "AVL",
-      "state": "playing",
-      "fixtures": [
-       {
-        "opp": "BOU",
-        "home": false,
-        "kickoff": "2027-01-02T17:30:00Z"
-       }
-      ],
-      "pts": 1,
-      "owners": 1,
-      "captains": 0,
-      "picks": 1,
-      "managers": [
-       [
-        "John Brassel",
-        1
-       ]
-      ]
-     },
      {
       "name": "João Pedro",
       "club": "CHE",
@@ -547,7 +363,7 @@
      }
     ],
     "picks_left": 26,
-    "picks_playing": 6,
+    "picks_playing": 0,
     "captains_left": 3
    }
   },
