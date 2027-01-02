@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2027-01-02T14:50:00Z",
+  "last_updated": "2027-01-02T15:19:33Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2027-01-02T14:50:00Z"
+  "last_checked": "2027-01-02T15:19:33Z"
  },
  "status": {
   "ok": true,
@@ -29,7 +29,7 @@
      {
       "name": "Wirtz",
       "club": "LIV",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -37,7 +37,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 7,
       "captains": 3,
       "picks": 10,
@@ -75,7 +75,7 @@
      {
       "name": "Raya",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "IPS",
@@ -83,7 +83,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 6,
       "captains": 0,
       "picks": 6,
@@ -117,7 +117,7 @@
      {
       "name": "Ødegaard",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "IPS",
@@ -125,7 +125,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 6,
       "captains": 0,
       "picks": 6,
@@ -159,7 +159,7 @@
      {
       "name": "Jacquet",
       "club": "LIV",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -167,7 +167,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 5,
       "captains": 0,
       "picks": 5,
@@ -197,7 +197,7 @@
      {
       "name": "Thiago",
       "club": "BRE",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "CRY",
@@ -205,7 +205,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 5,
       "captains": 0,
       "picks": 5,
@@ -235,7 +235,7 @@
      {
       "name": "Gibbs-White",
       "club": "NFO",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "FUL",
@@ -243,7 +243,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 3,
       "captains": 0,
       "picks": 3,
@@ -265,7 +265,7 @@
      {
       "name": "White",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "IPS",
@@ -273,7 +273,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 3,
       "captains": 0,
       "picks": 3,
@@ -295,7 +295,7 @@
      {
       "name": "Isak",
       "club": "LIV",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -303,7 +303,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -321,7 +321,7 @@
      {
       "name": "Konsa",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "IPS",
@@ -329,7 +329,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -347,7 +347,7 @@
      {
       "name": "Ajer",
       "club": "BRE",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "CRY",
@@ -355,7 +355,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -369,7 +369,7 @@
      {
       "name": "Bassey",
       "club": "FUL",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "NFO",
@@ -377,7 +377,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -391,7 +391,7 @@
      {
       "name": "Gabriel",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "IPS",
@@ -399,7 +399,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -413,7 +413,7 @@
      {
       "name": "Hume",
       "club": "SUN",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "HUL",
@@ -421,7 +421,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -435,7 +435,7 @@
      {
       "name": "O'Nien",
       "club": "SUN",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "HUL",
@@ -443,7 +443,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -457,7 +457,7 @@
      {
       "name": "Szoboszlai",
       "club": "LIV",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -465,7 +465,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -657,8 +657,8 @@
       ]
      }
     ],
-    "picks_left": 70,
-    "picks_playing": 0,
+    "picks_left": 22,
+    "picks_playing": 48,
     "captains_left": 7
    },
    "B": {
@@ -666,7 +666,7 @@
      {
       "name": "Wirtz",
       "club": "LIV",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -674,7 +674,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 5,
       "captains": 4,
       "picks": 9,
@@ -704,7 +704,7 @@
      {
       "name": "Jacquet",
       "club": "LIV",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -712,7 +712,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 6,
       "captains": 0,
       "picks": 6,
@@ -746,7 +746,7 @@
      {
       "name": "Ødegaard",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "IPS",
@@ -754,7 +754,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 5,
       "captains": 0,
       "picks": 5,
@@ -784,7 +784,7 @@
      {
       "name": "Gibbs-White",
       "club": "NFO",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "FUL",
@@ -792,7 +792,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 3,
       "captains": 0,
       "picks": 3,
@@ -814,7 +814,7 @@
      {
       "name": "Raya",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "IPS",
@@ -822,7 +822,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 3,
       "captains": 0,
       "picks": 3,
@@ -844,7 +844,7 @@
      {
       "name": "Calafiori",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "IPS",
@@ -852,7 +852,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -870,7 +870,7 @@
      {
       "name": "Szoboszlai",
       "club": "LIV",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -878,7 +878,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 2,
       "captains": 0,
       "picks": 2,
@@ -896,7 +896,7 @@
      {
       "name": "Isak",
       "club": "LIV",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -904,7 +904,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -918,7 +918,7 @@
      {
       "name": "J.Timber",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "IPS",
@@ -940,7 +940,7 @@
      {
       "name": "Kerkez",
       "club": "LIV",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "COV",
@@ -948,7 +948,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -962,7 +962,7 @@
      {
       "name": "Thiago",
       "club": "BRE",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "CRY",
@@ -970,7 +970,7 @@
         "kickoff": "2027-01-02T15:00:00Z"
        }
       ],
-      "pts": 0,
+      "pts": 1,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -984,7 +984,7 @@
      {
       "name": "Tzolis",
       "club": "ARS",
-      "state": "to_play",
+      "state": "playing",
       "fixtures": [
        {
         "opp": "IPS",
@@ -1314,8 +1314,8 @@
       ]
      }
     ],
-    "picks_left": 66,
-    "picks_playing": 0,
+    "picks_left": 31,
+    "picks_playing": 35,
     "captains_left": 7
    }
   },
@@ -1357,12 +1357,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 7763,
-    "B": 7892
+    "A": 7811,
+    "B": 7925
    },
    "leader": "B",
    "loser": "A",
-   "margin": 129,
+   "margin": 114,
    "through_gw": 19,
    "includes_live_gw": 19,
    "total_gws": 38,
@@ -1747,14 +1747,14 @@
    "gw": 19,
    "status": "live",
    "scores": {
-    "A": 85,
-    "B": 126
+    "A": 133,
+    "B": 159
    },
    "cumulative": {
-    "A": 7763,
-    "B": 7892
+    "A": 7811,
+    "B": 7925
    },
-   "margin": 41,
+   "margin": 26,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -1771,9 +1771,9 @@
    "fpl_name": "Daniel Winters",
    "entry_name": "Winters FC",
    "team": "A",
-   "rank": 12,
-   "gw_net": 7,
-   "season_net": 1084,
+   "rank": 11,
+   "gw_net": 16,
+   "season_net": 1093,
    "hits": 0,
    "fines_total": 50,
    "fines_paid": 0,
@@ -1925,9 +1925,9 @@
     },
     {
      "gw": 19,
-     "points": 7,
+     "points": 16,
      "hits": 0,
-     "net": 7
+     "net": 16
     }
    ]
   },
@@ -1938,8 +1938,8 @@
    "entry_name": "Smiths Superstars",
    "team": "A",
    "rank": 14,
-   "gw_net": 4,
-   "season_net": 997,
+   "gw_net": 10,
+   "season_net": 1003,
    "hits": 12,
    "fines_total": 50,
    "fines_paid": 0,
@@ -2091,9 +2091,9 @@
     },
     {
      "gw": 19,
-     "points": 4,
+     "points": 10,
      "hits": 0,
-     "net": 4
+     "net": 10
     }
    ]
   },
@@ -2103,9 +2103,9 @@
    "fpl_name": "billy james",
    "entry_name": "We Got Taty",
    "team": "A",
-   "rank": 6,
-   "gw_net": 0,
-   "season_net": 1139,
+   "rank": 5,
+   "gw_net": 9,
+   "season_net": 1148,
    "hits": 0,
    "fines_total": 50,
    "fines_paid": 0,
@@ -2257,9 +2257,9 @@
     },
     {
      "gw": 19,
-     "points": 0,
+     "points": 9,
      "hits": 0,
-     "net": 0
+     "net": 9
     }
    ]
   },
@@ -2270,8 +2270,8 @@
    "entry_name": "Fornaldinho",
    "team": "A",
    "rank": 5,
-   "gw_net": 9,
-   "season_net": 1140,
+   "gw_net": 17,
+   "season_net": 1148,
    "hits": 0,
    "fines_total": 50,
    "fines_paid": 0,
@@ -2423,9 +2423,9 @@
     },
     {
      "gw": 19,
-     "points": 9,
+     "points": 17,
      "hits": 0,
-     "net": 9
+     "net": 17
     }
    ]
   },
@@ -2436,8 +2436,8 @@
    "entry_name": "Not Too Xabi",
    "team": "A",
    "rank": 3,
-   "gw_net": 21,
-   "season_net": 1176,
+   "gw_net": 26,
+   "season_net": 1181,
    "hits": 8,
    "fines_total": 50,
    "fines_paid": 0,
@@ -2589,9 +2589,9 @@
     },
     {
      "gw": 19,
-     "points": 21,
+     "points": 26,
      "hits": 0,
-     "net": 21
+     "net": 26
     }
    ]
   },
@@ -2602,8 +2602,8 @@
    "entry_name": "Hard Hat-trick",
    "team": "A",
    "rank": 7,
-   "gw_net": 19,
-   "season_net": 1134,
+   "gw_net": 27,
+   "season_net": 1142,
    "hits": 0,
    "fines_total": 50,
    "fines_paid": 0,
@@ -2755,9 +2755,9 @@
     },
     {
      "gw": 19,
-     "points": 19,
+     "points": 27,
      "hits": 0,
-     "net": 19
+     "net": 27
     }
    ]
   },
@@ -2768,8 +2768,8 @@
    "entry_name": "When's the deadline?",
    "team": "A",
    "rank": 10,
-   "gw_net": 25,
-   "season_net": 1093,
+   "gw_net": 28,
+   "season_net": 1096,
    "hits": 4,
    "fines_total": 50,
    "fines_paid": 0,
@@ -2921,9 +2921,9 @@
     },
     {
      "gw": 19,
-     "points": 25,
+     "points": 28,
      "hits": 0,
-     "net": 25
+     "net": 28
     }
    ]
   },
@@ -2934,8 +2934,8 @@
    "entry_name": "The Differential",
    "team": "B",
    "rank": 1,
-   "gw_net": 26,
-   "season_net": 1208,
+   "gw_net": 32,
+   "season_net": 1214,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3087,9 +3087,9 @@
     },
     {
      "gw": 19,
-     "points": 26,
+     "points": 32,
      "hits": 0,
-     "net": 26
+     "net": 32
     }
    ]
   },
@@ -3100,8 +3100,8 @@
    "entry_name": "Ha! Guéhi!",
    "team": "B",
    "rank": 4,
-   "gw_net": 28,
-   "season_net": 1161,
+   "gw_net": 33,
+   "season_net": 1166,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3253,9 +3253,9 @@
     },
     {
      "gw": 19,
-     "points": 28,
+     "points": 33,
      "hits": 0,
-     "net": 28
+     "net": 33
     }
    ]
   },
@@ -3266,8 +3266,8 @@
    "entry_name": "Red Djed Redemption",
    "team": "B",
    "rank": 2,
-   "gw_net": 16,
-   "season_net": 1204,
+   "gw_net": 21,
+   "season_net": 1209,
    "hits": 4,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3419,9 +3419,9 @@
     },
     {
      "gw": 19,
-     "points": 16,
+     "points": 21,
      "hits": 0,
-     "net": 16
+     "net": 21
     }
    ]
   },
@@ -3432,8 +3432,8 @@
    "entry_name": "TwitterGameNow",
    "team": "B",
    "rank": 8,
-   "gw_net": 23,
-   "season_net": 1131,
+   "gw_net": 27,
+   "season_net": 1135,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3585,9 +3585,9 @@
     },
     {
      "gw": 19,
-     "points": 23,
+     "points": 27,
      "hits": 0,
-     "net": 23
+     "net": 27
     }
    ]
   },
@@ -3598,8 +3598,8 @@
    "entry_name": "John's Team",
    "team": "B",
    "rank": 9,
-   "gw_net": 19,
-   "season_net": 1097,
+   "gw_net": 24,
+   "season_net": 1102,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3751,9 +3751,9 @@
     },
     {
      "gw": 19,
-     "points": 19,
+     "points": 24,
      "hits": 0,
-     "net": 19
+     "net": 24
     }
    ]
   },
@@ -3763,9 +3763,9 @@
    "fpl_name": "Harry Davies",
    "entry_name": "Quantum of Tzolis",
    "team": "B",
-   "rank": 11,
-   "gw_net": 12,
-   "season_net": 1088,
+   "rank": 12,
+   "gw_net": 15,
+   "season_net": 1091,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3917,9 +3917,9 @@
     },
     {
      "gw": 19,
-     "points": 12,
+     "points": 15,
      "hits": 0,
-     "net": 12
+     "net": 15
     }
    ]
   },
@@ -3930,8 +3930,8 @@
    "entry_name": "Levels Redux",
    "team": "B",
    "rank": 13,
-   "gw_net": 2,
-   "season_net": 1003,
+   "gw_net": 7,
+   "season_net": 1008,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -4083,9 +4083,9 @@
     },
     {
      "gw": 19,
-     "points": 2,
+     "points": 7,
      "hits": 0,
-     "net": 2
+     "net": 7
     }
    ]
   }
@@ -4099,10 +4099,10 @@
     "a": 4633756,
     "b": 1927158,
     "totals": {
-     "a": 1139,
-     "b": 1208
+     "a": 1148,
+     "b": 1214
     },
-    "margin": 69,
+    "margin": 66,
     "leader": "b",
     "drinks": [
      "a"
@@ -4113,8 +4113,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 0,
-     "b": 26
+     "a": 9,
+     "b": 32
     }
    },
    {
@@ -4122,10 +4122,10 @@
     "a": 6025190,
     "b": 5623761,
     "totals": {
-     "a": 1093,
-     "b": 1161
+     "a": 1096,
+     "b": 1166
     },
-    "margin": 68,
+    "margin": 70,
     "leader": "b",
     "drinks": [
      "a"
@@ -4136,8 +4136,8 @@
      "draws": 1
     },
     "gw": {
-     "a": 25,
-     "b": 28
+     "a": 28,
+     "b": 33
     }
    },
    {
@@ -4145,10 +4145,10 @@
     "a": 1682680,
     "b": 4891707,
     "totals": {
-     "a": 1134,
-     "b": 1088
+     "a": 1142,
+     "b": 1091
     },
-    "margin": 46,
+    "margin": 51,
     "leader": "a",
     "drinks": [
      "b"
@@ -4159,8 +4159,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 19,
-     "b": 12
+     "a": 27,
+     "b": 15
     }
    },
    {
@@ -4168,10 +4168,10 @@
     "a": 6415688,
     "b": 2401215,
     "totals": {
-     "a": 997,
-     "b": 1131
+     "a": 1003,
+     "b": 1135
     },
-    "margin": 134,
+    "margin": 132,
     "leader": "b",
     "drinks": [
      "a"
@@ -4182,8 +4182,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 4,
-     "b": 23
+     "a": 10,
+     "b": 27
     }
    },
    {
@@ -4191,10 +4191,10 @@
     "a": 4826712,
     "b": 6587060,
     "totals": {
-     "a": 1084,
-     "b": 1097
+     "a": 1093,
+     "b": 1102
     },
-    "margin": 13,
+    "margin": 9,
     "leader": "b",
     "drinks": [
      "a"
@@ -4205,8 +4205,8 @@
      "draws": 3
     },
     "gw": {
-     "a": 7,
-     "b": 19
+     "a": 16,
+     "b": 24
     }
    },
    {
@@ -4214,10 +4214,10 @@
     "a": 5824053,
     "b": 734772,
     "totals": {
-     "a": 1140,
-     "b": 1003
+     "a": 1148,
+     "b": 1008
     },
-    "margin": 137,
+    "margin": 140,
     "leader": "a",
     "drinks": [
      "b"
@@ -4228,8 +4228,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 9,
-     "b": 2
+     "a": 17,
+     "b": 7
     }
    },
    {
@@ -4237,8 +4237,8 @@
     "a": 408318,
     "b": 2746708,
     "totals": {
-     "a": 1176,
-     "b": 1204
+     "a": 1181,
+     "b": 1209
     },
     "margin": 28,
     "leader": "b",
@@ -4251,8 +4251,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 21,
-     "b": 16
+     "a": 26,
+     "b": 21
     }
    }
   ],
