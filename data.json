@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2027-01-02T19:39:23Z",
+  "last_updated": "2027-01-02T20:27:56Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2027-01-02T19:58:56Z"
+  "last_checked": "2027-01-02T20:27:56Z"
  },
  "status": {
   "ok": true,
@@ -405,12 +405,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 8130,
-    "B": 8123
+    "A": 8129,
+    "B": 8121
    },
    "leader": "A",
    "loser": "B",
-   "margin": 7,
+   "margin": 8,
    "through_gw": 19,
    "includes_live_gw": 19,
    "total_gws": 38,
@@ -795,14 +795,14 @@
    "gw": 19,
    "status": "live",
    "scores": {
-    "A": 452,
-    "B": 357
+    "A": 451,
+    "B": 355
    },
    "cumulative": {
-    "A": 8130,
-    "B": 8123
+    "A": 8129,
+    "B": 8121
    },
-   "margin": 95,
+   "margin": 96,
    "winner": "A",
    "loser": "B",
    "stake": 5,
@@ -1318,8 +1318,8 @@
    "entry_name": "Fornaldinho",
    "team": "A",
    "rank": 4,
-   "gw_net": 78,
-   "season_net": 1209,
+   "gw_net": 77,
+   "season_net": 1208,
    "hits": 0,
    "fines_total": 50,
    "fines_paid": 0,
@@ -1471,9 +1471,9 @@
     },
     {
      "gw": 19,
-     "points": 78,
+     "points": 77,
      "hits": 0,
-     "net": 78
+     "net": 77
     }
    ]
   },
@@ -2314,8 +2314,8 @@
    "entry_name": "Red Djed Redemption",
    "team": "B",
    "rank": 2,
-   "gw_net": 48,
-   "season_net": 1236,
+   "gw_net": 47,
+   "season_net": 1235,
    "hits": 4,
    "fines_total": 40,
    "fines_paid": 0,
@@ -2467,9 +2467,9 @@
     },
     {
      "gw": 19,
-     "points": 48,
+     "points": 47,
      "hits": 0,
-     "net": 48
+     "net": 47
     }
    ]
   },
@@ -2978,8 +2978,8 @@
    "entry_name": "Levels Redux",
    "team": "B",
    "rank": 14,
-   "gw_net": 38,
-   "season_net": 1039,
+   "gw_net": 37,
+   "season_net": 1038,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3131,9 +3131,9 @@
     },
     {
      "gw": 19,
-     "points": 38,
+     "points": 37,
      "hits": 0,
-     "net": 38
+     "net": 37
     }
    ]
   }
@@ -3262,8 +3262,8 @@
     "a": 5824053,
     "b": 734772,
     "totals": {
-     "a": 1209,
-     "b": 1039
+     "a": 1208,
+     "b": 1038
     },
     "margin": 170,
     "leader": "a",
@@ -3276,8 +3276,8 @@
      "draws": 0
     },
     "gw": {
-     "a": 78,
-     "b": 38
+     "a": 77,
+     "b": 37
     }
    },
    {
@@ -3286,9 +3286,9 @@
     "b": 2746708,
     "totals": {
      "a": 1212,
-     "b": 1236
+     "b": 1235
     },
-    "margin": 24,
+    "margin": 23,
     "leader": "b",
     "drinks": [
      "a"
@@ -3300,7 +3300,7 @@
     },
     "gw": {
      "a": 57,
-     "b": 48
+     "b": 47
     }
    }
   ],
