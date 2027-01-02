@@ -3394,8 +3394,8 @@
     "captain": "Wirtz",
     "vice": "Haaland",
     "triple": false,
-    "pts": 6,
-    "total": 12,
+    "pts": 5,
+    "total": 10,
     "note": null
    },
    {
@@ -3405,8 +3405,8 @@
     "captain": "Wirtz",
     "vice": "Haaland",
     "triple": false,
-    "pts": 6,
-    "total": 12,
+    "pts": 5,
+    "total": 10,
     "note": null
    },
    {
@@ -3427,8 +3427,8 @@
     "captain": "Wirtz",
     "vice": "Haaland",
     "triple": false,
-    "pts": 6,
-    "total": 12,
+    "pts": 5,
+    "total": 10,
     "note": null
    },
    {
@@ -3471,8 +3471,8 @@
     "captain": "Wirtz",
     "vice": "Ødegaard",
     "triple": false,
-    "pts": 6,
-    "total": 12,
+    "pts": 5,
+    "total": 10,
     "note": null
    },
    {
@@ -3482,8 +3482,8 @@
     "captain": "Wirtz",
     "vice": "Haaland",
     "triple": false,
-    "pts": 6,
-    "total": 12,
+    "pts": 5,
+    "total": 10,
     "note": null
    },
    {
@@ -3504,8 +3504,8 @@
     "captain": "Wirtz",
     "vice": "João Pedro",
     "triple": false,
-    "pts": 6,
-    "total": 12,
+    "pts": 5,
+    "total": 10,
     "note": null
    },
    {
@@ -3515,8 +3515,8 @@
     "captain": "Wirtz",
     "vice": "João Pedro",
     "triple": false,
-    "pts": 6,
-    "total": 12,
+    "pts": 5,
+    "total": 10,
     "note": null
    },
    {
@@ -3543,14 +3543,14 @@
    }
   ],
   "totals": {
-   "A": 36,
-   "B": 48
+   "A": 30,
+   "B": 40
   },
   "players": [
    {
     "name": "Wirtz",
     "club": "LIV",
-    "pts": 6,
+    "pts": 5,
     "A": 3,
     "B": 4,
     "fixtures": [
@@ -3588,5 +3588,5 @@
    }
   ]
  },
- "generated": "2027-01-02T16:46:41Z"
+ "generated": "2027-01-02T17:15:43Z"
 }
