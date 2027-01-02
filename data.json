@@ -3,12 +3,12 @@
   "title": "FPL Team Battle",
   "league_id": 549694,
   "league_name": "We Like Short Shorts",
-  "last_updated": "2027-01-02T13:01:32Z",
+  "last_updated": "2027-01-02T13:30:47Z",
   "fine_per_player": 5,
   "season_fine_per_player": 50,
   "settled_up_to_gw": 0,
   "team_size": 7,
-  "last_checked": "2027-01-02T13:01:32Z"
+  "last_checked": "2027-01-02T13:30:47Z"
  },
  "status": {
   "ok": true,
@@ -127,7 +127,7 @@
         "kickoff": "2027-01-02T12:30:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 2,
       "owners": 1,
       "captains": 0,
       "picks": 1,
@@ -828,7 +828,7 @@
         "kickoff": "2027-01-02T12:30:00Z"
        }
       ],
-      "pts": 1,
+      "pts": 2,
       "owners": 3,
       "captains": 0,
       "picks": 3,
@@ -1589,12 +1589,12 @@
   "ties": 0,
   "season": {
    "totals": {
-    "A": 7725,
-    "B": 7864
+    "A": 7726,
+    "B": 7867
    },
    "leader": "B",
    "loser": "A",
-   "margin": 139,
+   "margin": 141,
    "through_gw": 19,
    "includes_live_gw": 19,
    "total_gws": 38,
@@ -1979,14 +1979,14 @@
    "gw": 19,
    "status": "live",
    "scores": {
-    "A": 47,
-    "B": 98
+    "A": 48,
+    "B": 101
    },
    "cumulative": {
-    "A": 7725,
-    "B": 7864
+    "A": 7726,
+    "B": 7867
    },
-   "margin": 51,
+   "margin": 53,
    "winner": "B",
    "loser": "A",
    "stake": 5,
@@ -3000,8 +3000,8 @@
    "entry_name": "When's the deadline?",
    "team": "A",
    "rank": 11,
-   "gw_net": 16,
-   "season_net": 1084,
+   "gw_net": 17,
+   "season_net": 1085,
    "hits": 4,
    "fines_total": 50,
    "fines_paid": 0,
@@ -3153,9 +3153,9 @@
     },
     {
      "gw": 19,
-     "points": 16,
+     "points": 17,
      "hits": 0,
-     "net": 16
+     "net": 17
     }
    ]
   },
@@ -3332,8 +3332,8 @@
    "entry_name": "Ha! Guéhi!",
    "team": "B",
    "rank": 4,
-   "gw_net": 25,
-   "season_net": 1158,
+   "gw_net": 26,
+   "season_net": 1159,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3485,9 +3485,9 @@
     },
     {
      "gw": 19,
-     "points": 25,
+     "points": 26,
      "hits": 0,
-     "net": 25
+     "net": 26
     }
    ]
   },
@@ -3498,8 +3498,8 @@
    "entry_name": "Red Djed Redemption",
    "team": "B",
    "rank": 2,
-   "gw_net": 13,
-   "season_net": 1201,
+   "gw_net": 14,
+   "season_net": 1202,
    "hits": 4,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3651,9 +3651,9 @@
     },
     {
      "gw": 19,
-     "points": 13,
+     "points": 14,
      "hits": 0,
-     "net": 13
+     "net": 14
     }
    ]
   },
@@ -3664,8 +3664,8 @@
    "entry_name": "TwitterGameNow",
    "team": "B",
    "rank": 8,
-   "gw_net": 14,
-   "season_net": 1122,
+   "gw_net": 15,
+   "season_net": 1123,
    "hits": 0,
    "fines_total": 40,
    "fines_paid": 0,
@@ -3817,9 +3817,9 @@
     },
     {
      "gw": 19,
-     "points": 14,
+     "points": 15,
      "hits": 0,
-     "net": 14
+     "net": 15
     }
    ]
   },
@@ -4354,8 +4354,8 @@
     "a": 6025190,
     "b": 5623761,
     "totals": {
-     "a": 1084,
-     "b": 1158
+     "a": 1085,
+     "b": 1159
     },
     "margin": 74,
     "leader": "b",
@@ -4368,8 +4368,8 @@
      "draws": 1
     },
     "gw": {
-     "a": 16,
-     "b": 25
+     "a": 17,
+     "b": 26
     }
    },
    {
@@ -4401,9 +4401,9 @@
     "b": 2401215,
     "totals": {
      "a": 996,
-     "b": 1122
+     "b": 1123
     },
-    "margin": 126,
+    "margin": 127,
     "leader": "b",
     "drinks": [
      "a"
@@ -4415,7 +4415,7 @@
     },
     "gw": {
      "a": 3,
-     "b": 14
+     "b": 15
     }
    },
    {
@@ -4470,9 +4470,9 @@
     "b": 2746708,
     "totals": {
      "a": 1168,
-     "b": 1201
+     "b": 1202
     },
-    "margin": 33,
+    "margin": 34,
     "leader": "b",
     "drinks": [
      "a"
@@ -4484,7 +4484,7 @@
     },
     "gw": {
      "a": 13,
-     "b": 13
+     "b": 14
     }
    }
   ],
